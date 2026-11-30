@@ -1,0 +1,85 @@
+% Original project scaffold using the installed APS REVTeX class.
+% Working target: Physical Review E, Regular Article. Not a submitted paper.
+\documentclass[aps,pre,reprint,superscriptaddress,amsmath,amssymb,longbibliography]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{bm}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\graphicspath{{figures/}}
+
+
+\graphicspath{{../trap_materials/figures/}}
+\begin{document}
+\title{Layout validation for the twelve-electrode RF-trap manuscript}
+\begin{abstract}
+This layout proof checks the selected Physical Review E Regular Article
+scaffold, equations, a data table, wide figures, and bibliography. It is not
+the research manuscript. Numerical values are copied from completed simulations;
+the proof introduces no new scientific result. The manuscript inputs and
+the unfilled template are provided separately.
+\end{abstract}
+\maketitle
+\section{Model and notation}
+The same twelve electrodes support three-phase R, a standing-quadrature
+control S, and alternating antiphase D. Radio-frequency confinement has an
+established background~\cite{Paul1990}; high-frequency effective dynamics
+and inertial-frame magnetic-like corrections also have prior
+literature~\cite{Rahav2003,KirillovLevi2017,CoxLevi2017}.
+For two unit-voltage field quadratures, the full equation is
+\begin{equation}
+ m\ddot{\bm r}=qU(t)[\bm E_c(\bm r)\cos\chi+\bm E_s(\bm r)\sin\chi],
+ \label{eq:rf}
+\end{equation}
+where $\dot\chi=\Omega(t)=2\pi f(t)$. The leading frozen potential energy is
+\begin{equation}
+ \Psi=\frac{q^2 U^2}{4m\Omega^2}
+ (|\bm E_c|^2+|\bm E_s|^2).
+ \label{eq:psi}
+\end{equation}
+The compensated law $U/f=\mathrm{const}$ preserves
+Eq.~\eqref{eq:psi}, while it need not preserve the full dynamics.
+Figure~\ref{fig:geometry} checks a wide vector-origin schematic.
+\begin{figure*}[t]
+\includegraphics[width=\textwidth]{01_geometry.pdf}
+\caption{Layout check of the saved electrode geometry and voltage
+assignments. The 8 mm diagnostic aperture is dashed; the grounded
+25 mm outer boundary lies outside the shown window. This is a schematic,
+not a new field calculation.}
+\label{fig:geometry}
+\end{figure*}
+\section{A checked numerical table}
+Table~\ref{tab:retention} uses eight independent scrambled Sobol replicas
+with 256 common starts each, at phase zero and a 1000 RF-period horizon.
+The drive normalization matches field strength locally at 4 mm;
+it does not equate complete potential profiles.
+\begin{table}[b]
+\caption{Matched finite-time retention. Intervals are replica Student-$t$
+95\% intervals, not FEM systematic-error bounds.}
+\label{tab:retention}
+\begin{ruledtabular}
+\begin{tabular}{lrrr}
+Scheme & Retained & Fraction (\%) & Interval (\%) \\
+R & 1775/2048 & 86.67 & [85.46,87.88] \\
+S & 467/2048 & 22.80 & [21.66,23.95] \\
+D & 1239/2048 & 60.50 & [59.67,61.32] \\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+\section{Scope of the eventual article}
+Figure~\ref{fig:acceptance} checks an existing multi-panel image. The
+article must keep normalization dependence, primary angular-model failures,
+the secondary status of paired angular diagnostics, and the AM duration
+sign reversal. Finite-orbit control is distinct from ensemble capture.
+The authors will supply identities, affiliations, funding, the final data
+statement and a disclosure describing actual AI assistance.
+\begin{figure*}[t]
+\includegraphics[width=\textwidth]{02_acceptance_harmonics.png}
+\caption{Layout check of the completed acceptance and harmonic-ablation
+plot. The left panel compares 1024 equal-peak states per scheme with 2048
+matched states; the right panel uses the identical 1024-state subset for
+full versus leading-mode fields. Bars are statistical replica intervals.}
+\label{fig:acceptance}
+\end{figure*}
+\bibliography{references}
+\end{document}

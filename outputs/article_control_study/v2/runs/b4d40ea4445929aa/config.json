@@ -1,0 +1,66 @@
+{
+  "study": "matched pure R/D control, one slow launch, not ensemble acceptance",
+  "scheme": "R",
+  "mesh_um": 35,
+  "steps_per_fast_cycle": 64,
+  "protocol": "constant",
+  "ramp_factor_common_period": 5.0,
+  "horizon_s": 0.03369790009905944,
+  "ramp_start_s": 0.00421223751238243,
+  "ramp_duration_s": 0.021061187561912147,
+  "tail_start_s": 0.025273425074294576,
+  "drive": {
+    "frequency_hz": 100000.0,
+    "voltage_v": 250.0,
+    "final_frequency_hz": null,
+    "ramp_start_s": 0.00421223751238243,
+    "ramp_duration_s": 0.021061187561912147,
+    "shape": "smoothstep",
+    "final_amplitude_ratio": 1.0,
+    "voltage_frequency_power": 0,
+    "phase_rad": 0.0,
+    "modulation_depth": 0.0,
+    "modulation_frequency_hz": 0.0,
+    "modulation_phase_rad": 0.0
+  },
+  "reference_frequency_Hz": 100000.0,
+  "voltage_reference_V": 250.0,
+  "mass_kg": 1.6605390666e-22,
+  "charge_C": 1.602176634e-19,
+  "length_m": 0.008,
+  "slow_initial_position_m": [
+    0.003695518130045147,
+    0.0015307337294603591
+  ],
+  "slow_initial_velocity_m_s": [
+    0.0,
+    0.0
+  ],
+  "matched_initial_full_SI": [
+    0.003676744442737583,
+    0.0015220358157473986,
+    4.476607085715388,
+    -12.20530849444559
+  ],
+  "matched_initial_fixed_reference": [
+    0.4595930553421979,
+    0.19025447696842482,
+    0.0008905926824647602,
+    -0.002428168973565644
+  ],
+  "leading_matching_inverse_position_residual_m": 1.2275926676850805e-17,
+  "leading_matching_inverse_velocity_residual_m_s": 1.1988687866651386e-13,
+  "matching_scope": "leading near-identity transform; not exact slow/full separation",
+  "field_path": "outputs/abc_validation/direct_fem_validation/v2/h35_P4/diagnostic_N48.json",
+  "field_sha256": "8c6da443d96162e2374feab869a824a50edd724afb8fc5ba018fe4b7d60a709c",
+  "rtol": 2e-10,
+  "atol": 2e-12,
+  "samples_per_reference_cycle": 32,
+  "segment_reference_cycles": 100,
+  "code_sha256": {
+    "src/three_phase_trap/rf_control.py": "9143b14e427f1e3cf09a5d29f489554dbff9b5d6a4b75713f835950d8d778927",
+    "src/three_phase_trap/dimensionless_dynamics_v12.py": "4522f7226b5331fb5dca6b2ba07a20d5b877fa9a7ec4dc7fba876147a780dbb3",
+    "src/three_phase_trap/micromotion.py": "378e10be7abfea768358e287b56952ad847c0f65acc9ebb399d511f9413208d6",
+    "scripts/run_article_control_stage2.py": "67baac7a3a0eaf0bd4067adc35b1a69021c42bff29bc1e5f9f17cec3eb4b7be9"
+  }
+}

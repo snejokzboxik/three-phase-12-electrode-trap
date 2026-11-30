@@ -143,17 +143,15 @@ def init_worker(mesh, model):
     if sector.degree != 4:
         raise ValueError(f"Expected a P4 sector for h{mesh}/{model}")
     geometry = load_gmsh_mesh(mesh_path(mesh))
-    rho = direct_fem.RHO
-    try:
-        if model == "C":
-            direct_fem.RHO = -1. + 0j
-        field = DirectFEMRF(sector, geometry, amplitude=1.)
-    finally:
-        direct_fem.RHO = rho
+    # Constructor defaults are bound at definition time: changing module RHO
+    # cannot select the antiphase tiling. Pass the rotation explicitly.
+    rotation = -1. + 0j if model == "C" else direct_fem.RHO
+    field = DirectFEMRF(sector, geometry, amplitude=1., rotation_factor=rotation)
     if model == "B":
         # sin(chi) multiplies the real part of A's complex RF potential.
         field.gx.imag = 0.
         field.gy.imag = 0.
+        field.potential_coefficients.imag = 0.
     _runner = NativeTrajectory(field, RADIUS)
 
 

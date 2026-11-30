@@ -1,5 +1,25 @@
 # Three-phase 12-electrode trap
 
+**Рабочая рукопись:** [текст и сборка](paper_orchestra/manuscript/README_RU.md) · [отчёт научной и визуальной проверки](docs/ARTICLE_MANUSCRIPT_REVIEW_RU.md).
+
+**Статья и управление:** [рабочий план исследования](docs/ARTICLE_RESEARCH_PLAN_RU.md) ·
+[первый этап реализации и пилот амплитудного и частотного управления](docs/ARTICLE_CONTROL_STAGE1_RESULTS_RU.md).
+
+[Второй этап: согласованные старты, медленные периоды и компенсированное управление](docs/ARTICLE_CONTROL_STAGE2_RESULTS_RU.md).
+
+[Третий этап: новые радиусы и фазы, ABC/ACB и прямая FEM-проверка управления](docs/ARTICLE_CONTROL_STAGE3_RESULTS_RU.md).
+
+[Четвёртый этап: механизм углового отклика, фазовая память цикла и границы точности](docs/ARTICLE_CONTROL_STAGE4_RESULTS_RU.md) ·
+[вывод модели с производными параметров](docs/ARTICLE_CONTROL_STAGE4_THEORY_RU.md).
+
+[Пятый этап: карта амплитудной модуляции, фазовое управление и проверка переноса R/D](docs/ARTICLE_CONTROL_STAGE5_RESULTS_RU.md) ·
+[радиальная модель AM-отклика](docs/ARTICLE_CONTROL_STAGE5_THEORY_RU.md).
+
+[Шестой блок: согласованное ансамблевое сравнение R/S/D, гармоники и чувствительность нормировки](docs/ARTICLE_CONTROL_STAGE6_RESULTS_RU.md) ·
+[протокол выборок и проверок](docs/ARTICLE_CONTROL_STAGE6_PROTOCOL_RU.md).
+
+[Материалы для PaperOrchestra: описание, журнал результатов, рисунки и шаблон PRE](paper_orchestra/README_RU.md).
+
 **Код и выбранные данные:** [состав опубликованного набора](docs/GITHUB_DATA.md),
 [список крупных файлов, оставленных локально](docs/LOCAL_ONLY_DATA.md).
 Новые данные доступны обычным `git clone` / `git pull`, Git LFS не требуется.

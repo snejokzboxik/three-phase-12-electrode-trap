@@ -1,0 +1,28 @@
+{
+  "case_id": "reference2mm_B_r03_000016",
+  "panel": "reference2mm",
+  "kind": "B",
+  "model": "B_h50_scale1",
+  "sample_id": "r03_000016",
+  "physics_hash": "a80ffd3c759dad9578013b720598a931d15f8064c81b29ac4f74b4138821cda4",
+  "status": "retained",
+  "complete": true,
+  "horizon_RF": 1000,
+  "reached_RF": 1000.0,
+  "escape_RF": null,
+  "state_dimensionless": [
+    -0.4111463100769434,
+    0.12773452406029698,
+    -0.00243458669169788,
+    -0.0012914878418656675
+  ],
+  "max_radius_sampled_rho": 0.46759170594862726,
+  "nfev": 960068,
+  "steps": 64004,
+  "hidden_exit": false,
+  "voltage_V": 353.5533905932738,
+  "origin": "identical_physics_reuse",
+  "wall_s": 0.19463609999911569,
+  "message": "",
+  "reused_case_id": "primary_B_r03_000016"
+}

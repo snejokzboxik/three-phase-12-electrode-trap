@@ -1,0 +1,175 @@
+{
+  "config_hash": "3fbce7c636879507",
+  "state": [
+    0.5045732151439012,
+    0.24360619007182877,
+    0.0006328055614419169,
+    0.0007745540171411298
+  ],
+  "reached_reference_cycles": 2103.75,
+  "status": "retained",
+  "complete": true,
+  "segments": [
+    {
+      "file": "segments/00000.npz",
+      "sha256": "db2f6399bd9a753f0e51b37c3a9f8f25ce739ad01bcd9e0d2909f4ed0e3796f3",
+      "start_reference_cycles": 0.0,
+      "end_reference_cycles": 100.0,
+      "native_diagnostics": null
+    },
+    {
+      "file": "segments/00001.npz",
+      "sha256": "d24d55c7b5c011c58272ba328bde93ba94973ecb4c24074de809941001287df2",
+      "start_reference_cycles": 100.0,
+      "end_reference_cycles": 200.0,
+      "native_diagnostics": null
+    },
+    {
+      "file": "segments/00002.npz",
+      "sha256": "83414220d7e374c9aacab915ee3f3f9dc688d0896b6cb86195663c843dfdbb1d",
+      "start_reference_cycles": 200.0,
+      "end_reference_cycles": 300.0,
+      "native_diagnostics": null
+    },
+    {
+      "file": "segments/00003.npz",
+      "sha256": "bb194c71d594ab8afc20867ef23ffa5db1b9a9497ce6668cc1b26670aa670141",
+      "start_reference_cycles": 300.0,
+      "end_reference_cycles": 400.0,
+      "native_diagnostics": null
+    },
+    {
+      "file": "segments/00004.npz",
+      "sha256": "216a884b9db9ae367de0c3bca74b109c41a45a40241b419b9f941fdd49c49fc2",
+      "start_reference_cycles": 400.0,
+      "end_reference_cycles": 499.99999999999994,
+      "native_diagnostics": null
+    },
+    {
+      "file": "segments/00005.npz",
+      "sha256": "b01fc25fb04af3334fab5faf514d2419c28ea7c3488e7cff168b201fb1283a60",
+      "start_reference_cycles": 499.99999999999994,
+      "end_reference_cycles": 600.0,
+      "native_diagnostics": null
+    },
+    {
+      "file": "segments/00006.npz",
+      "sha256": "7f4d2ccc4b724e7e369677a8f447afe91b1c5cc277e307bf35b370c2f494f375",
+      "start_reference_cycles": 600.0,
+      "end_reference_cycles": 700.0,
+      "native_diagnostics": null
+    },
+    {
+      "file": "segments/00007.npz",
+      "sha256": "86192912271bf6922e5b6949c26bc7cf84f0676e82ce0073e915802692cfb6a0",
+      "start_reference_cycles": 700.0,
+      "end_reference_cycles": 800.0000000000001,
+      "native_diagnostics": null
+    },
+    {
+      "file": "segments/00008.npz",
+      "sha256": "2740f7b878fe0f59cb5b99c0517d4cf7157bcfd7059693df6ec8ed3b80c9e9fa",
+      "start_reference_cycles": 800.0000000000001,
+      "end_reference_cycles": 900.0,
+      "native_diagnostics": null
+    },
+    {
+      "file": "segments/00009.npz",
+      "sha256": "0b5d97fd32ab90695f41ec3533344dd9a179fb620dcaf82086c5aca40630c902",
+      "start_reference_cycles": 900.0,
+      "end_reference_cycles": 1000.0,
+      "native_diagnostics": null
+    },
+    {
+      "file": "segments/00010.npz",
+      "sha256": "0e812f96cdf0c9eb49af0ac35fa6d2269fa44b4ca4348d1d4eeaadca7fe0fd3a",
+      "start_reference_cycles": 1000.0,
+      "end_reference_cycles": 1100.0,
+      "native_diagnostics": null
+    },
+    {
+      "file": "segments/00011.npz",
+      "sha256": "af69543bd86a8fa6dc53a491f84b61d9e53b1f073d38ef8e9e3e4804c0069f71",
+      "start_reference_cycles": 1100.0,
+      "end_reference_cycles": 1200.0,
+      "native_diagnostics": null
+    },
+    {
+      "file": "segments/00012.npz",
+      "sha256": "e4344657b65472e4406eb7b7c00850ea5f8ee0ced4ffb9045ecbcdb569fe76fb",
+      "start_reference_cycles": 1200.0,
+      "end_reference_cycles": 1300.0,
+      "native_diagnostics": null
+    },
+    {
+      "file": "segments/00013.npz",
+      "sha256": "444d437efa5b557f6ee52080c5b0972244912558aacaba4d4b5fbaccac0886c7",
+      "start_reference_cycles": 1300.0,
+      "end_reference_cycles": 1400.0,
+      "native_diagnostics": null
+    },
+    {
+      "file": "segments/00014.npz",
+      "sha256": "4169b336b6a5dde317a6a8d7647e4e7694d6c1e22b840c28aea9a6db4ef09dbf",
+      "start_reference_cycles": 1400.0,
+      "end_reference_cycles": 1500.0,
+      "native_diagnostics": null
+    },
+    {
+      "file": "segments/00015.npz",
+      "sha256": "d9c01afb9830e25ce163030d7442a0d757ab008a4133eaffd5bc01e7e13fe76c",
+      "start_reference_cycles": 1500.0,
+      "end_reference_cycles": 1600.0,
+      "native_diagnostics": null
+    },
+    {
+      "file": "segments/00016.npz",
+      "sha256": "373c85cc249d50fc33ce2fc364d0f4efd10065f7b475159463a233b9554dfca5",
+      "start_reference_cycles": 1600.0,
+      "end_reference_cycles": 1699.9999999999998,
+      "native_diagnostics": null
+    },
+    {
+      "file": "segments/00017.npz",
+      "sha256": "5fcdf0c0d0bb6519572ae77ca35591a2a81df8758b7a42edfa504944151a083e",
+      "start_reference_cycles": 1699.9999999999998,
+      "end_reference_cycles": 1799.9999999999995,
+      "native_diagnostics": null
+    },
+    {
+      "file": "segments/00018.npz",
+      "sha256": "36b19688de1e59246346a2b1c037a7a8b2bd680a0a2f87d0c92b9bee85a9c23b",
+      "start_reference_cycles": 1799.9999999999995,
+      "end_reference_cycles": 1899.9999999999993,
+      "native_diagnostics": null
+    },
+    {
+      "file": "segments/00019.npz",
+      "sha256": "2529a5539506d79b9540bf484799c0e2018077802c04c749cbb3c8e39432c3b6",
+      "start_reference_cycles": 1899.9999999999993,
+      "end_reference_cycles": 1999.9999999999993,
+      "native_diagnostics": null
+    },
+    {
+      "file": "segments/00020.npz",
+      "sha256": "52ac49b1423b391672158f47aa274bc133b7b1d34a67e2d91381cb4ee997bee8",
+      "start_reference_cycles": 1999.9999999999993,
+      "end_reference_cycles": 2099.999999999999,
+      "native_diagnostics": null
+    },
+    {
+      "file": "segments/00021.npz",
+      "sha256": "4308b02d703cb21542380db336b2dbec12085f8ca838add68794f4ca0552cf54",
+      "start_reference_cycles": 2099.999999999999,
+      "end_reference_cycles": 2103.75,
+      "native_diagnostics": null
+    }
+  ],
+  "nfev": 2019974,
+  "wall_s": 87.12708560000283,
+  "sampled_max_radius_rho": 0.5648538311814701,
+  "native_crossings": 0,
+  "native_checked_steps": 0,
+  "native_minimum_bound": null,
+  "load_wall_s": 0.0
+}

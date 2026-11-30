@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-30",
+  "curated_continuation_completed": true,
+  "stock_full_pipeline_completed": false,
+  "mechanical_checks_passed": true,
+  "visual_review_passed": true,
+  "writer_adapter_sha256": "826406973c88d4757926adcc2b0c078300f37ddf77382219636f758eed0b0bbf",
+  "final_source": "paper_orchestra/manuscript/manuscript.tex",
+  "final_source_sha256": "b232a881affe04773f84a803f6cbefb884561e968c722a7da1346cefed92d369",
+  "final_pdf": "output/pdf/twelve_electrode_trap_manuscript.pdf",
+  "final_pdf_sha256": "f2da09204018efdc2fec8b6d593b3633598527c415ec92a406372993e853815e",
+  "pages": 20,
+  "main_figures": 8,
+  "appendix_figures": 2,
+  "references": 13,
+  "source_archive": "output/article/twelve_electrode_trap_source.zip",
+  "archive_sha256": "44592077af8ab8268e1daf932ef5566716c9f90508e4d325e541b8c3436e2e62",
+  "archive_files": 56,
+  "continuation_calls": {
+    "started_calls": 1,
+    "completed_calls": 1,
+    "cache_hits": 0
+  },
+  "continuation_call_budget": 3,
+  "author_review_report": "output/manuscript_review/author_review.json"
+}

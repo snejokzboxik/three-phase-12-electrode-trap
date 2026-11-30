@@ -1,0 +1,27 @@
+{
+  "case_id": "phase180_B_r01_000008",
+  "panel": "phase180",
+  "kind": "B",
+  "model": "B_h50_scale1",
+  "sample_id": "r01_000008",
+  "physics_hash": "ee1d9e485e3ae89e34c00365db31d1fc72f2174fb5a52ee2df81cf7426d88ebe",
+  "status": "escaped",
+  "complete": true,
+  "horizon_RF": 1000,
+  "reached_RF": 267.0403609624444,
+  "escape_RF": 267.0403609624444,
+  "state_dimensionless": [
+    -0.6003449805984249,
+    -0.7997411482912937,
+    -0.009901284880965894,
+    -0.017171723973420646
+  ],
+  "max_radius_sampled_rho": 1.0,
+  "nfev": 256510,
+  "steps": 17102,
+  "hidden_exit": false,
+  "voltage_V": 353.5533905932738,
+  "origin": "compiled_dop853",
+  "wall_s": 0.06761860000005981,
+  "message": ""
+}

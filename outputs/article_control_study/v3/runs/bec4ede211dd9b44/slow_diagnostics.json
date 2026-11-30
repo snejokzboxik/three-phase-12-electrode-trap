@@ -1,0 +1,65 @@
+{
+  "primary": {
+    "full_period_s": 0.0009503145914183374,
+    "period_relative_std": 0.00014912537508344006,
+    "mean_turning_radius_m": 0.005000063610511868,
+    "turning_radius_std_m": 2.083116368547553e-07,
+    "precession_rad_s": 120.76324029626193,
+    "line_angle_residual_rms_rad": 0.0003797243710775578,
+    "micromotion_rms_at_turning_m": 5.055986403704179e-05,
+    "radial_maxima_count": 7,
+    "peak_times_s": [
+      0.01045445005951971,
+      0.010929663626644218,
+      0.01140471121046914,
+      0.0118798843613788,
+      0.012355050558099654,
+      0.012830137993897343,
+      0.013305393833774722
+    ],
+    "window_period_difference_s": 1.616093684916886e-08,
+    "window_turning_radius_difference_m": 1.811979227434382e-07,
+    "window_precession_difference_rad_s": 0.00021395146703184764,
+    "window_micromotion_difference_m": 9.362409338449363e-07
+  },
+  "windows": {
+    "1.0": {
+      "full_period_s": 0.0009503145914183374,
+      "period_relative_std": 0.00014912537508344006,
+      "mean_turning_radius_m": 0.005000063610511868,
+      "turning_radius_std_m": 2.083116368547553e-07,
+      "precession_rad_s": 120.76324029626193,
+      "line_angle_residual_rms_rad": 0.0003797243710775578,
+      "micromotion_rms_at_turning_m": 5.055986403704179e-05,
+      "radial_maxima_count": 7,
+      "peak_times_s": [
+        0.01045445005951971,
+        0.010929663626644218,
+        0.01140471121046914,
+        0.0118798843613788,
+        0.012355050558099654,
+        0.012830137993897343,
+        0.013305393833774722
+      ]
+    },
+    "2.0": {
+      "full_period_s": 0.0009502984304814883,
+      "period_relative_std": 9.314801689566932e-05,
+      "mean_turning_radius_m": 0.004999882412589125,
+      "turning_radius_std_m": 1.5302404358939356e-07,
+      "precession_rad_s": 120.7630263447949,
+      "line_angle_residual_rms_rad": 0.0003783023038689043,
+      "micromotion_rms_at_turning_m": 4.9623623103196856e-05,
+      "radial_maxima_count": 7,
+      "peak_times_s": [
+        0.010454478250290044,
+        0.010929650980724275,
+        0.01140473463022755,
+        0.011879888336489423,
+        0.012355054817351437,
+        0.012830157711666838,
+        0.013305373541734508
+      ]
+    }
+  }
+}

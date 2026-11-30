@@ -1,0 +1,27 @@
+{
+  "case_id": "step128_A_r00_000025",
+  "panel": "step128",
+  "kind": "A",
+  "model": "A_h50_scale1",
+  "sample_id": "r00_000025",
+  "physics_hash": "a3a251b91ef2794d20f9a2af3452e23f24db4275992f765b9e943b933e025a87",
+  "status": "retained",
+  "complete": true,
+  "horizon_RF": 1000,
+  "reached_RF": 1000.0,
+  "escape_RF": null,
+  "state_dimensionless": [
+    -0.5721021899920651,
+    0.3537553609554788,
+    -0.0036323664825278017,
+    -0.018779562891060947
+  ],
+  "max_radius_sampled_rho": 0.7624747411086958,
+  "nfev": 1920068,
+  "steps": 128004,
+  "hidden_exit": false,
+  "voltage_V": 250.0,
+  "origin": "compiled_dop853",
+  "wall_s": 0.49011090000021795,
+  "message": ""
+}

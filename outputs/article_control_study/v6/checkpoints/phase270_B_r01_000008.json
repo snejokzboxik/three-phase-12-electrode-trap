@@ -1,0 +1,27 @@
+{
+  "case_id": "phase270_B_r01_000008",
+  "panel": "phase270",
+  "kind": "B",
+  "model": "B_h50_scale1",
+  "sample_id": "r01_000008",
+  "physics_hash": "90a74704f09b7f57980b0343259b477b067dee950699c9111ac9196c9b5d2a4f",
+  "status": "escaped",
+  "complete": true,
+  "horizon_RF": 1000,
+  "reached_RF": 3.8166810884408915,
+  "escape_RF": 3.8166810884408915,
+  "state_dimensionless": [
+    0.6595618449598887,
+    -0.751650299456541,
+    0.023310283568186305,
+    -0.00901213202732893
+  ],
+  "max_radius_sampled_rho": 1.0,
+  "nfev": 3815,
+  "steps": 256,
+  "hidden_exit": false,
+  "voltage_V": 353.5533905932738,
+  "origin": "compiled_dop853",
+  "wall_s": 0.001234699999258737,
+  "message": ""
+}

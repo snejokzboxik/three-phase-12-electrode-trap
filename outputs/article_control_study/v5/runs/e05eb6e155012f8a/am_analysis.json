@@ -1,0 +1,100 @@
+{
+  "key": "e05eb6e155012f8a",
+  "config": {
+    "scheme": "R",
+    "kind": "power",
+    "depth": 0.05,
+    "frequency_ratio": 0.0,
+    "radius_mm": 4.5,
+    "rf_phase_deg": 0.0,
+    "am_phase_rad": -1.5707963267948966,
+    "plateau_periods": 4.0,
+    "mesh_um": 50,
+    "steps_per_fast_cycle": 64,
+    "role": "validation_power",
+    "short_probe": false,
+    "drive": {
+      "modulation_depth": 0.05,
+      "modulation_frequency_hz": 0.0,
+      "pulse_start_s": 0.0011803060642813906,
+      "rise_duration_s": 0.0005901530321406953,
+      "plateau_duration_s": 0.004721224257125563,
+      "modulation_phase_rad": -1.5707963267948966,
+      "mode": "power",
+      "frequency_hz": 100000.0,
+      "voltage_v": 250.0,
+      "phase_rad": 0.0
+    },
+    "reference_period_s": 0.0011803060642813906,
+    "period_source_4mm_s": 0.0014938248626061351,
+    "period_scope": "measured at 4 mm; leading radial scaling elsewhere, not refitted to AM data",
+    "horizon_s": 0.0094425,
+    "tail_start_s": 0.0070818363856883434,
+    "length_m": 0.008,
+    "mass_kg": 1.6605390666e-22,
+    "charge_C": 1.602176634e-19,
+    "reference_frequency_Hz": 100000.0,
+    "matched_initial_full_SI": [
+      0.004131007724907624,
+      0.001709017520960292,
+      5.9503905155776495,
+      -17.553037768540168
+    ],
+    "slow_initial_position_m": [
+      0.004157457896300791,
+      0.0017220754456429043
+    ],
+    "matched_initial_fixed_reference": [
+      0.516375965613453,
+      0.2136271901200365,
+      0.0011837925798516434,
+      -0.0034920659089273756
+    ],
+    "source_field": "outputs/abc_validation/direct_fem_validation/v2/h50_P4/diagnostic_N48.json",
+    "source_sha256": "a12b953c5fa5375ae09bf964c33e35fefcf5319141559f5f27df612d7a04c4d1",
+    "calibration_sha256": "46d507a3d7bd71294b3446073618ba8d83b303ee22839b418aa6edf932d4dc13",
+    "selection_sha256": "13b177afb404baa614a703b33ca4c8e5a43bc50274dec88a3d22e7c2e57b4c9c",
+    "rtol": 2e-10,
+    "atol": 2e-12,
+    "samples_per_reference_cycle": 32,
+    "segment_reference_cycles": 100,
+    "kernel_sha256": {
+      "src/three_phase_trap/rf_control.py": "9143b14e427f1e3cf09a5d29f489554dbff9b5d6a4b75713f835950d8d778927",
+      "src/three_phase_trap/dimensionless_dynamics_v12.py": "4522f7226b5331fb5dca6b2ba07a20d5b877fa9a7ec4dc7fba876147a780dbb3",
+      "src/three_phase_trap/micromotion.py": "378e10be7abfea768358e287b56952ad847c0f65acc9ebb399d511f9413208d6",
+      "src/three_phase_trap/amplitude_modulation.py": "abdade855393c7c4309498eb50fcc90a528b5074d3618805f016a1bedad2a28f",
+      "scripts/run_article_control_stage5.py": "a84044d0a39472e1f5a8a762ecb75495d334cc2179cedcbd6294a2162f57e4ac"
+    }
+  },
+  "status": "retained",
+  "exit_time_s": null,
+  "sampled_max_radius_m": 0.004530589409019642,
+  "windows": {
+    "1.0": {
+      "pre_energy_J": 2.851424844838007e-20,
+      "post_energy_J": 2.851286892467243e-20,
+      "post_pre_gain": 0.9999516198468238,
+      "post_energy_relative_std": 0.0003921869937299176,
+      "post_peak_radius_m": 0.004498089166898586,
+      "post_max_slow_radius_m": 0.004498800860923074,
+      "post_peak_count": 3,
+      "unmodulated_period_s": null,
+      "unmodulated_period_relative_std": null
+    },
+    "2.0": {
+      "pre_energy_J": 2.8473520792111744e-20,
+      "post_energy_J": 2.846155819138794e-20,
+      "post_pre_gain": 0.9995798692823713,
+      "post_energy_relative_std": 0.0022038841377168723,
+      "post_peak_radius_m": 0.004498048218455458,
+      "post_max_slow_radius_m": 0.004498765229517116,
+      "post_peak_count": 3,
+      "unmodulated_period_s": null,
+      "unmodulated_period_relative_std": null
+    }
+  },
+  "radial_model_post_pre_gain": 1.0000029562855766,
+  "normalized_U2_dose_s": 0.009448949529565537,
+  "checkpoint_sha256": "c5c2dfefefeb78666c783873dacaddda3e16113f261204ea6dbb33b3952e384d",
+  "analysis_sha256": "51709ea8aaf22138681d6cc1d6e0d3d438bc2cbcd01b074c84d34bf33332653d"
+}

@@ -1,0 +1,119 @@
+{
+  "config_hash": "7be381dcdc075b52",
+  "state": [
+    0.4615541961606522,
+    0.1936624391441306,
+    -0.0003845632891208244,
+    -0.0008785756726293929
+  ],
+  "reached_reference_cycles": 1684.8950049529717,
+  "status": "retained",
+  "complete": true,
+  "nfev": 1617784,
+  "wall_s": 66.40578589999677,
+  "segments": [
+    {
+      "file": "segments/00000.npz",
+      "sha256": "194224e9482d11d02e27d23d885cbe87e3a4ecf793654f77a56141a785adfc77",
+      "start_reference_cycles": 0.0,
+      "end_reference_cycles": 100.0
+    },
+    {
+      "file": "segments/00001.npz",
+      "sha256": "dd048f9c38146b10b909935f63b4b9404691830602f37aa344b45afb7a0830ee",
+      "start_reference_cycles": 100.0,
+      "end_reference_cycles": 200.0
+    },
+    {
+      "file": "segments/00002.npz",
+      "sha256": "dbbe12a8054cbdd4df8d317960ad8048fce56a3ad2eb6aff999bfa145e0f889b",
+      "start_reference_cycles": 200.0,
+      "end_reference_cycles": 300.0
+    },
+    {
+      "file": "segments/00003.npz",
+      "sha256": "ccc2c4bc20c22633126e7e61f9aa2c9be171d3a1eb5cc34865651dd2762ae3cf",
+      "start_reference_cycles": 300.0,
+      "end_reference_cycles": 400.0
+    },
+    {
+      "file": "segments/00004.npz",
+      "sha256": "9107065c373e31eef52530b851ea77f0acee8fe44959a38a28de4cd65147c982",
+      "start_reference_cycles": 400.0,
+      "end_reference_cycles": 499.99999999999994
+    },
+    {
+      "file": "segments/00005.npz",
+      "sha256": "7126a0fdef12f1e685ab1769c78ef46e03f61ad938059f360ae8a5f9ea1dca20",
+      "start_reference_cycles": 499.99999999999994,
+      "end_reference_cycles": 600.0
+    },
+    {
+      "file": "segments/00006.npz",
+      "sha256": "8d8682e47741f61aef330c0bead7c51b650d3130cb3b8c4b22a1e4fa0460fbe3",
+      "start_reference_cycles": 600.0,
+      "end_reference_cycles": 700.0
+    },
+    {
+      "file": "segments/00007.npz",
+      "sha256": "6425d9dcde0c6926b426d59033a7fa961497da5cfba138c10becc6bd17ab8a96",
+      "start_reference_cycles": 700.0,
+      "end_reference_cycles": 800.0000000000001
+    },
+    {
+      "file": "segments/00008.npz",
+      "sha256": "8043b471c06f46f97dbbc72fc5232346ca902f2cd6f2dc7ed1868a72b31e2bf4",
+      "start_reference_cycles": 800.0000000000001,
+      "end_reference_cycles": 900.0
+    },
+    {
+      "file": "segments/00009.npz",
+      "sha256": "d736312408ca70b669a66fe1533265b7dd74d3efe550e4bcb5c00ebf239f5c31",
+      "start_reference_cycles": 900.0,
+      "end_reference_cycles": 1000.0
+    },
+    {
+      "file": "segments/00010.npz",
+      "sha256": "44bc7511ee087968d41df2003da3a07528fc33e25e63c644d9549ce41967feb1",
+      "start_reference_cycles": 1000.0,
+      "end_reference_cycles": 1100.0
+    },
+    {
+      "file": "segments/00011.npz",
+      "sha256": "cefa9f5882c49a4a846e14f3e6c8b0b220af27399c741d5973cfe3e28bf4b71e",
+      "start_reference_cycles": 1100.0,
+      "end_reference_cycles": 1200.0
+    },
+    {
+      "file": "segments/00012.npz",
+      "sha256": "e471605aca9d2189a4f7494445be216623990282118c49274eccb2fee604906c",
+      "start_reference_cycles": 1200.0,
+      "end_reference_cycles": 1300.0
+    },
+    {
+      "file": "segments/00013.npz",
+      "sha256": "a21c38ddf0275c33580bdb8c0ed6f85a7df3ffc50ffa817f09eedb8c65926870",
+      "start_reference_cycles": 1300.0,
+      "end_reference_cycles": 1400.0
+    },
+    {
+      "file": "segments/00014.npz",
+      "sha256": "5b978ab6671e11c3cf0cd8fa3407e8c6e5bc9ea2d79be903b2bf154752f90a7d",
+      "start_reference_cycles": 1400.0,
+      "end_reference_cycles": 1500.0
+    },
+    {
+      "file": "segments/00015.npz",
+      "sha256": "25dea1f3d2c87b6e8196525dfdc52955ba65004414b4ed4246a0f55ad82df604",
+      "start_reference_cycles": 1500.0,
+      "end_reference_cycles": 1600.0
+    },
+    {
+      "file": "segments/00016.npz",
+      "sha256": "87ce08e25e7ba41b7ec07f6b0f18b01649f96bd70a51ff075b47277ef20cee9f",
+      "start_reference_cycles": 1600.0,
+      "end_reference_cycles": 1684.8950049529717
+    }
+  ],
+  "sampled_max_radius_rho": 0.500872291667604
+}

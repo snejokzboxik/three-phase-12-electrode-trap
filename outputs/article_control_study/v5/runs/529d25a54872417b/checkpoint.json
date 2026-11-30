@@ -1,0 +1,66 @@
+{
+  "config_hash": "529d25a54872417b",
+  "state": [
+    0.02455942600676311,
+    0.02545879336656499,
+    -0.0020277257109243135,
+    -0.002922569523726583
+  ],
+  "status": "retained",
+  "complete": true,
+  "reached_reference_cycles": 1195.0625,
+  "segments": [
+    {
+      "file": "segments/00000.npz",
+      "sha256": "db080c622054eb9aa351b3f559de97ad05bcb977500843ebb59964ef37f831df"
+    },
+    {
+      "file": "segments/00001.npz",
+      "sha256": "2ff758953494e22f44f755a8a45510814ffb094554707a550931a907c2220bdb"
+    },
+    {
+      "file": "segments/00002.npz",
+      "sha256": "30b50fb68bb30171feac8716158d5ca436a466fe499731519e8b6663899d7516"
+    },
+    {
+      "file": "segments/00003.npz",
+      "sha256": "5b9a4213b20b59178e41794bd69db945adb74cd66cf92b43b62b8a2df25820e0"
+    },
+    {
+      "file": "segments/00004.npz",
+      "sha256": "c24170b54c2320d8018346b6a09d3bd9ad4a1baa7191d0daf6bf8abc802d8218"
+    },
+    {
+      "file": "segments/00005.npz",
+      "sha256": "b155974ddb75c4fab865d431f2b436ed3dbe0f72bfd2dff2a9d68f7798e2b8f8"
+    },
+    {
+      "file": "segments/00006.npz",
+      "sha256": "c4c4bf9a074360ec7724ba1520a31e4915933612cf775bdc83677789bfec9fde"
+    },
+    {
+      "file": "segments/00007.npz",
+      "sha256": "3f8ad0d37fbb00976d37afcda1164c034c5cf640df7c5cd248736e7543a29b43"
+    },
+    {
+      "file": "segments/00008.npz",
+      "sha256": "f7c574d6733d896f1e8627c2e4be46ed9f7c1b5baffa0bd4f6ad919cff7a0871"
+    },
+    {
+      "file": "segments/00009.npz",
+      "sha256": "fd9ea3b15d8748d4e896f48fe0dc77bad1a300512342c5b172d0535dc03f9a36"
+    },
+    {
+      "file": "segments/00010.npz",
+      "sha256": "8ac1058821e3f35e0f6064e0a1e860eba1a5997b30b2574c90f2d49ebfec93bb"
+    },
+    {
+      "file": "segments/00011.npz",
+      "sha256": "6187a758e15e328e1e707190ea8fa165f040f6f7499a374ac6ddb01e9c95037b"
+    }
+  ],
+  "nfev": 1179729,
+  "wall_s": 47.87505130000318,
+  "sampled_max_radius_rho": 0.5752679918995388,
+  "exit_time_s": null
+}

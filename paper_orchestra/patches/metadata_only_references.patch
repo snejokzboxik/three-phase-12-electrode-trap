@@ -1,0 +1,59 @@
+diff --git a/methods/agents/literature_review_agent.py b/methods/agents/literature_review_agent.py
+index f449b11..3781557 100644
+--- a/methods/agents/literature_review_agent.py
++++ b/methods/agents/literature_review_agent.py
+@@ -54,6 +54,9 @@ class PaperData(BaseModel):
+     volume: Optional[str] = None
+     pages: Optional[str] = None
+     publication_date: Optional[str] = None
++    doi: Optional[str] = None
++    url: Optional[str] = None
++    metadata_source: Optional[str] = None
+ 
+ 
+ class WriterOutput(BaseModel):
+@@ -341,8 +344,8 @@ class HybridLiteratureAgent:
+                 if not self._is_paper_allowed(s2_data, cutoff_date):
+                     return
+ 
+-                if not s2_data.get("abstract", ""):
+-                    return
++                # Verified metadata may lack an abstract. Keep the reference;
++                # its empty abstract is not evidence for content claims.
+ 
+                 authors_list = [a["name"] for a in s2_data.get("authors", [])]
+                 j_info = s2_data.get("journal") or {}
+@@ -369,6 +372,9 @@ class HybridLiteratureAgent:
+                     volume=j_info.get("volume"),
+                     pages=j_info.get("pages"),
+                     publication_date=s2_data.get("publicationDate"),
++                    doi=s2_data.get("doi"),
++                    url=s2_data.get("url"),
++                    metadata_source=s2_data.get("metadata_source"),
+                 )
+ 
+                 final_norm_title = self._normalize_title(full_obj.title)
+@@ -563,6 +569,10 @@ class HybridLiteratureAgent:
+                 entry += f",\n  volume={{{p.volume}}}"
+             if p.pages:
+                 entry += f",\n  pages={{{p.pages}}}"
++            if p.doi:
++                entry += f",\n  doi={{{p.doi}}}"
++            if p.url:
++                entry += f",\n  url={{{p.url}}}"
+             entry += "\n}"
+             entries.append(entry)
+         return "\n\n".join(entries)
+@@ -576,9 +586,11 @@ class HybridLiteratureAgent:
+                 "venue": p.venue,
+                 "year": p.year,
+                 "abstract": p.abstract.strip(),
++                "metadata_source": p.metadata_source,
++                "doi": p.doi,
++                "content_evidence": "abstract_only" if p.abstract else "metadata_only; read primary source before content claims",
+             }
+             for p in papers
+-            if p.abstract
+         }
+ 
+     def _save_outputs(self, latex, bibtex, citation_map, outline, outline_path):

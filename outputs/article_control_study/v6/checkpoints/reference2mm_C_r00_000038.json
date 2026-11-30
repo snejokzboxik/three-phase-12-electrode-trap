@@ -1,0 +1,27 @@
+{
+  "case_id": "reference2mm_C_r00_000038",
+  "panel": "reference2mm",
+  "kind": "C",
+  "model": "C_h50_scale1",
+  "sample_id": "r00_000038",
+  "physics_hash": "d97596c46e26232cf40a480a5f7a664f19d273bc6c4a18a956111bdb7b9f394e",
+  "status": "escaped",
+  "complete": true,
+  "horizon_RF": 1000,
+  "reached_RF": 1.4343772381557278,
+  "escape_RF": 1.4343772381557278,
+  "state_dimensionless": [
+    0.7963635459954417,
+    -0.6048182393162148,
+    0.16073971742158982,
+    -0.32298960735084076
+  ],
+  "max_radius_sampled_rho": 1.0,
+  "nfev": 1580,
+  "steps": 107,
+  "hidden_exit": false,
+  "voltage_V": 3020.0801074642045,
+  "origin": "compiled_dop853",
+  "wall_s": 0.0005338999999366933,
+  "message": ""
+}

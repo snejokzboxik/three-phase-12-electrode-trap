@@ -1,0 +1,66 @@
+{
+  "config_hash": "2aa327f506d4299b",
+  "state": [
+    0.0278760909594653,
+    0.03006687316649216,
+    -0.0020369215761372296,
+    -0.002908942714520856
+  ],
+  "status": "retained",
+  "complete": true,
+  "reached_reference_cycles": 1195.0625,
+  "segments": [
+    {
+      "file": "segments/00000.npz",
+      "sha256": "d593778de9ef85b2a833dcb9bd037e9003bd3375532ef0aa8630071bfb7f27fc"
+    },
+    {
+      "file": "segments/00001.npz",
+      "sha256": "ad628f6c02757ae5f5269c518420168e6cfb6824729f053b5fd9b73a2847d408"
+    },
+    {
+      "file": "segments/00002.npz",
+      "sha256": "8abee00605f6b3f086dbf63beeb8f986874e8681f8c1f2978ff6c05dd25bf382"
+    },
+    {
+      "file": "segments/00003.npz",
+      "sha256": "7394bf39cbcba545691a492bc8342cae2d30acbe96bbc51a52acf9dd5c2aec6f"
+    },
+    {
+      "file": "segments/00004.npz",
+      "sha256": "78d79a02df4370c1b329f6f2533d227b48c3927b5957475eadb51066b312779f"
+    },
+    {
+      "file": "segments/00005.npz",
+      "sha256": "f80ccb7bbf42499e7895ec4e642e0ccede0598202d717bee4bbe33d55ec78f84"
+    },
+    {
+      "file": "segments/00006.npz",
+      "sha256": "a361b8e53fc7c838238d77035dbe0593dce8da3d657bee263d806d01d736cc7b"
+    },
+    {
+      "file": "segments/00007.npz",
+      "sha256": "896b169ed94dc487a9e7e3c81f345d49913915e59d1997fc1aeec669e882f0e8"
+    },
+    {
+      "file": "segments/00008.npz",
+      "sha256": "56a6e30fd77f596a86ef96239c78b0aafe3aeee5f59813b3012d5429a90dd9af"
+    },
+    {
+      "file": "segments/00009.npz",
+      "sha256": "13c913942218f32a3cfc8c50b81c6653611dffe2064ae7948ce234c180985d52"
+    },
+    {
+      "file": "segments/00010.npz",
+      "sha256": "09af7938635be1cd1fa4ef627a31d8d39659f1ee77373de7f5a54c9d1e5f9012"
+    },
+    {
+      "file": "segments/00011.npz",
+      "sha256": "deeb11fa9bbac9564f5a0dd967f565e8f48b099401cbb8895346d0ee652fd249"
+    }
+  ],
+  "nfev": 1179729,
+  "wall_s": 45.94212229999903,
+  "sampled_max_radius_rho": 0.5754005846614771,
+  "exit_time_s": null
+}

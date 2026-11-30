@@ -1,0 +1,455 @@
+{
+  "source_index_sha256": "d5a4ddaf8aeb006e2d28b5873b192aece6083376f317a411ad239e694c754299",
+  "model_sha256": "abdade855393c7c4309498eb50fcc90a528b5074d3618805f016a1bedad2a28f",
+  "scope": "no RF endpoint input; only previously measured unmodulated period and p=6/10",
+  "rows": [
+    {
+      "key": "628fabbde0317866",
+      "scheme": "R",
+      "role": "constant",
+      "depth": 0.0,
+      "frequency_ratio": 0.0,
+      "post_energy_ratio": 0.9999999999999248
+    },
+    {
+      "key": "eee64b2e8ae254e2",
+      "scheme": "R",
+      "role": "power",
+      "depth": 0.01,
+      "frequency_ratio": 0.0,
+      "post_energy_ratio": 1.000000004779124
+    },
+    {
+      "key": "31ebd78a12056d37",
+      "scheme": "R",
+      "role": "power",
+      "depth": 0.05,
+      "frequency_ratio": 0.0,
+      "post_energy_ratio": 1.0000029562855766
+    },
+    {
+      "key": "9198e5a5008424c8",
+      "scheme": "R",
+      "role": "power",
+      "depth": 0.15,
+      "frequency_ratio": 0.0,
+      "post_energy_ratio": 1.000218526659679
+    },
+    {
+      "key": "3dd516edc0b726df",
+      "scheme": "R",
+      "role": "map",
+      "depth": 0.01,
+      "frequency_ratio": 1.0,
+      "post_energy_ratio": 0.9873549396638597
+    },
+    {
+      "key": "a9f64eb90b22f3d8",
+      "scheme": "R",
+      "role": "map",
+      "depth": 0.01,
+      "frequency_ratio": 1.5,
+      "post_energy_ratio": 1.0018921575664292
+    },
+    {
+      "key": "3e1bc81bf7afa23e",
+      "scheme": "R",
+      "role": "map",
+      "depth": 0.01,
+      "frequency_ratio": 1.8,
+      "post_energy_ratio": 0.9651108600075563
+    },
+    {
+      "key": "6f9d05073d7cea56",
+      "scheme": "R",
+      "role": "map",
+      "depth": 0.01,
+      "frequency_ratio": 2.0,
+      "post_energy_ratio": 1.172834246127297
+    },
+    {
+      "key": "09d5561402546586",
+      "scheme": "R",
+      "role": "map",
+      "depth": 0.01,
+      "frequency_ratio": 2.2,
+      "post_energy_ratio": 0.9798448221777449
+    },
+    {
+      "key": "63e5523655042cba",
+      "scheme": "R",
+      "role": "map",
+      "depth": 0.01,
+      "frequency_ratio": 2.5,
+      "post_energy_ratio": 0.996919238027235
+    },
+    {
+      "key": "c3d104e051aa0505",
+      "scheme": "R",
+      "role": "map",
+      "depth": 0.01,
+      "frequency_ratio": 3.0,
+      "post_energy_ratio": 0.9733369407453676
+    },
+    {
+      "key": "27b8787fccac2bf3",
+      "scheme": "R",
+      "role": "map",
+      "depth": 0.01,
+      "frequency_ratio": 4.0,
+      "post_energy_ratio": 1.0565995706363582
+    },
+    {
+      "key": "fc9aa72bd7ca97dc",
+      "scheme": "R",
+      "role": "map",
+      "depth": 0.05,
+      "frequency_ratio": 1.0,
+      "post_energy_ratio": 0.9357170598443677
+    },
+    {
+      "key": "e03baefdf96119dd",
+      "scheme": "R",
+      "role": "map",
+      "depth": 0.05,
+      "frequency_ratio": 1.5,
+      "post_energy_ratio": 1.0263573893357523
+    },
+    {
+      "key": "8651bcc497badb3d",
+      "scheme": "R",
+      "role": "map",
+      "depth": 0.05,
+      "frequency_ratio": 1.8,
+      "post_energy_ratio": 0.5652280590049786
+    },
+    {
+      "key": "d06801f34a34aefd",
+      "scheme": "R",
+      "role": "map",
+      "depth": 0.05,
+      "frequency_ratio": 2.0,
+      "post_energy_ratio": 0.8168755805772132
+    },
+    {
+      "key": "fd485a82980243db",
+      "scheme": "R",
+      "role": "map",
+      "depth": 0.05,
+      "frequency_ratio": 2.2,
+      "post_energy_ratio": 1.8992062132491019
+    },
+    {
+      "key": "d74555302a4955ba",
+      "scheme": "R",
+      "role": "map",
+      "depth": 0.05,
+      "frequency_ratio": 2.5,
+      "post_energy_ratio": 0.9491959248301108
+    },
+    {
+      "key": "0f42108abe114878",
+      "scheme": "R",
+      "role": "map",
+      "depth": 0.05,
+      "frequency_ratio": 3.0,
+      "post_energy_ratio": 0.9555742314346491
+    },
+    {
+      "key": "0660755eb4791223",
+      "scheme": "R",
+      "role": "map",
+      "depth": 0.05,
+      "frequency_ratio": 4.0,
+      "post_energy_ratio": 0.9104504807831626
+    },
+    {
+      "key": "203b529c801ed4e3",
+      "scheme": "R",
+      "role": "map",
+      "depth": 0.15,
+      "frequency_ratio": 1.0,
+      "post_energy_ratio": 0.8758677281837427
+    },
+    {
+      "key": "b2dc847e98edd858",
+      "scheme": "R",
+      "role": "map",
+      "depth": 0.15,
+      "frequency_ratio": 1.5,
+      "post_energy_ratio": 0.6281500465262514
+    },
+    {
+      "key": "00304ea589fe4da6",
+      "scheme": "R",
+      "role": "map",
+      "depth": 0.15,
+      "frequency_ratio": 1.8,
+      "post_energy_ratio": 0.9773069517118421
+    },
+    {
+      "key": "c6ad115c044d13c9",
+      "scheme": "R",
+      "role": "map",
+      "depth": 0.15,
+      "frequency_ratio": 2.0,
+      "post_energy_ratio": 1.3245382872164015
+    },
+    {
+      "key": "eec96a6f2ee269bf",
+      "scheme": "R",
+      "role": "map",
+      "depth": 0.15,
+      "frequency_ratio": 2.2,
+      "post_energy_ratio": 1.0315438211238463
+    },
+    {
+      "key": "b5e047d4b1d3624a",
+      "scheme": "R",
+      "role": "map",
+      "depth": 0.15,
+      "frequency_ratio": 2.5,
+      "post_energy_ratio": 0.8376089874904478
+    },
+    {
+      "key": "bd6ef3163bea61e0",
+      "scheme": "R",
+      "role": "map",
+      "depth": 0.15,
+      "frequency_ratio": 3.0,
+      "post_energy_ratio": 1.20710674836707
+    },
+    {
+      "key": "5a498b7244fdc783",
+      "scheme": "R",
+      "role": "map",
+      "depth": 0.15,
+      "frequency_ratio": 4.0,
+      "post_energy_ratio": 0.8998930247150333
+    },
+    {
+      "key": "347d16fca66cff18",
+      "scheme": "D",
+      "role": "constant",
+      "depth": 0.0,
+      "frequency_ratio": 0.0,
+      "post_energy_ratio": 0.9999999999958398
+    },
+    {
+      "key": "e428c90f1bc7f27e",
+      "scheme": "D",
+      "role": "power",
+      "depth": 0.01,
+      "frequency_ratio": 0.0,
+      "post_energy_ratio": 1.0000000021799715
+    },
+    {
+      "key": "67bce6f3355e1d1b",
+      "scheme": "D",
+      "role": "power",
+      "depth": 0.05,
+      "frequency_ratio": 0.0,
+      "post_energy_ratio": 1.0000013528055565
+    },
+    {
+      "key": "d2dd1a457cf2eb02",
+      "scheme": "D",
+      "role": "power",
+      "depth": 0.15,
+      "frequency_ratio": 0.0,
+      "post_energy_ratio": 1.000101360095323
+    },
+    {
+      "key": "573dc507b956b72e",
+      "scheme": "D",
+      "role": "map",
+      "depth": 0.01,
+      "frequency_ratio": 1.0,
+      "post_energy_ratio": 0.9905776474489121
+    },
+    {
+      "key": "fbdbfc4797e1f507",
+      "scheme": "D",
+      "role": "map",
+      "depth": 0.01,
+      "frequency_ratio": 1.5,
+      "post_energy_ratio": 1.001190210082344
+    },
+    {
+      "key": "71e031ca382e8322",
+      "scheme": "D",
+      "role": "map",
+      "depth": 0.01,
+      "frequency_ratio": 1.8,
+      "post_energy_ratio": 0.9754497477276343
+    },
+    {
+      "key": "35b9408b0e600fa4",
+      "scheme": "D",
+      "role": "map",
+      "depth": 0.01,
+      "frequency_ratio": 2.0,
+      "post_energy_ratio": 1.1350306878896035
+    },
+    {
+      "key": "76aeac1117457adb",
+      "scheme": "D",
+      "role": "map",
+      "depth": 0.01,
+      "frequency_ratio": 2.2,
+      "post_energy_ratio": 0.9851010079634032
+    },
+    {
+      "key": "301aebe6a737a778",
+      "scheme": "D",
+      "role": "map",
+      "depth": 0.01,
+      "frequency_ratio": 2.5,
+      "post_energy_ratio": 0.9973184345352553
+    },
+    {
+      "key": "1222ea1d3b9385cf",
+      "scheme": "D",
+      "role": "map",
+      "depth": 0.01,
+      "frequency_ratio": 3.0,
+      "post_energy_ratio": 0.9763091851486528
+    },
+    {
+      "key": "0df5579b6f3738f3",
+      "scheme": "D",
+      "role": "map",
+      "depth": 0.01,
+      "frequency_ratio": 4.0,
+      "post_energy_ratio": 1.025485151465326
+    },
+    {
+      "key": "8eea9e7b8dd09c50",
+      "scheme": "D",
+      "role": "map",
+      "depth": 0.05,
+      "frequency_ratio": 1.0,
+      "post_energy_ratio": 0.9524033801275853
+    },
+    {
+      "key": "35e33ac89e467788",
+      "scheme": "D",
+      "role": "map",
+      "depth": 0.05,
+      "frequency_ratio": 1.5,
+      "post_energy_ratio": 1.0207624923589493
+    },
+    {
+      "key": "ffec43a38ef23b01",
+      "scheme": "D",
+      "role": "map",
+      "depth": 0.05,
+      "frequency_ratio": 1.8,
+      "post_energy_ratio": 0.6698976462225373
+    },
+    {
+      "key": "a4d911616ef4e903",
+      "scheme": "D",
+      "role": "map",
+      "depth": 0.05,
+      "frequency_ratio": 2.0,
+      "post_energy_ratio": 0.8841810636687151
+    },
+    {
+      "key": "6ffeea85397dffcd",
+      "scheme": "D",
+      "role": "map",
+      "depth": 0.05,
+      "frequency_ratio": 2.2,
+      "post_energy_ratio": 1.5853787077235306
+    },
+    {
+      "key": "9e42a6bf9d4f5999",
+      "scheme": "D",
+      "role": "map",
+      "depth": 0.05,
+      "frequency_ratio": 2.5,
+      "post_energy_ratio": 0.9485250951367893
+    },
+    {
+      "key": "0224992611bbd83d",
+      "scheme": "D",
+      "role": "map",
+      "depth": 0.05,
+      "frequency_ratio": 3.0,
+      "post_energy_ratio": 0.9704584997049857
+    },
+    {
+      "key": "2ecc6fa2e244cb51",
+      "scheme": "D",
+      "role": "map",
+      "depth": 0.05,
+      "frequency_ratio": 4.0,
+      "post_energy_ratio": 1.038897687209127
+    },
+    {
+      "key": "e8432b990bc76626",
+      "scheme": "D",
+      "role": "map",
+      "depth": 0.15,
+      "frequency_ratio": 1.0,
+      "post_energy_ratio": 0.8991675024783008
+    },
+    {
+      "key": "c32049982dc303dc",
+      "scheme": "D",
+      "role": "map",
+      "depth": 0.15,
+      "frequency_ratio": 1.5,
+      "post_energy_ratio": 0.7412214147363037
+    },
+    {
+      "key": "dae77c9109726160",
+      "scheme": "D",
+      "role": "map",
+      "depth": 0.15,
+      "frequency_ratio": 1.8,
+      "post_energy_ratio": 0.8332437361802444
+    },
+    {
+      "key": "9ce1206dc448bddb",
+      "scheme": "D",
+      "role": "map",
+      "depth": 0.15,
+      "frequency_ratio": 2.0,
+      "post_energy_ratio": 1.070467603580017
+    },
+    {
+      "key": "52e217949f4f5c12",
+      "scheme": "D",
+      "role": "map",
+      "depth": 0.15,
+      "frequency_ratio": 2.2,
+      "post_energy_ratio": 0.84740123233886
+    },
+    {
+      "key": "4bfd0e1785b5dbd4",
+      "scheme": "D",
+      "role": "map",
+      "depth": 0.15,
+      "frequency_ratio": 2.5,
+      "post_energy_ratio": 1.13060499513125
+    },
+    {
+      "key": "24b58934a60f4ac5",
+      "scheme": "D",
+      "role": "map",
+      "depth": 0.15,
+      "frequency_ratio": 3.0,
+      "post_energy_ratio": 0.960763600952079
+    },
+    {
+      "key": "a56904797283e31a",
+      "scheme": "D",
+      "role": "map",
+      "depth": 0.15,
+      "frequency_ratio": 4.0,
+      "post_energy_ratio": 0.8333167530297562
+    }
+  ]
+}

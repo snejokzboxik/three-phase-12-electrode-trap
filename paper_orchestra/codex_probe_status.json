@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "provider": "codex",
+  "text_JSON": true,
+  "PDF_text_and_all_pages": true,
+  "image_inputs": true,
+  "live_search": true,
+  "Gemini_API_calls": 0,
+  "OpenRouter_API_calls": 0,
+  "Codex_started_calls": 4,
+  "full_manuscript_started": false,
+  "vision_result": {
+    "ok": true,
+    "pdf_title": "Layout validation for the twelve-electrode RF-trap manuscript",
+    "schemes": [
+      "R",
+      "S",
+      "D"
+    ]
+  },
+  "search_result": {
+    "journal": "Physical Review E",
+    "scope_topic": "Plasma physics",
+    "source_url": "https://journals.aps.org/pre/about"
+  },
+  "bibliography_metadata": true,
+  "metadata_source": "Crossref",
+  "metadata_doi": "10.1103/revmodphys.62.531",
+  "metadata_adapter_sha256": "4c759e44c09d508e0e81e0953bddfdacb03c8ed839396a6272d78f0f8ab0cd7b",
+  "adapter_sha256": "52db15f3c53ef8c185d16e4699b731a1815ce654f8e3c85e651e463263ee290c",
+  "entrypoint_sha256": "018065dd47825d461bcc8f27155f5648420d920fe0b56e03bea2c06630ce6885"
+}

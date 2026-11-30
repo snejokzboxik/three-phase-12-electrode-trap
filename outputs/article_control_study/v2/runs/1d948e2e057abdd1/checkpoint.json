@@ -1,0 +1,119 @@
+{
+  "config_hash": "1d948e2e057abdd1",
+  "state": [
+    0.1817505185320685,
+    0.07632172374727073,
+    0.0007627723684862487,
+    0.0003133797319399002
+  ],
+  "reached_reference_cycles": 1684.8950049529717,
+  "status": "retained",
+  "complete": true,
+  "nfev": 1617784,
+  "wall_s": 66.28452200000174,
+  "segments": [
+    {
+      "file": "segments/00000.npz",
+      "sha256": "194224e9482d11d02e27d23d885cbe87e3a4ecf793654f77a56141a785adfc77",
+      "start_reference_cycles": 0.0,
+      "end_reference_cycles": 100.0
+    },
+    {
+      "file": "segments/00001.npz",
+      "sha256": "dd048f9c38146b10b909935f63b4b9404691830602f37aa344b45afb7a0830ee",
+      "start_reference_cycles": 100.0,
+      "end_reference_cycles": 200.0
+    },
+    {
+      "file": "segments/00002.npz",
+      "sha256": "dbbe12a8054cbdd4df8d317960ad8048fce56a3ad2eb6aff999bfa145e0f889b",
+      "start_reference_cycles": 200.0,
+      "end_reference_cycles": 300.0
+    },
+    {
+      "file": "segments/00003.npz",
+      "sha256": "ccc2c4bc20c22633126e7e61f9aa2c9be171d3a1eb5cc34865651dd2762ae3cf",
+      "start_reference_cycles": 300.0,
+      "end_reference_cycles": 400.0
+    },
+    {
+      "file": "segments/00004.npz",
+      "sha256": "97a0178d17c7b4a2f86fe2a389bfcc41cee4282cd0e0b82106a44620c2afc9cc",
+      "start_reference_cycles": 400.0,
+      "end_reference_cycles": 499.99999999999994
+    },
+    {
+      "file": "segments/00005.npz",
+      "sha256": "afcbda96f05ffe2fa7e0a1df0a800a7429b7d93d8d565ea1f493f967e09a5686",
+      "start_reference_cycles": 499.99999999999994,
+      "end_reference_cycles": 600.0
+    },
+    {
+      "file": "segments/00006.npz",
+      "sha256": "540b62f59ddec102897ae6eff4c060feaa18316b9c1cc707becb7d2dbb4551b1",
+      "start_reference_cycles": 600.0,
+      "end_reference_cycles": 700.0
+    },
+    {
+      "file": "segments/00007.npz",
+      "sha256": "a323ccd5944a08f26f3d5669c37a8913645c3f4043a765f4c2cb0d97e36ff7f3",
+      "start_reference_cycles": 700.0,
+      "end_reference_cycles": 800.0000000000001
+    },
+    {
+      "file": "segments/00008.npz",
+      "sha256": "1c3cdbe8b9e12c9e313cce53e94c90f2311932b64f365e8d57d3593eb6b80d70",
+      "start_reference_cycles": 800.0000000000001,
+      "end_reference_cycles": 900.0
+    },
+    {
+      "file": "segments/00009.npz",
+      "sha256": "bbbb15224f8824e64addf744f738fa64b99bd30ff255eb4af31cbdbb5baefb7c",
+      "start_reference_cycles": 900.0,
+      "end_reference_cycles": 1000.0
+    },
+    {
+      "file": "segments/00010.npz",
+      "sha256": "8af77231608e9e425887a12362858ddf1c449784664037a9391d9b01fb88208e",
+      "start_reference_cycles": 1000.0,
+      "end_reference_cycles": 1100.0
+    },
+    {
+      "file": "segments/00011.npz",
+      "sha256": "9a407f2670988cb0d60a18a8577b2bfd9af563741b07c33f4fddf8305cdefaad",
+      "start_reference_cycles": 1100.0,
+      "end_reference_cycles": 1200.0
+    },
+    {
+      "file": "segments/00012.npz",
+      "sha256": "da4b257bc07f6a37834aa6dcd5a436a687ff268d9c805f54340ee9244decead0",
+      "start_reference_cycles": 1200.0,
+      "end_reference_cycles": 1300.0
+    },
+    {
+      "file": "segments/00013.npz",
+      "sha256": "4fb7bb668a118d62430c6a5579c04ed20795a66eb7b9bd7c0a089ab44561c381",
+      "start_reference_cycles": 1300.0,
+      "end_reference_cycles": 1400.0
+    },
+    {
+      "file": "segments/00014.npz",
+      "sha256": "4943dbf50e65339cc1b6747c521370b900d6d87a850e45dffa82e19ea47bdd65",
+      "start_reference_cycles": 1400.0,
+      "end_reference_cycles": 1500.0
+    },
+    {
+      "file": "segments/00015.npz",
+      "sha256": "f6846fda7fc10d08659d3828d95f80693655e813728c2ebc7991b1d572ed4b8a",
+      "start_reference_cycles": 1500.0,
+      "end_reference_cycles": 1600.0
+    },
+    {
+      "file": "segments/00016.npz",
+      "sha256": "586729b544690ef6576086fa23d31b04a9738d6a0294af438b6ae1fa8ca150e4",
+      "start_reference_cycles": 1600.0,
+      "end_reference_cycles": 1684.8950049529717
+    }
+  ],
+  "sampled_max_radius_rho": 0.5204924129154072
+}

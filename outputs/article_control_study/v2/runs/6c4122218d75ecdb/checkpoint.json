@@ -1,0 +1,221 @@
+{
+  "config_hash": "6c4122218d75ecdb",
+  "state": [
+    0.4593953458365803,
+    0.1996594099001354,
+    -0.00013794730395066675,
+    -0.00026979524239478217
+  ],
+  "reached_reference_cycles": 3369.7900099059434,
+  "status": "retained",
+  "complete": true,
+  "nfev": 6470573,
+  "wall_s": 262.0736015000002,
+  "segments": [
+    {
+      "file": "segments/00000.npz",
+      "sha256": "05133416ab92f5650f60ac152cb6745c2250a5e8a4b0571834670b171b04b541",
+      "start_reference_cycles": 0.0,
+      "end_reference_cycles": 100.0
+    },
+    {
+      "file": "segments/00001.npz",
+      "sha256": "38e832e8b70873a38610adc8d21b3d4048f14166954123d04a06746376df7653",
+      "start_reference_cycles": 100.0,
+      "end_reference_cycles": 200.0
+    },
+    {
+      "file": "segments/00002.npz",
+      "sha256": "48000eeaf319b248e49931d50184daf160e3712ad6d95e76bfa6a6e77ca51ae7",
+      "start_reference_cycles": 200.0,
+      "end_reference_cycles": 300.0
+    },
+    {
+      "file": "segments/00003.npz",
+      "sha256": "3ed92574f6cfbcb6142b29812bcdf1eec92924d193af13b24749fc0250a93881",
+      "start_reference_cycles": 300.0,
+      "end_reference_cycles": 400.0
+    },
+    {
+      "file": "segments/00004.npz",
+      "sha256": "c4b9307b58157cc1f3a25468622224924fd72f9789edd368db1848d4963b6cf6",
+      "start_reference_cycles": 400.0,
+      "end_reference_cycles": 499.99999999999994
+    },
+    {
+      "file": "segments/00005.npz",
+      "sha256": "6725265e321b143579ab84fd04c3da42112de9f483dcb67302bb378b607e3ae4",
+      "start_reference_cycles": 499.99999999999994,
+      "end_reference_cycles": 600.0
+    },
+    {
+      "file": "segments/00006.npz",
+      "sha256": "3ee30bb0fcf5f064561c6f3e151d068c10438506c15240d7b09b21594d8f02d5",
+      "start_reference_cycles": 600.0,
+      "end_reference_cycles": 700.0
+    },
+    {
+      "file": "segments/00007.npz",
+      "sha256": "86492de3253098a817075c8c5dc671977226db9b7bddb373d5f2f825652442cd",
+      "start_reference_cycles": 700.0,
+      "end_reference_cycles": 800.0000000000001
+    },
+    {
+      "file": "segments/00008.npz",
+      "sha256": "8c7f9ed159e30fce8e1aa0eaf2ed5f5b7ad65f891747df7ee25a9f27bfc14833",
+      "start_reference_cycles": 800.0000000000001,
+      "end_reference_cycles": 900.0
+    },
+    {
+      "file": "segments/00009.npz",
+      "sha256": "3c1109c0bffacc905dcb756be1976398eb98a46735f1b76a4f7d2b3af832fbf4",
+      "start_reference_cycles": 900.0,
+      "end_reference_cycles": 1000.0
+    },
+    {
+      "file": "segments/00010.npz",
+      "sha256": "22b9c42c92baab472b508d4a3566134a2a35ef2fc6c0a32a9bfd64582d78e64b",
+      "start_reference_cycles": 1000.0,
+      "end_reference_cycles": 1100.0
+    },
+    {
+      "file": "segments/00011.npz",
+      "sha256": "aaa76860439295bc769433652db51aa16fd0af9bda2c1f112e212414f13d28df",
+      "start_reference_cycles": 1100.0,
+      "end_reference_cycles": 1200.0
+    },
+    {
+      "file": "segments/00012.npz",
+      "sha256": "b4830963345aa19e1e89092fd8ccf7bdd33f8c21a9a9e2f6c5441cd25cccc74c",
+      "start_reference_cycles": 1200.0,
+      "end_reference_cycles": 1300.0
+    },
+    {
+      "file": "segments/00013.npz",
+      "sha256": "8bb1a28eedc6497ec48f8a996df07b62fec86f382c12217dca5f1d7f44ba6fed",
+      "start_reference_cycles": 1300.0,
+      "end_reference_cycles": 1400.0
+    },
+    {
+      "file": "segments/00014.npz",
+      "sha256": "7ee0b523a1a076f9c7aad7c35f519ee4b9f1bb77333705ffe9bf535bfa74b2bf",
+      "start_reference_cycles": 1400.0,
+      "end_reference_cycles": 1500.0
+    },
+    {
+      "file": "segments/00015.npz",
+      "sha256": "65b8ebdfcadf8f1c56fb67bfb3950762794b5765fc67a0dda5b2893dbcd015a2",
+      "start_reference_cycles": 1500.0,
+      "end_reference_cycles": 1600.0
+    },
+    {
+      "file": "segments/00016.npz",
+      "sha256": "a716a956bc6e82d900d2c7b8423b9e3de7bbdbd951c0991c3132d9bbd563edb5",
+      "start_reference_cycles": 1600.0,
+      "end_reference_cycles": 1699.9999999999998
+    },
+    {
+      "file": "segments/00017.npz",
+      "sha256": "9e3c60cf6be09dfa5989473b749608a2479c00f670bb6332d1919a1471dbd8b7",
+      "start_reference_cycles": 1699.9999999999998,
+      "end_reference_cycles": 1799.9999999999995
+    },
+    {
+      "file": "segments/00018.npz",
+      "sha256": "bd37a73653b9d0b6e81337221983aa92f90152e32477b4d9ebf68692394ab7c3",
+      "start_reference_cycles": 1799.9999999999995,
+      "end_reference_cycles": 1899.9999999999993
+    },
+    {
+      "file": "segments/00019.npz",
+      "sha256": "46573b5396d018671258a7aea852153c3e5e7ae4f6b515c8685fa261585f732a",
+      "start_reference_cycles": 1899.9999999999993,
+      "end_reference_cycles": 1999.9999999999993
+    },
+    {
+      "file": "segments/00020.npz",
+      "sha256": "78d74a4a9f1c8addc216cf495f83d042ed7e2ba6e90ae683cafba1b428dd27ff",
+      "start_reference_cycles": 1999.9999999999993,
+      "end_reference_cycles": 2099.999999999999
+    },
+    {
+      "file": "segments/00021.npz",
+      "sha256": "7bbdbaa02046d04a045f513b16925444f53c7bab062cb78360063d1e9ee2fb2a",
+      "start_reference_cycles": 2099.999999999999,
+      "end_reference_cycles": 2199.999999999999
+    },
+    {
+      "file": "segments/00022.npz",
+      "sha256": "b10a718327698d5ea9a336240cf85f4156a1eafd0b7f8e293d15e7dfdb28ddc2",
+      "start_reference_cycles": 2199.999999999999,
+      "end_reference_cycles": 2299.999999999999
+    },
+    {
+      "file": "segments/00023.npz",
+      "sha256": "c341cd50752cabea7c0b5a8d36e6d95a2b25a74a8072e62f9ae2967906c465f3",
+      "start_reference_cycles": 2299.999999999999,
+      "end_reference_cycles": 2399.999999999999
+    },
+    {
+      "file": "segments/00024.npz",
+      "sha256": "9cf9e3c22868100e83b6bb00ebe22921d9ce61e3822ab822ca1d29a995083e0c",
+      "start_reference_cycles": 2399.999999999999,
+      "end_reference_cycles": 2499.999999999999
+    },
+    {
+      "file": "segments/00025.npz",
+      "sha256": "3d1213331580448939af374eddc0861d17352f0931efe9ebc9f8ebac2d0913f1",
+      "start_reference_cycles": 2499.999999999999,
+      "end_reference_cycles": 2599.999999999999
+    },
+    {
+      "file": "segments/00026.npz",
+      "sha256": "6e39506740f529f8d94c0501c9823f289d3d25d734ef2322b8edc1e05ce0eca3",
+      "start_reference_cycles": 2599.999999999999,
+      "end_reference_cycles": 2699.999999999999
+    },
+    {
+      "file": "segments/00027.npz",
+      "sha256": "8c513a34961bc2e9b13d5f56f7579f89e6610dbd8392e6138c458d90323b7df0",
+      "start_reference_cycles": 2699.999999999999,
+      "end_reference_cycles": 2799.999999999999
+    },
+    {
+      "file": "segments/00028.npz",
+      "sha256": "81ea802b180b49426a869f24f4978b1e85f93cec82a7d1faf06754d51beb743d",
+      "start_reference_cycles": 2799.999999999999,
+      "end_reference_cycles": 2899.999999999999
+    },
+    {
+      "file": "segments/00029.npz",
+      "sha256": "4d51da2228198097f80de55829b22878cf9270d08a91b8a2408cc73edac6602d",
+      "start_reference_cycles": 2899.999999999999,
+      "end_reference_cycles": 2999.999999999999
+    },
+    {
+      "file": "segments/00030.npz",
+      "sha256": "1a17337abdd105df94faaf4f6c943141d671ba7adfd364ec9c6b58c0fefb1143",
+      "start_reference_cycles": 2999.999999999999,
+      "end_reference_cycles": 3099.9999999999986
+    },
+    {
+      "file": "segments/00031.npz",
+      "sha256": "2a83fbcc8b69c166aeae6eca837196589d033694b0cfed65ad5ce9573fd07f38",
+      "start_reference_cycles": 3099.9999999999986,
+      "end_reference_cycles": 3199.999999999998
+    },
+    {
+      "file": "segments/00032.npz",
+      "sha256": "a98b123d1a9743853884f9fe6b51617402f23cb316a35fb2bb8045062d68d2ed",
+      "start_reference_cycles": 3199.999999999998,
+      "end_reference_cycles": 3299.9999999999977
+    },
+    {
+      "file": "segments/00033.npz",
+      "sha256": "972379fb8de1d2a3d7644714ce8dddf019501ee7e432f39bb6eb776dbbff96f2",
+      "start_reference_cycles": 3299.9999999999977,
+      "end_reference_cycles": 3369.7900099059434
+    }
+  ],
+  "sampled_max_radius_rho": 0.5009351479686329
+}

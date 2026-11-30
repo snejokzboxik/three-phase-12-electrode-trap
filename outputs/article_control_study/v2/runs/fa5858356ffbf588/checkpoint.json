@@ -1,0 +1,119 @@
+{
+  "config_hash": "fa5858356ffbf588",
+  "state": [
+    -0.020799380581263533,
+    -0.06796729000414939,
+    -0.0010155930618388983,
+    -0.0023843805748111654
+  ],
+  "reached_reference_cycles": 1684.8950049529717,
+  "status": "retained",
+  "complete": true,
+  "nfev": 1617784,
+  "wall_s": 62.17079940000258,
+  "segments": [
+    {
+      "file": "segments/00000.npz",
+      "sha256": "a013b0ea54de0f2bb62f6fcc78f789dba37e6aded141485436df6e3b8b57e2c7",
+      "start_reference_cycles": 0.0,
+      "end_reference_cycles": 100.0
+    },
+    {
+      "file": "segments/00001.npz",
+      "sha256": "436f57ccfe5f406ec1e754ea067d302a2934a5ca6d8fbc4b48816e9d3fcd3c43",
+      "start_reference_cycles": 100.0,
+      "end_reference_cycles": 200.0
+    },
+    {
+      "file": "segments/00002.npz",
+      "sha256": "2f95f15104aca45987102c1122cefa641177c8cb11b79b4576582d9327cd5c3d",
+      "start_reference_cycles": 200.0,
+      "end_reference_cycles": 300.0
+    },
+    {
+      "file": "segments/00003.npz",
+      "sha256": "5140cb3bbbe57fa4e2e048d9de600eb59f3d19ed8313693fe3fa75fcf0d91377",
+      "start_reference_cycles": 300.0,
+      "end_reference_cycles": 400.0
+    },
+    {
+      "file": "segments/00004.npz",
+      "sha256": "85733efe2c784c533058d610cdd4acc8901cad3535b8d8196c273fd1dd48f8d9",
+      "start_reference_cycles": 400.0,
+      "end_reference_cycles": 499.99999999999994
+    },
+    {
+      "file": "segments/00005.npz",
+      "sha256": "2262aa8faa1c953eabf8a1d81d4816214dac025c4300ad6d10a4ccf22dce1cd2",
+      "start_reference_cycles": 499.99999999999994,
+      "end_reference_cycles": 600.0
+    },
+    {
+      "file": "segments/00006.npz",
+      "sha256": "d9256bdc8888c7c5c545d64144b8ece4942265b6e675740b17a43e08609baa24",
+      "start_reference_cycles": 600.0,
+      "end_reference_cycles": 700.0
+    },
+    {
+      "file": "segments/00007.npz",
+      "sha256": "42b1d473149f04cd91e30b38c09a0ba3308041e0e5c3e5b94252f0a4d43b9495",
+      "start_reference_cycles": 700.0,
+      "end_reference_cycles": 800.0000000000001
+    },
+    {
+      "file": "segments/00008.npz",
+      "sha256": "fe2ebc45a1d4824a676cc0f36b6863f8f7d09806b107a556392cb18f00175078",
+      "start_reference_cycles": 800.0000000000001,
+      "end_reference_cycles": 900.0
+    },
+    {
+      "file": "segments/00009.npz",
+      "sha256": "740dcc32093bb8e0cf9c0db069c3f2d9ee54d7e20fc793a1c84e0a712112d141",
+      "start_reference_cycles": 900.0,
+      "end_reference_cycles": 1000.0
+    },
+    {
+      "file": "segments/00010.npz",
+      "sha256": "804050c68004f1d08b85a19249087535dfa533d21ba65a23d339882450688c96",
+      "start_reference_cycles": 1000.0,
+      "end_reference_cycles": 1100.0
+    },
+    {
+      "file": "segments/00011.npz",
+      "sha256": "97d8b1b77fc3e7416646753031f68464113a1ad1f4dd63654138dc207385da58",
+      "start_reference_cycles": 1100.0,
+      "end_reference_cycles": 1200.0
+    },
+    {
+      "file": "segments/00012.npz",
+      "sha256": "f7177b503ef5d038607c84ae006edda0028995ef2a6e0bda5da06c00e5ea77c9",
+      "start_reference_cycles": 1200.0,
+      "end_reference_cycles": 1300.0
+    },
+    {
+      "file": "segments/00013.npz",
+      "sha256": "ae11261768214a5844e71b91c15551222f9406b47f1af2e685cd1489f9812ba7",
+      "start_reference_cycles": 1300.0,
+      "end_reference_cycles": 1400.0
+    },
+    {
+      "file": "segments/00014.npz",
+      "sha256": "8158b61121fe22e06bd040e94178d38250c25154ade26f9e3e366876d1b6d151",
+      "start_reference_cycles": 1400.0,
+      "end_reference_cycles": 1500.0
+    },
+    {
+      "file": "segments/00015.npz",
+      "sha256": "c3bdd4e38e7c8201794442ac4e8f12dad5b5b5ee158abb843ea920a83b8c4f71",
+      "start_reference_cycles": 1500.0,
+      "end_reference_cycles": 1600.0
+    },
+    {
+      "file": "segments/00016.npz",
+      "sha256": "9032d24022ae15ffb8e97dbb16a8b83de6aadcc060e72ce2b436403167d120ea",
+      "start_reference_cycles": 1600.0,
+      "end_reference_cycles": 1684.8950049529717
+    }
+  ],
+  "sampled_max_radius_rho": 0.5026758160249486
+}

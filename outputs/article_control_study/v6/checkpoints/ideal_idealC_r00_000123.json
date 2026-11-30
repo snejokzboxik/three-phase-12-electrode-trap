@@ -1,0 +1,27 @@
+{
+  "case_id": "ideal_idealC_r00_000123",
+  "panel": "ideal",
+  "kind": "idealC",
+  "model": "idealC_h50_scale1",
+  "sample_id": "r00_000123",
+  "physics_hash": "81089bc3cf1b4ea919303525bcc28d34c2d3ca324fd349da4e5e2539cff4d1e7",
+  "status": "escaped",
+  "complete": true,
+  "horizon_RF": 1000,
+  "reached_RF": 0.45397903573798215,
+  "escape_RF": 0.45397903573798215,
+  "state_dimensionless": [
+    0.8396276351338343,
+    -0.5431624382443662,
+    0.13456546641333933,
+    0.0013576205526246497
+  ],
+  "max_radius_sampled_rho": 1.0,
+  "nfev": 662,
+  "steps": 46,
+  "hidden_exit": false,
+  "voltage_V": 755.0175258870389,
+  "origin": "compiled_dop853",
+  "wall_s": 0.0002783999989333097,
+  "message": ""
+}

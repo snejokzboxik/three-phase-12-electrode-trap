@@ -1,0 +1,27 @@
+{
+  "case_id": "primary_C_r02_000246",
+  "panel": "primary",
+  "kind": "C",
+  "model": "C_h50_scale1",
+  "sample_id": "r02_000246",
+  "physics_hash": "8e59857e36bb9487c437757fdb3faebf461d84047edebef3fcb2ae1d6d0a0362",
+  "status": "escaped",
+  "complete": true,
+  "horizon_RF": 1000,
+  "reached_RF": 14.530045511080813,
+  "escape_RF": 14.530045511080813,
+  "state_dimensionless": [
+    0.8274912092018828,
+    -0.561478671628412,
+    0.10404660276087103,
+    -0.05856361467479093
+  ],
+  "max_radius_sampled_rho": 1.0,
+  "nfev": 14108,
+  "steps": 942,
+  "hidden_exit": false,
+  "voltage_V": 755.6575062984871,
+  "origin": "compiled_dop853",
+  "wall_s": 0.0025304000009782612,
+  "message": ""
+}

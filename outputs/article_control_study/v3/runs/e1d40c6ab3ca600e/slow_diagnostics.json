@@ -1,0 +1,53 @@
+{
+  "primary": {
+    "full_period_s": 0.0026294642300330948,
+    "period_relative_std": 3.317543005958099e-06,
+    "mean_turning_radius_m": 0.004500015733356536,
+    "turning_radius_std_m": 4.073659659637454e-09,
+    "precession_rad_s": 4.311924695795519,
+    "line_angle_residual_rms_rad": 9.120828261622412e-05,
+    "micromotion_rms_at_turning_m": 1.232281608257209e-05,
+    "radial_maxima_count": 3,
+    "peak_times_s": [
+      0.017091782370612305,
+      0.018406518847309185,
+      0.0197212466006454
+    ],
+    "window_period_difference_s": 1.683109904920821e-09,
+    "window_turning_radius_difference_m": 1.0917246003917802e-08,
+    "window_precession_difference_rad_s": 9.378775695623176e-06,
+    "window_micromotion_difference_m": 4.388455834019957e-08
+  },
+  "windows": {
+    "1.0": {
+      "full_period_s": 0.0026294642300330948,
+      "period_relative_std": 3.317543005958099e-06,
+      "mean_turning_radius_m": 0.004500015733356536,
+      "turning_radius_std_m": 4.073659659637454e-09,
+      "precession_rad_s": 4.311924695795519,
+      "line_angle_residual_rms_rad": 9.120828261622412e-05,
+      "micromotion_rms_at_turning_m": 1.232281608257209e-05,
+      "radial_maxima_count": 3,
+      "peak_times_s": [
+        0.017091782370612305,
+        0.018406518847309185,
+        0.0197212466006454
+      ]
+    },
+    "2.0": {
+      "full_period_s": 0.00262946254692319,
+      "period_relative_std": 5.466671951413235e-06,
+      "mean_turning_radius_m": 0.004500004816110532,
+      "turning_radius_std_m": 4.130468766212768e-09,
+      "precession_rad_s": 4.311934074571215,
+      "line_angle_residual_rms_rad": 9.125546898555323e-05,
+      "micromotion_rms_at_turning_m": 1.2278931524231891e-05,
+      "radial_maxima_count": 3,
+      "peak_times_s": [
+        0.017091781562629214,
+        0.018406520023295386,
+        0.019721244109552404
+      ]
+    }
+  }
+}

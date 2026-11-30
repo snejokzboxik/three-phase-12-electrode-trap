@@ -1,0 +1,9 @@
+{
+  "excluded_from_scientific_analysis": true,
+  "reason": "The legacy loader changed module RHO instead of passing rotation_factor to DirectFEMRF. Constructor defaults are bound at definition time; the C sector was tiled with ABC rotation rather than -1.",
+  "affected_model": "C",
+  "policy": "Exclude this entire initial control batch, including A/B. Preserve files for audit. No primary N48 trajectory used this loader.",
+  "corrected_results": "../native_controls_corrected/summary.json",
+  "fix": "scripts/run_v11_fem_checks.py:init_worker now supplies explicit rotation_factor and projects both potential and gradient for B.",
+  "regression_test": "tests/test_v11_native_loader.py"
+}

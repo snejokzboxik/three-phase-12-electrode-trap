@@ -1,0 +1,66 @@
+{
+  "config_hash": "6bd153e839179451",
+  "state": [
+    0.02653554255570426,
+    0.028156989532280265,
+    -0.0020385446242793125,
+    -0.0029111597060978833
+  ],
+  "status": "retained",
+  "complete": true,
+  "reached_reference_cycles": 1195.0625,
+  "segments": [
+    {
+      "file": "segments/00000.npz",
+      "sha256": "5ec2106165c9a916eab8d9f97c10cbc409760908364edc82541fdb95c3789595"
+    },
+    {
+      "file": "segments/00001.npz",
+      "sha256": "4f48638e6c918fba91ac21eee7f987ffe6a12af8f72639a279a595b9dfe47880"
+    },
+    {
+      "file": "segments/00002.npz",
+      "sha256": "a271d26d22170f5f2bd2fe9509addad371a68b9f2302d119d5040231c36108ad"
+    },
+    {
+      "file": "segments/00003.npz",
+      "sha256": "cf5672d4d905c788553676b909565d4219ed0577098021804f80641344c0f782"
+    },
+    {
+      "file": "segments/00004.npz",
+      "sha256": "936f210ded25bad070fa47fbcab78acd5186a14b3c875b65a805390aab3dd036"
+    },
+    {
+      "file": "segments/00005.npz",
+      "sha256": "afd85b12d8798c7dd879fa097efd9a1d86f0e64e46d2adf9768cce382b17c804"
+    },
+    {
+      "file": "segments/00006.npz",
+      "sha256": "4c26fe5c5359a069d8409a5275d3f61b8c0ee0d030a4e2d629356d637902c16d"
+    },
+    {
+      "file": "segments/00007.npz",
+      "sha256": "c3c7c8dd9b58362d3c9c8c397da911f3668830ceecefa26ba91adfd2521ca8e2"
+    },
+    {
+      "file": "segments/00008.npz",
+      "sha256": "01e46ff3620553a71b8a4d088c76be9f690ecfe0896f815f2117995e4574efd5"
+    },
+    {
+      "file": "segments/00009.npz",
+      "sha256": "cde7211be1ded4c1a1f5c6dbf36e96deb38af897ce305e2b1dd1983b6086f034"
+    },
+    {
+      "file": "segments/00010.npz",
+      "sha256": "7f6d4de58854fee1062b34efa12b86a6ad2b89cdb5c3004e64efb94dbf025afc"
+    },
+    {
+      "file": "segments/00011.npz",
+      "sha256": "1eee4cb9d656cbdfe7c28cc814dae2270d77abf1f63c5f160afcee0b2da5cb47"
+    }
+  ],
+  "nfev": 2359089,
+  "wall_s": 91.63304360000802,
+  "sampled_max_radius_rho": 0.5754249774530747,
+  "exit_time_s": null
+}

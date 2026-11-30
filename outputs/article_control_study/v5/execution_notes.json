@@ -1,0 +1,14 @@
+{
+  "date_local": "2026-11-25",
+  "related_tests_passed": 64,
+  "probe_cases": 2,
+  "probe_resume_verified": true,
+  "map_resume_verified_cases": 56,
+  "validation_resume_verified_cases": 28,
+  "transient_IO_event": {
+    "key": "3e1bc81bf7afa23e",
+    "error": "PermissionError WinError 5 replacing checkpoint.json.tmp with checkpoint.json",
+    "resolution": "unchanged runner resumed from last validated checkpoint; all referenced dense hashes verified; not an independent replicate"
+  },
+  "force_kernels_changed_during_runs": false
+}

@@ -1,0 +1,294 @@
+{
+  "prepared": "2026-11-29",
+  "scope": "Copies of completed scientific outputs; no new trajectory calculations or API calls",
+  "files": [
+    {
+      "source": "outputs/meshes/gmsh_50um/trap.json",
+      "destination": "trap_materials/supporting_data/geometry.json",
+      "sha256": "043064ec41aa30d6ec673a51b0a7ccfd7aa81263dc0d1e4d774d92b0bad15d22"
+    },
+    {
+      "source": "outputs/article_control_study/v2/baseline_periods.json",
+      "destination": "trap_materials/supporting_data/period_calibration.json",
+      "sha256": "46d507a3d7bd71294b3446073618ba8d83b303ee22839b418aa6edf932d4dc13"
+    },
+    {
+      "source": "outputs/article_control_study/v2/slow_summary.csv",
+      "destination": "trap_materials/supporting_data/chirp_slow_metrics.csv",
+      "sha256": "c07f7d044ed0bceea95145e438364b5806822f2a75b85f0f3df6111b48aa91e6"
+    },
+    {
+      "source": "outputs/article_control_study/v2/protocol_contrasts.csv",
+      "destination": "trap_materials/supporting_data/chirp_contrasts.csv",
+      "sha256": "9066c430a8e533d739c66827fcb33edbce498170d129088c86625a8e4bf95237"
+    },
+    {
+      "source": "outputs/article_control_study/v2/paired_numerical_controls.csv",
+      "destination": "trap_materials/supporting_data/chirp_numerical_controls.csv",
+      "sha256": "15c93287dd7924da0c7f3e85efe642c19bc8f5bea354113d94d47dafbd7b8198"
+    },
+    {
+      "source": "outputs/article_control_study/v3/paired_contrasts.csv",
+      "destination": "trap_materials/supporting_data/held_out_contrasts.csv",
+      "sha256": "153ce39afc0e879f067993d07ac7ba75a9d990de94036440bb4d9a855500a95a"
+    },
+    {
+      "source": "outputs/article_control_study/v3/phase_reversal.csv",
+      "destination": "trap_materials/supporting_data/handedness.csv",
+      "sha256": "33b040cd3141326e1dd487157781d9124a6421249e30cfc728a9d5c61e0e6ff5"
+    },
+    {
+      "source": "outputs/article_control_study/v3/force_mesh_controls.csv",
+      "destination": "trap_materials/supporting_data/chirp_force_mesh_controls.csv",
+      "sha256": "d603a7b9483091d1ee6fd107fe70fd4eea9474fdb2e725d9bbbc951211141062"
+    },
+    {
+      "source": "outputs/article_control_study/v3/native_audit.csv",
+      "destination": "trap_materials/supporting_data/chirp_native_audit.csv",
+      "sha256": "1ec3629999399ce8f3ac92e3bf2db3982299f02baa8ccf208270299a17e26e30"
+    },
+    {
+      "source": "outputs/article_control_study/v4/angular_response.csv",
+      "destination": "trap_materials/supporting_data/angular_model_contrasts.csv",
+      "sha256": "0a6b2c77c8ea14ae5ec6910c0d5ecdf51a7b16ce6b6a9df269a753ab99416170"
+    },
+    {
+      "source": "outputs/article_control_study/v4/phase_memory.csv",
+      "destination": "trap_materials/supporting_data/closed_cycle_memory.csv",
+      "sha256": "0381fd3ae3cba79b8405b0698d14787891240e5d83fdca9ffe2de96de6eb02bd"
+    },
+    {
+      "source": "outputs/article_control_study/v4/canonical_momentum.csv",
+      "destination": "trap_materials/supporting_data/canonical_momentum.csv",
+      "sha256": "c967b8a0c20d5e8c1c011ee75f997341e28ba4a9a6544c104ea26ca77acf5389"
+    },
+    {
+      "source": "outputs/article_control_study/v4/numerical_controls.csv",
+      "destination": "trap_materials/supporting_data/angular_numerical_controls.csv",
+      "sha256": "3071153fea3eef048c400ce8e99013a2c9056324b13db9098d0d661297bb3de1"
+    },
+    {
+      "source": "outputs/article_control_study/v5/all_metrics.csv",
+      "destination": "trap_materials/supporting_data/am_metrics.csv",
+      "sha256": "feabac723fa723dd105d43b10d6ec77de5643c83f68a1634935af7307d0fe6df"
+    },
+    {
+      "source": "outputs/article_control_study/v5/transfer_checks.csv",
+      "destination": "trap_materials/supporting_data/am_transfer.csv",
+      "sha256": "93079fdbf6cc90aa234cbcb64fce243a47ed3c0099d250e068a920d8c15298a7"
+    },
+    {
+      "source": "outputs/article_control_study/v5/numerical_controls.csv",
+      "destination": "trap_materials/supporting_data/am_numerical_controls.csv",
+      "sha256": "2c0b17418595f5af35b2f26baeb376fa77ddd4e7933ffa3d3c6e4e020f4ee486"
+    },
+    {
+      "source": "outputs/article_control_study/v5/radial_forecast.json",
+      "destination": "trap_materials/supporting_data/am_forecast.json",
+      "sha256": "f16af7429b93a37230e66f9e6ebe636db9be1c5ef4515c2d868762b52849fa5b"
+    },
+    {
+      "source": "outputs/article_control_study/v6/estimates.csv",
+      "destination": "trap_materials/supporting_data/matched_acceptance.csv",
+      "sha256": "cf4734e1b4847b2a4958029aed46f9e6ae66222048957371f5f94bfc3d4a5d8a"
+    },
+    {
+      "source": "outputs/article_control_study/v6/paired_contrasts.csv",
+      "destination": "trap_materials/supporting_data/matched_paired_contrasts.csv",
+      "sha256": "8fa03b125bd2fb50fded53296f7730f03fc9c7d02ad839827bf1b03e60f8e3e1"
+    },
+    {
+      "source": "outputs/article_control_study/v6/numerical_sensitivity.csv",
+      "destination": "trap_materials/supporting_data/matched_sensitivity.csv",
+      "sha256": "fb2e45ced27888bd774db8cdd8a99b7ad6f265262b4f67b73779a5099ed873f2"
+    },
+    {
+      "source": "outputs/article_control_study/v6/harmonic_ablations.csv",
+      "destination": "trap_materials/supporting_data/harmonic_ablations.csv",
+      "sha256": "12da5a53bf49ba7cb62011a5193c903b45e4668d881638ecd9691d68f86c6312"
+    },
+    {
+      "source": "outputs/article_control_study/v6/native_comparisons.csv",
+      "destination": "trap_materials/supporting_data/acceptance_native_comparisons.csv",
+      "sha256": "a50f4ac0ba546971b963c1c2643c9e99816018a37379e4ffe6c57ff006191d17"
+    },
+    {
+      "source": "outputs/article_control_study/v6/analysis.json",
+      "destination": "trap_materials/supporting_data/acceptance_analysis.json",
+      "sha256": "202d9e3a7bb3e45854d1c3a7202311ad4affd663bbf300406285e488fb2fbb25"
+    },
+    {
+      "source": "outputs/octupole_comparison_home/dimensionless_acceptance_v12/results/baseline_equal_250V_phase0_N1000/acceptance_estimates.csv",
+      "destination": "trap_materials/supporting_data/equal_peak_acceptance.csv",
+      "sha256": "1b1e2940fb5638877464d8baaa1b157af205aee2e216f81ce11a57ec7108151e"
+    },
+    {
+      "source": "outputs/octupole_comparison_home/dimensionless_acceptance_v12/results/baseline_equal_250V_phase0_N1000/paired_acceptance_differences.csv",
+      "destination": "trap_materials/supporting_data/equal_peak_paired_contrasts.csv",
+      "sha256": "9238991671273280c7b661bc176b36941381c998b560a4e3d81ef5861a4290d0"
+    },
+    {
+      "source": "outputs/abc_validation/direct_fem_validation/v2/h50_P4/diagnostic_N48.json",
+      "destination": "trap_materials/supporting_data/RF_R_quadratures_h50.json",
+      "sha256": "a12b953c5fa5375ae09bf964c33e35fefcf5319141559f5f27df612d7a04c4d1"
+    },
+    {
+      "source": "outputs/octupole_comparison_home/confinement_maps_v11/fields/h50_P4_C/reconstruction_N48_C.json",
+      "destination": "trap_materials/supporting_data/RF_D_quadratures_h50.json",
+      "sha256": "d545a2771c8a8a8f3b3e354351cd4763c3b13260c15e8b0406a9cfb8106ed1da"
+    },
+    {
+      "source": "outputs/article_control_study/v6/figures/acceptance_and_harmonics.png",
+      "destination": "trap_materials/figures/02_acceptance_harmonics.png",
+      "sha256": "6946d982891bb638ce5b010975661468be2807c7dffcc1f7497240bed174cff3"
+    },
+    {
+      "source": "outputs/article_control_study/v6/figures/acceptance_and_harmonics.svg",
+      "destination": "trap_materials/figures/02_acceptance_harmonics.svg",
+      "sha256": "4d52940143d8f7782d42e88afa6179638a2d613967127a8c704b6b52d5ad28d6"
+    },
+    {
+      "source": "outputs/article_control_study/v6/figures/normalization_and_phase.png",
+      "destination": "trap_materials/figures/03_normalization_phase.png",
+      "sha256": "db1bf590a03116a226df30a157b0d9320a15ca9e6344ef3f585ddb6b28090fee"
+    },
+    {
+      "source": "outputs/article_control_study/v6/figures/normalization_and_phase.svg",
+      "destination": "trap_materials/figures/03_normalization_phase.svg",
+      "sha256": "3033e4cacbff140c1d82c9faf551dc669c198d074a3df55a08371b20a9e29c00"
+    },
+    {
+      "source": "outputs/article_control_study/v3/robustness_panel.png",
+      "destination": "trap_materials/figures/04_chirp_robustness.png",
+      "sha256": "a18583edfdaf4d8e3eea1bdf75721fee661f9b19a8c84df4b1b91a32c4b0b03a"
+    },
+    {
+      "source": "outputs/article_control_study/v3/robustness_panel.pdf",
+      "destination": "trap_materials/figures/04_chirp_robustness.pdf",
+      "sha256": "5848c228835527905579996871758f7f271eeda2e987cf5213b42066e4621f69"
+    },
+    {
+      "source": "outputs/article_control_study/v4/paired_response.png",
+      "destination": "trap_materials/figures/05_paired_angular_response.png",
+      "sha256": "5e130cb8620d9b05455b0b535bf5c9b8596369c81ac0be41a99b959c34963b5b"
+    },
+    {
+      "source": "outputs/article_control_study/v4/paired_response.pdf",
+      "destination": "trap_materials/figures/05_paired_angular_response.pdf",
+      "sha256": "bd17e0d26fdaaa6559a7776858dd64da08cde115b2926b42dfc9103f1a4af058"
+    },
+    {
+      "source": "outputs/article_control_study/v4/canonical_memory.png",
+      "destination": "trap_materials/figures/06_canonical_memory.png",
+      "sha256": "b5b50a94f55123d5d1cfc56d1d1bbda88a8b8062c11f0991ccd4bc8dc788f8f6"
+    },
+    {
+      "source": "outputs/article_control_study/v4/canonical_memory.pdf",
+      "destination": "trap_materials/figures/06_canonical_memory.pdf",
+      "sha256": "bf756c83f3697aa9a4869d07ffe357a1dd3a98827211246f34c860361dedd185"
+    },
+    {
+      "source": "outputs/article_control_study/v5/map_am_map.png",
+      "destination": "trap_materials/figures/07_am_response_map.png",
+      "sha256": "299dc8e1e9f98a34d3d2d85bfcfc985af63a589dd606e589cfbbd787a3414079"
+    },
+    {
+      "source": "outputs/article_control_study/v5/map_am_map.pdf",
+      "destination": "trap_materials/figures/07_am_response_map.pdf",
+      "sha256": "6ac138bc47202b5cfd88fd3d92abeb455ee736cfd7fb73ed951cb425bd7c9cf9"
+    },
+    {
+      "source": "outputs/article_control_study/v5/am_validation.png",
+      "destination": "trap_materials/figures/08_am_transfer.png",
+      "sha256": "f5969dc49bdbac2539527657a39048ca155d4d109f34735af8e0017b0be5c381"
+    },
+    {
+      "source": "outputs/article_control_study/v5/am_validation.pdf",
+      "destination": "trap_materials/figures/08_am_transfer.pdf",
+      "sha256": "976380eaa97f91af3096472d0bb988754f4906aa69966f669caaf85e19a65317"
+    },
+    {
+      "source": "outputs/article_control_study/v6/figures/matched_potential_profiles.png",
+      "destination": "trap_materials/figures/S01_potential_profiles.png",
+      "sha256": "e38c28521458b2618d32345262d8b2e3ec0220168c76788ccfb8984ae25f6436"
+    },
+    {
+      "source": "outputs/article_control_study/v6/figures/matched_potential_profiles.svg",
+      "destination": "trap_materials/figures/S01_potential_profiles.svg",
+      "sha256": "c1c9e525470dcdc4b945e37fb1b51ed2dffbb20a8a2fa52e14eb5b214d21afa5"
+    },
+    {
+      "source": "outputs/article_control_study/v2/matched_control_results.png",
+      "destination": "trap_materials/figures/S02_radial_chirp_laws.png",
+      "sha256": "22ea7bc0495e4740d3db09032e83b7bb9bd4d249734b14f8bbe4717e19bc787b"
+    },
+    {
+      "source": "outputs/article_control_study/v2/matched_control_results.pdf",
+      "destination": "trap_materials/figures/S02_radial_chirp_laws.pdf",
+      "sha256": "03ee6c5d0f4e125e618d3e1efb0f2d93eef351da6e962d685e8077a85f89cd1d"
+    },
+    {
+      "source": "outputs/article_control_study/v4/mechanism_comparison.png",
+      "destination": "trap_materials/figures/S03_absolute_angular_limits.png",
+      "sha256": "4d809a2517a2f3c598e2b4d9938088911f8afd49e6ef5f21bb66eff59539dbd7"
+    },
+    {
+      "source": "outputs/article_control_study/v4/mechanism_comparison.pdf",
+      "destination": "trap_materials/figures/S03_absolute_angular_limits.pdf",
+      "sha256": "2d65d3c7ccf5a6c70449f47f278b6250112d760239015f47dc7b3d2a8bb5ac93"
+    },
+    {
+      "source": "outputs/article_control_study/v5/all_radial_comparison.png",
+      "destination": "trap_materials/figures/S04_radial_AM_model.png",
+      "sha256": "07c9f480c2e360ef516d360eb66573e3b6c71191b4e7d7df7117d173f1717012"
+    },
+    {
+      "source": "outputs/article_control_study/v5/all_radial_comparison.pdf",
+      "destination": "trap_materials/figures/S04_radial_AM_model.pdf",
+      "sha256": "f494fd7f8df26acf2bed6ef509582381075e83fa04749e87cb9dd43e993cbfbb"
+    },
+    {
+      "source": "outputs/article_control_study/v6/figures/finite_time_survival.png",
+      "destination": "trap_materials/figures/S05_finite_survival.png",
+      "sha256": "95e85f8bde2928f4b4d8b5ab331d596307d6b5d12b8007a8ab23589b6e958b2a"
+    },
+    {
+      "source": "outputs/article_control_study/v6/figures/finite_time_survival.svg",
+      "destination": "trap_materials/figures/S05_finite_survival.svg",
+      "sha256": "27f9e4db0afb665cf3ba8de2c3f8b4f163efb7a28fe155a831f065c592f1a8de"
+    },
+    {
+      "source": "paper_orchestra/trap_materials/verified_references.bib",
+      "destination": "templates/pre/references.bib",
+      "sha256": "e4bf593968b48d8ee96f0dac47c178d686f3ffbe56299d4e5fe8cda36b6b6515"
+    }
+  ],
+  "geometry_schematic_source": "outputs/meshes/gmsh_50um/trap.json",
+  "generator_sha256": "a1053a518b0d0742b42853e0a47f92853a03aea632f214e5454eb43634750aa4",
+  "source_documents": [
+    {
+      "path": "docs/ARTICLE_CONTROL_STAGE1_RESULTS_RU.md",
+      "sha256": "5634a0d2f45801976451339d1f182f2a79a3b5f887892dd1177edb8b9741d981"
+    },
+    {
+      "path": "docs/ARTICLE_CONTROL_STAGE2_RESULTS_RU.md",
+      "sha256": "f1f527aa210dc77edde64bee0626d778796e6ee09e5ce3e1f4092e079cbaec76"
+    },
+    {
+      "path": "docs/ARTICLE_CONTROL_STAGE3_RESULTS_RU.md",
+      "sha256": "fbcf7c5594468235f80567264db3f1592c1f9b43f599b43f62355a3627145254"
+    },
+    {
+      "path": "docs/ARTICLE_CONTROL_STAGE4_RESULTS_RU.md",
+      "sha256": "7e48a18c30f9da1a721a938823e67fcba389d625105277a763ba0abe70adbade"
+    },
+    {
+      "path": "docs/ARTICLE_CONTROL_STAGE5_RESULTS_RU.md",
+      "sha256": "2e8b5cdc1a2afa900fc6189c2492b8d0afcc06e726e0053f057637722666d1ee"
+    },
+    {
+      "path": "docs/ARTICLE_CONTROL_STAGE6_RESULTS_RU.md",
+      "sha256": "b5adb80db3fef505c2550cf3e05609b84f22ca189cc5bd7dbd784c76631fd746"
+    }
+  ]
+}

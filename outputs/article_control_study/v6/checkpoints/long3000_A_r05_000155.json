@@ -1,0 +1,27 @@
+{
+  "case_id": "long3000_A_r05_000155",
+  "panel": "long3000",
+  "kind": "A",
+  "model": "A_h50_scale1",
+  "sample_id": "r05_000155",
+  "physics_hash": "edba97eefcb8979bdfba4ae6b42f2a3aefdf4cd8f10e340ec4c4bfaa64e7aca2",
+  "status": "escaped",
+  "complete": true,
+  "horizon_RF": 3000,
+  "reached_RF": 1.6354020949226922,
+  "escape_RF": 1.6354020949226922,
+  "state_dimensionless": [
+    0.6173993391044481,
+    0.7866498942181273,
+    0.005966300275377195,
+    0.03308463485941223
+  ],
+  "max_radius_sampled_rho": 1.0,
+  "nfev": 1721,
+  "steps": 116,
+  "hidden_exit": false,
+  "voltage_V": 250.0,
+  "origin": "absorbing_prior_exit",
+  "wall_s": 0.0003889999989041826,
+  "message": ""
+}

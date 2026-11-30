@@ -1,0 +1,28 @@
+{
+  "config_hash": "4bf9a5a5e06cd43c",
+  "state": [
+    0.5635236350572667,
+    0.23350330192724958,
+    -0.00028207208372410086,
+    -0.005355899386728864
+  ],
+  "reached_reference_cycles": 2.0,
+  "status": "retained",
+  "complete": true,
+  "segments": [
+    {
+      "file": "segments/00000.npz",
+      "sha256": "51eddb1d527aa8d30adf6a63705813c5145d914a456411ec799c194617c606b3",
+      "start_reference_cycles": 0.0,
+      "end_reference_cycles": 2.0,
+      "native_diagnostics": null
+    }
+  ],
+  "nfev": 1988,
+  "wall_s": 0.10987410000052478,
+  "sampled_max_radius_rho": 0.6299248021143276,
+  "native_crossings": 0,
+  "native_checked_steps": 0,
+  "native_minimum_bound": null,
+  "load_wall_s": 0.0
+}

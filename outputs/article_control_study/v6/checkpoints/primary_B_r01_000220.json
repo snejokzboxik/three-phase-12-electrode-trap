@@ -1,0 +1,27 @@
+{
+  "case_id": "primary_B_r01_000220",
+  "panel": "primary",
+  "kind": "B",
+  "model": "B_h50_scale1",
+  "sample_id": "r01_000220",
+  "physics_hash": "a2a191cb9bbdd8c75a0fe2a8cbfafd75567f4ff78016aa24fdb579f4d57bb3a8",
+  "status": "escaped",
+  "complete": true,
+  "horizon_RF": 1000,
+  "reached_RF": 14.536560202511081,
+  "escape_RF": 14.536560202511081,
+  "state_dimensionless": [
+    -0.8218682325478042,
+    -0.5696776354472315,
+    -0.02778510152096351,
+    -0.009847735336537248
+  ],
+  "max_radius_sampled_rho": 1.0,
+  "nfev": 14033,
+  "steps": 936,
+  "hidden_exit": false,
+  "voltage_V": 353.5533905932738,
+  "origin": "compiled_dop853",
+  "wall_s": 0.0025279999990743818,
+  "message": ""
+}

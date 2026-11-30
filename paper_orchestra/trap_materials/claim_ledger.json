@@ -1,0 +1,633 @@
+{
+  "prepared": "2026-11-29",
+  "cells": [
+    {
+      "claim_id": "primary_A_retained",
+      "packaged_source": "supporting_data/matched_acceptance.csv",
+      "selector": {
+        "panel": "primary",
+        "kind": "A"
+      },
+      "csv_data_row_zero_based": 24,
+      "column": "retained",
+      "raw_value": 1775.0,
+      "scale": 1.0,
+      "value": 1775.0,
+      "unit": "",
+      "source_sha256": "cf4734e1b4847b2a4958029aed46f9e6ae66222048957371f5f94bfc3d4a5d8a"
+    },
+    {
+      "claim_id": "primary_A_fraction",
+      "packaged_source": "supporting_data/matched_acceptance.csv",
+      "selector": {
+        "panel": "primary",
+        "kind": "A"
+      },
+      "csv_data_row_zero_based": 24,
+      "column": "mean",
+      "raw_value": 0.86669921875,
+      "scale": 1.0,
+      "value": 0.86669921875,
+      "unit": "",
+      "source_sha256": "cf4734e1b4847b2a4958029aed46f9e6ae66222048957371f5f94bfc3d4a5d8a"
+    },
+    {
+      "claim_id": "primary_A_denominator",
+      "packaged_source": "supporting_data/matched_acceptance.csv",
+      "selector": {
+        "panel": "primary",
+        "kind": "A"
+      },
+      "csv_data_row_zero_based": 24,
+      "column": "n",
+      "raw_value": 2048.0,
+      "scale": 1.0,
+      "value": 2048.0,
+      "unit": "",
+      "source_sha256": "cf4734e1b4847b2a4958029aed46f9e6ae66222048957371f5f94bfc3d4a5d8a"
+    },
+    {
+      "claim_id": "primary_B_retained",
+      "packaged_source": "supporting_data/matched_acceptance.csv",
+      "selector": {
+        "panel": "primary",
+        "kind": "B"
+      },
+      "csv_data_row_zero_based": 25,
+      "column": "retained",
+      "raw_value": 467.0,
+      "scale": 1.0,
+      "value": 467.0,
+      "unit": "",
+      "source_sha256": "cf4734e1b4847b2a4958029aed46f9e6ae66222048957371f5f94bfc3d4a5d8a"
+    },
+    {
+      "claim_id": "primary_B_fraction",
+      "packaged_source": "supporting_data/matched_acceptance.csv",
+      "selector": {
+        "panel": "primary",
+        "kind": "B"
+      },
+      "csv_data_row_zero_based": 25,
+      "column": "mean",
+      "raw_value": 0.22802734375,
+      "scale": 1.0,
+      "value": 0.22802734375,
+      "unit": "",
+      "source_sha256": "cf4734e1b4847b2a4958029aed46f9e6ae66222048957371f5f94bfc3d4a5d8a"
+    },
+    {
+      "claim_id": "primary_B_denominator",
+      "packaged_source": "supporting_data/matched_acceptance.csv",
+      "selector": {
+        "panel": "primary",
+        "kind": "B"
+      },
+      "csv_data_row_zero_based": 25,
+      "column": "n",
+      "raw_value": 2048.0,
+      "scale": 1.0,
+      "value": 2048.0,
+      "unit": "",
+      "source_sha256": "cf4734e1b4847b2a4958029aed46f9e6ae66222048957371f5f94bfc3d4a5d8a"
+    },
+    {
+      "claim_id": "primary_C_retained",
+      "packaged_source": "supporting_data/matched_acceptance.csv",
+      "selector": {
+        "panel": "primary",
+        "kind": "C"
+      },
+      "csv_data_row_zero_based": 26,
+      "column": "retained",
+      "raw_value": 1239.0,
+      "scale": 1.0,
+      "value": 1239.0,
+      "unit": "",
+      "source_sha256": "cf4734e1b4847b2a4958029aed46f9e6ae66222048957371f5f94bfc3d4a5d8a"
+    },
+    {
+      "claim_id": "primary_C_fraction",
+      "packaged_source": "supporting_data/matched_acceptance.csv",
+      "selector": {
+        "panel": "primary",
+        "kind": "C"
+      },
+      "csv_data_row_zero_based": 26,
+      "column": "mean",
+      "raw_value": 0.60498046875,
+      "scale": 1.0,
+      "value": 0.60498046875,
+      "unit": "",
+      "source_sha256": "cf4734e1b4847b2a4958029aed46f9e6ae66222048957371f5f94bfc3d4a5d8a"
+    },
+    {
+      "claim_id": "primary_C_denominator",
+      "packaged_source": "supporting_data/matched_acceptance.csv",
+      "selector": {
+        "panel": "primary",
+        "kind": "C"
+      },
+      "csv_data_row_zero_based": 26,
+      "column": "n",
+      "raw_value": 2048.0,
+      "scale": 1.0,
+      "value": 2048.0,
+      "unit": "",
+      "source_sha256": "cf4734e1b4847b2a4958029aed46f9e6ae66222048957371f5f94bfc3d4a5d8a"
+    },
+    {
+      "claim_id": "primary_R_minus_B_pp",
+      "packaged_source": "supporting_data/matched_paired_contrasts.csv",
+      "selector": {
+        "panel": "primary",
+        "left": "A",
+        "right": "B"
+      },
+      "csv_data_row_zero_based": 24,
+      "column": "mean",
+      "raw_value": 0.638671875,
+      "scale": 100,
+      "value": 63.8671875,
+      "unit": "percentage points",
+      "source_sha256": "8fa03b125bd2fb50fded53296f7730f03fc9c7d02ad839827bf1b03e60f8e3e1"
+    },
+    {
+      "claim_id": "primary_R_minus_C_pp",
+      "packaged_source": "supporting_data/matched_paired_contrasts.csv",
+      "selector": {
+        "panel": "primary",
+        "left": "A",
+        "right": "C"
+      },
+      "csv_data_row_zero_based": 25,
+      "column": "mean",
+      "raw_value": 0.26171875,
+      "scale": 100,
+      "value": 26.171875,
+      "unit": "percentage points",
+      "source_sha256": "8fa03b125bd2fb50fded53296f7730f03fc9c7d02ad839827bf1b03e60f8e3e1"
+    },
+    {
+      "claim_id": "equal_A_retained",
+      "packaged_source": "supporting_data/equal_peak_acceptance.csv",
+      "selector": {
+        "model": "A_h50_scale1"
+      },
+      "csv_data_row_zero_based": 0,
+      "column": "retention_fraction_mean",
+      "raw_value": 0.8671875,
+      "scale": 1024,
+      "value": 888.0,
+      "unit": "states",
+      "source_sha256": "1b1e2940fb5638877464d8baaa1b157af205aee2e216f81ce11a57ec7108151e"
+    },
+    {
+      "claim_id": "equal_B_retained",
+      "packaged_source": "supporting_data/equal_peak_acceptance.csv",
+      "selector": {
+        "model": "B_h50_scale1"
+      },
+      "csv_data_row_zero_based": 1,
+      "column": "retention_fraction_mean",
+      "raw_value": 0.12890625,
+      "scale": 1024,
+      "value": 132.0,
+      "unit": "states",
+      "source_sha256": "1b1e2940fb5638877464d8baaa1b157af205aee2e216f81ce11a57ec7108151e"
+    },
+    {
+      "claim_id": "equal_C_retained",
+      "packaged_source": "supporting_data/equal_peak_acceptance.csv",
+      "selector": {
+        "model": "C_h50_scale1"
+      },
+      "csv_data_row_zero_based": 2,
+      "column": "retention_fraction_mean",
+      "raw_value": 0.8759765625,
+      "scale": 1024,
+      "value": 897.0,
+      "unit": "states",
+      "source_sha256": "1b1e2940fb5638877464d8baaa1b157af205aee2e216f81ce11a57ec7108151e"
+    },
+    {
+      "claim_id": "R_constant_radius_mm",
+      "packaged_source": "supporting_data/chirp_slow_metrics.csv",
+      "selector": {
+        "stage": "main",
+        "scheme": "R",
+        "ramp_common_periods": "5.0",
+        "protocol": "constant",
+        "mesh_um": "50",
+        "steps": "64"
+      },
+      "csv_data_row_zero_based": 8,
+      "column": "mean_turning_radius_m",
+      "raw_value": 0.004000002475676642,
+      "scale": 1000,
+      "value": 4.000002475676642,
+      "unit": "mm",
+      "source_sha256": "c07f7d044ed0bceea95145e438364b5806822f2a75b85f0f3df6111b48aa91e6"
+    },
+    {
+      "claim_id": "R_amplitude_down_radius_mm",
+      "packaged_source": "supporting_data/chirp_slow_metrics.csv",
+      "selector": {
+        "stage": "main",
+        "scheme": "R",
+        "ramp_common_periods": "5.0",
+        "protocol": "amplitude_down",
+        "mesh_um": "50",
+        "steps": "64"
+      },
+      "csv_data_row_zero_based": 9,
+      "column": "mean_turning_radius_m",
+      "raw_value": 0.004228884014251802,
+      "scale": 1000,
+      "value": 4.228884014251801,
+      "unit": "mm",
+      "source_sha256": "c07f7d044ed0bceea95145e438364b5806822f2a75b85f0f3df6111b48aa91e6"
+    },
+    {
+      "claim_id": "R_chirp_down_radius_mm",
+      "packaged_source": "supporting_data/chirp_slow_metrics.csv",
+      "selector": {
+        "stage": "main",
+        "scheme": "R",
+        "ramp_common_periods": "5.0",
+        "protocol": "chirp_down",
+        "mesh_um": "50",
+        "steps": "64"
+      },
+      "csv_data_row_zero_based": 10,
+      "column": "mean_turning_radius_m",
+      "raw_value": 0.0037833477202268337,
+      "scale": 1000,
+      "value": 3.7833477202268337,
+      "unit": "mm",
+      "source_sha256": "c07f7d044ed0bceea95145e438364b5806822f2a75b85f0f3df6111b48aa91e6"
+    },
+    {
+      "claim_id": "R_compensated_down_radius_mm",
+      "packaged_source": "supporting_data/chirp_slow_metrics.csv",
+      "selector": {
+        "stage": "main",
+        "scheme": "R",
+        "ramp_common_periods": "5.0",
+        "protocol": "compensated_down",
+        "mesh_um": "50",
+        "steps": "64"
+      },
+      "csv_data_row_zero_based": 11,
+      "column": "mean_turning_radius_m",
+      "raw_value": 0.004000050828766873,
+      "scale": 1000,
+      "value": 4.000050828766873,
+      "unit": "mm",
+      "source_sha256": "c07f7d044ed0bceea95145e438364b5806822f2a75b85f0f3df6111b48aa91e6"
+    },
+    {
+      "claim_id": "D_constant_radius_mm",
+      "packaged_source": "supporting_data/chirp_slow_metrics.csv",
+      "selector": {
+        "stage": "main",
+        "scheme": "D",
+        "ramp_common_periods": "5.0",
+        "protocol": "constant",
+        "mesh_um": "50",
+        "steps": "64"
+      },
+      "csv_data_row_zero_based": 12,
+      "column": "mean_turning_radius_m",
+      "raw_value": 0.004000014464293731,
+      "scale": 1000,
+      "value": 4.000014464293731,
+      "unit": "mm",
+      "source_sha256": "c07f7d044ed0bceea95145e438364b5806822f2a75b85f0f3df6111b48aa91e6"
+    },
+    {
+      "claim_id": "D_amplitude_down_radius_mm",
+      "packaged_source": "supporting_data/chirp_slow_metrics.csv",
+      "selector": {
+        "stage": "main",
+        "scheme": "D",
+        "ramp_common_periods": "5.0",
+        "protocol": "amplitude_down",
+        "mesh_um": "50",
+        "steps": "64"
+      },
+      "csv_data_row_zero_based": 13,
+      "column": "mean_turning_radius_m",
+      "raw_value": 0.004151608657289037,
+      "scale": 1000,
+      "value": 4.151608657289037,
+      "unit": "mm",
+      "source_sha256": "c07f7d044ed0bceea95145e438364b5806822f2a75b85f0f3df6111b48aa91e6"
+    },
+    {
+      "claim_id": "D_chirp_down_radius_mm",
+      "packaged_source": "supporting_data/chirp_slow_metrics.csv",
+      "selector": {
+        "stage": "main",
+        "scheme": "D",
+        "ramp_common_periods": "5.0",
+        "protocol": "chirp_down",
+        "mesh_um": "50",
+        "steps": "64"
+      },
+      "csv_data_row_zero_based": 14,
+      "column": "mean_turning_radius_m",
+      "raw_value": 0.0038539465028366985,
+      "scale": 1000,
+      "value": 3.8539465028366986,
+      "unit": "mm",
+      "source_sha256": "c07f7d044ed0bceea95145e438364b5806822f2a75b85f0f3df6111b48aa91e6"
+    },
+    {
+      "claim_id": "D_compensated_down_radius_mm",
+      "packaged_source": "supporting_data/chirp_slow_metrics.csv",
+      "selector": {
+        "stage": "main",
+        "scheme": "D",
+        "ramp_common_periods": "5.0",
+        "protocol": "compensated_down",
+        "mesh_um": "50",
+        "steps": "64"
+      },
+      "csv_data_row_zero_based": 15,
+      "column": "mean_turning_radius_m",
+      "raw_value": 0.00400000996121276,
+      "scale": 1000,
+      "value": 4.00000996121276,
+      "unit": "mm",
+      "source_sha256": "c07f7d044ed0bceea95145e438364b5806822f2a75b85f0f3df6111b48aa91e6"
+    },
+    {
+      "claim_id": "R_compensated_micro_ratio",
+      "packaged_source": "supporting_data/chirp_contrasts.csv",
+      "selector": {
+        "scheme": "R",
+        "ramp_common_periods": "5.0",
+        "protocol": "compensated_down"
+      },
+      "csv_data_row_zero_based": 11,
+      "column": "micromotion_turning_ratio",
+      "raw_value": 1.2499349087113243,
+      "scale": 1.0,
+      "value": 1.2499349087113243,
+      "unit": "",
+      "source_sha256": "9066c430a8e533d739c66827fcb33edbce498170d129088c86625a8e4bf95237"
+    },
+    {
+      "claim_id": "D_compensated_micro_ratio",
+      "packaged_source": "supporting_data/chirp_contrasts.csv",
+      "selector": {
+        "scheme": "D",
+        "ramp_common_periods": "5.0",
+        "protocol": "compensated_down"
+      },
+      "csv_data_row_zero_based": 15,
+      "column": "micromotion_turning_ratio",
+      "raw_value": 1.2500170866637323,
+      "scale": 1.0,
+      "value": 1.2500170866637323,
+      "unit": "",
+      "source_sha256": "9066c430a8e533d739c66827fcb33edbce498170d129088c86625a8e4bf95237"
+    },
+    {
+      "claim_id": "AM_R_1.8_energy_pct",
+      "packaged_source": "supporting_data/am_metrics.csv",
+      "selector": {
+        "scheme": "R",
+        "kind": "am",
+        "role": "map",
+        "depth": "0.05",
+        "frequency_ratio": "1.8"
+      },
+      "csv_data_row_zero_based": 50,
+      "column": "energy_excess_vs_power",
+      "raw_value": -0.4351763309292635,
+      "scale": 100,
+      "value": -43.51763309292635,
+      "unit": "percent",
+      "source_sha256": "feabac723fa723dd105d43b10d6ec77de5643c83f68a1634935af7307d0fe6df"
+    },
+    {
+      "claim_id": "AM_R_1.8_radius_change_pct",
+      "packaged_source": "supporting_data/am_metrics.csv",
+      "selector": {
+        "scheme": "R",
+        "kind": "am",
+        "role": "map",
+        "depth": "0.05",
+        "frequency_ratio": "1.8"
+      },
+      "csv_data_row_zero_based": 50,
+      "column": "radius_ratio_vs_constant",
+      "raw_value": 0.9093514412150524,
+      "scale": 100,
+      "value": 90.93514412150525,
+      "unit": "percent ratio",
+      "source_sha256": "feabac723fa723dd105d43b10d6ec77de5643c83f68a1634935af7307d0fe6df"
+    },
+    {
+      "claim_id": "AM_R_2.2_energy_pct",
+      "packaged_source": "supporting_data/am_metrics.csv",
+      "selector": {
+        "scheme": "R",
+        "kind": "am",
+        "role": "map",
+        "depth": "0.05",
+        "frequency_ratio": "2.2"
+      },
+      "csv_data_row_zero_based": 82,
+      "column": "energy_excess_vs_power",
+      "raw_value": 0.8868622596869745,
+      "scale": 100,
+      "value": 88.68622596869746,
+      "unit": "percent",
+      "source_sha256": "feabac723fa723dd105d43b10d6ec77de5643c83f68a1634935af7307d0fe6df"
+    },
+    {
+      "claim_id": "AM_R_2.2_radius_change_pct",
+      "packaged_source": "supporting_data/am_metrics.csv",
+      "selector": {
+        "scheme": "R",
+        "kind": "am",
+        "role": "map",
+        "depth": "0.05",
+        "frequency_ratio": "2.2"
+      },
+      "csv_data_row_zero_based": 82,
+      "column": "radius_ratio_vs_constant",
+      "raw_value": 1.1111391258539263,
+      "scale": 100,
+      "value": 111.11391258539263,
+      "unit": "percent ratio",
+      "source_sha256": "feabac723fa723dd105d43b10d6ec77de5643c83f68a1634935af7307d0fe6df"
+    },
+    {
+      "claim_id": "AM_D_1.8_energy_pct",
+      "packaged_source": "supporting_data/am_metrics.csv",
+      "selector": {
+        "scheme": "D",
+        "kind": "am",
+        "role": "map",
+        "depth": "0.05",
+        "frequency_ratio": "1.8"
+      },
+      "csv_data_row_zero_based": 83,
+      "column": "energy_excess_vs_power",
+      "raw_value": -0.33010017723707397,
+      "scale": 100,
+      "value": -33.0100177237074,
+      "unit": "percent",
+      "source_sha256": "feabac723fa723dd105d43b10d6ec77de5643c83f68a1634935af7307d0fe6df"
+    },
+    {
+      "claim_id": "AM_D_1.8_radius_change_pct",
+      "packaged_source": "supporting_data/am_metrics.csv",
+      "selector": {
+        "scheme": "D",
+        "kind": "am",
+        "role": "map",
+        "depth": "0.05",
+        "frequency_ratio": "1.8"
+      },
+      "csv_data_row_zero_based": 83,
+      "column": "radius_ratio_vs_constant",
+      "raw_value": 0.9607243403779806,
+      "scale": 100,
+      "value": 96.07243403779806,
+      "unit": "percent ratio",
+      "source_sha256": "feabac723fa723dd105d43b10d6ec77de5643c83f68a1634935af7307d0fe6df"
+    },
+    {
+      "claim_id": "AM_D_2.2_energy_pct",
+      "packaged_source": "supporting_data/am_metrics.csv",
+      "selector": {
+        "scheme": "D",
+        "kind": "am",
+        "role": "map",
+        "depth": "0.05",
+        "frequency_ratio": "2.2"
+      },
+      "csv_data_row_zero_based": 44,
+      "column": "energy_excess_vs_power",
+      "raw_value": 0.5854527490293894,
+      "scale": 100,
+      "value": 58.545274902938935,
+      "unit": "percent",
+      "source_sha256": "feabac723fa723dd105d43b10d6ec77de5643c83f68a1634935af7307d0fe6df"
+    },
+    {
+      "claim_id": "AM_D_2.2_radius_change_pct",
+      "packaged_source": "supporting_data/am_metrics.csv",
+      "selector": {
+        "scheme": "D",
+        "kind": "am",
+        "role": "map",
+        "depth": "0.05",
+        "frequency_ratio": "2.2"
+      },
+      "csv_data_row_zero_based": 44,
+      "column": "radius_ratio_vs_constant",
+      "raw_value": 1.0471644031443166,
+      "scale": 100,
+      "value": 104.71644031443165,
+      "unit": "percent ratio",
+      "source_sha256": "feabac723fa723dd105d43b10d6ec77de5643c83f68a1634935af7307d0fe6df"
+    },
+    {
+      "claim_id": "AM_R_long_pulse_pct",
+      "packaged_source": "supporting_data/am_transfer.csv",
+      "selector": {
+        "scheme": "R",
+        "condition": "duration"
+      },
+      "csv_data_row_zero_based": 0,
+      "column": "energy_excess",
+      "raw_value": -0.17484506344819792,
+      "scale": 100,
+      "value": -17.484506344819792,
+      "unit": "percent",
+      "source_sha256": "93079fdbf6cc90aa234cbcb64fce243a47ed3c0099d250e068a920d8c15298a7"
+    },
+    {
+      "claim_id": "AM_D_long_pulse_pct",
+      "packaged_source": "supporting_data/am_transfer.csv",
+      "selector": {
+        "scheme": "D",
+        "condition": "duration"
+      },
+      "csv_data_row_zero_based": 1,
+      "column": "energy_excess",
+      "raw_value": 0.23664169889850425,
+      "scale": 100,
+      "value": 23.664169889850424,
+      "unit": "percent",
+      "source_sha256": "93079fdbf6cc90aa234cbcb64fce243a47ed3c0099d250e068a920d8c15298a7"
+    },
+    {
+      "claim_id": "N48_cycle5_RF_degrees",
+      "packaged_source": "supporting_data/closed_cycle_memory.csv",
+      "selector": {
+        "variant": "N48",
+        "ramp_periods": "5.0",
+        "model": "RF"
+      },
+      "csv_data_row_zero_based": 9,
+      "column": "paired_offset_deg",
+      "raw_value": 2.2400357486031033,
+      "scale": 1,
+      "value": 2.2400357486031033,
+      "unit": "degrees",
+      "source_sha256": "0381fd3ae3cba79b8405b0698d14787891240e5d83fdca9ffe2de96de6eb02bd"
+    },
+    {
+      "claim_id": "N48_cycle5_I_degrees",
+      "packaged_source": "supporting_data/closed_cycle_memory.csv",
+      "selector": {
+        "variant": "N48",
+        "ramp_periods": "5.0",
+        "model": "I"
+      },
+      "csv_data_row_zero_based": 11,
+      "column": "paired_offset_deg",
+      "raw_value": 2.219518660819836,
+      "scale": 1,
+      "value": 2.219518660819836,
+      "unit": "degrees",
+      "source_sha256": "0381fd3ae3cba79b8405b0698d14787891240e5d83fdca9ffe2de96de6eb02bd"
+    },
+    {
+      "claim_id": "N48_cycle5_F_degrees",
+      "packaged_source": "supporting_data/closed_cycle_memory.csv",
+      "selector": {
+        "variant": "N48",
+        "ramp_periods": "5.0",
+        "model": "F"
+      },
+      "csv_data_row_zero_based": 10,
+      "column": "paired_offset_deg",
+      "raw_value": 3.3248033039609335,
+      "scale": 1,
+      "value": 3.3248033039609335,
+      "unit": "degrees",
+      "source_sha256": "0381fd3ae3cba79b8405b0698d14787891240e5d83fdca9ffe2de96de6eb02bd"
+    }
+  ],
+  "derived_checks": {
+    "held_out_pairs": 17,
+    "angular_primary_pass": 4,
+    "angular_primary_n": 17,
+    "angular_secondary_pass": 17,
+    "AM_map_points": 48,
+    "AM_resolved": 20,
+    "AM_all_trajectories": 84,
+    "AM_transfer_pass": 5,
+    "AM_transfer_n": 6,
+    "acceptance_panel_records": 14208,
+    "acceptance_native_classification_agreement": 12
+  }
+}

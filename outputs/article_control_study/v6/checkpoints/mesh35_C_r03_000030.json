@@ -1,0 +1,27 @@
+{
+  "case_id": "mesh35_C_r03_000030",
+  "panel": "mesh35",
+  "kind": "C",
+  "model": "C_h35_scale1",
+  "sample_id": "r03_000030",
+  "physics_hash": "bd098dbfb3ac91f6989a97916e333422d8812575a58de199598cd07baccf3070",
+  "status": "escaped",
+  "complete": true,
+  "horizon_RF": 1000,
+  "reached_RF": 146.43779096307713,
+  "escape_RF": 146.43779096307713,
+  "state_dimensionless": [
+    0.8731454381388879,
+    -0.4874597869129819,
+    0.08073429441364058,
+    -0.08209989703139167
+  ],
+  "max_radius_sampled_rho": 1.0,
+  "nfev": 140780,
+  "steps": 9387,
+  "hidden_exit": false,
+  "voltage_V": 755.6442285702251,
+  "origin": "compiled_dop853",
+  "wall_s": 0.029112500000337604,
+  "message": ""
+}

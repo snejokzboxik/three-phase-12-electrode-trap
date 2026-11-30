@@ -1,0 +1,13 @@
+{
+  "main_cases": 16,
+  "control_cases": 8,
+  "common_period_s": 0.00421223751238243,
+  "analysis_sha256": "623136215942258698ed1d341272660f8ed8d69ce14a11813eebe62cad97b9e9",
+  "filter_sha256": "c1451aa0a243d403b575480f91e610142e1d60a8e22618962bbfd534c220d18b",
+  "source_indices_sha256": {
+    "baseline": "eaba1759b967aa88f98e9230b54dfb2ba044b45fd38dbf136473a86a392de6a3",
+    "main": "3e24bacb40631d24477b671453132a0061b729da781ceb04b0b797ce2bc1f257",
+    "controls": "02d2bfa884f8c5fbd5a97e4dc967a49432e3efac2611f773110b3e5a57367e86"
+  },
+  "scope": "one matched slow launch; finite horizons; full N48 fields, not native P4 force"
+}

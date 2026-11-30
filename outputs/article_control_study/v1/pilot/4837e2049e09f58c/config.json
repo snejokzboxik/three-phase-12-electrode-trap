@@ -1,0 +1,66 @@
+{
+  "purpose": "finite-duration implementation pilot, not an acceptance or adiabaticity result",
+  "format_version": 1,
+  "meshes_um": [
+    35,
+    50
+  ],
+  "protocols": [
+    "compensated_down"
+  ],
+  "horizon_reference_cycles": 100.0,
+  "steps_per_fast_cycle": 128,
+  "rtol": 2e-10,
+  "atol": 2e-12,
+  "reference_frequency_Hz": 100000.0,
+  "reference_voltage_V": 250.0,
+  "mass_kg": 1.6605390666e-22,
+  "charge_C": 1.602176634e-19,
+  "length_m": 0.008,
+  "initial_state_fixed_reference_units": [
+    0.46193976625564337,
+    0.1913417161825449,
+    0.0,
+    0.0
+  ],
+  "initial_RF_phase_rad": 0.0,
+  "drives": {
+    "compensated_down": {
+      "frequency_hz": 100000.0,
+      "voltage_v": 250.0,
+      "final_frequency_hz": 80000.0,
+      "ramp_start_s": 0.0002,
+      "ramp_duration_s": 0.0006,
+      "shape": "smoothstep",
+      "final_amplitude_ratio": 1.0,
+      "voltage_frequency_power": 1,
+      "phase_rad": 0.0,
+      "modulation_depth": 0.0,
+      "modulation_frequency_hz": 0.0,
+      "modulation_phase_rad": 0.0
+    }
+  },
+  "fields": {
+    "R_h35": {
+      "path": "outputs/abc_validation/direct_fem_validation/v2/h35_P4/diagnostic_N48.json",
+      "sha256": "8c6da443d96162e2374feab869a824a50edd724afb8fc5ba018fe4b7d60a709c"
+    },
+    "R_h50": {
+      "path": "outputs/abc_validation/direct_fem_validation/v2/h50_P4/diagnostic_N48.json",
+      "sha256": "a12b953c5fa5375ae09bf964c33e35fefcf5319141559f5f27df612d7a04c4d1"
+    },
+    "D_h35": {
+      "path": "outputs/octupole_comparison_home/confinement_maps_v11/fields/h35_P4_C/reconstruction_N48_C.json",
+      "sha256": "df4dd68a51e536871be0b39b11e773c55d16f7e81782283109dad078a9563c07"
+    },
+    "D_h50": {
+      "path": "outputs/octupole_comparison_home/confinement_maps_v11/fields/h50_P4_C/reconstruction_N48_C.json",
+      "sha256": "d545a2771c8a8a8f3b3e354351cd4763c3b13260c15e8b0406a9cfb8106ed1da"
+    }
+  },
+  "code_sha256": {
+    "scripts/run_article_control_pilot.py": "243dcf4c71034657e94a08571f9bc998941fbb9ea6049c404bbe50140df93417",
+    "src/three_phase_trap/rf_control.py": "f2080804b4da67065359ecb696daf32ca7275bace9d1d83c210878a785b411c9",
+    "src/three_phase_trap/dimensionless_dynamics_v12.py": "4522f7226b5331fb5dca6b2ba07a20d5b877fa9a7ec4dc7fba876147a780dbb3"
+  }
+}

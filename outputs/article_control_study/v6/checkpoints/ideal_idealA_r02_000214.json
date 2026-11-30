@@ -1,0 +1,27 @@
+{
+  "case_id": "ideal_idealA_r02_000214",
+  "panel": "ideal",
+  "kind": "idealA",
+  "model": "idealA_h50_scale1",
+  "sample_id": "r02_000214",
+  "physics_hash": "5ae505a7a13082fd3a3db217801637c938877d6f23c4e5a6187d0a98791a66f6",
+  "status": "escaped",
+  "complete": true,
+  "horizon_RF": 1000,
+  "reached_RF": 0.7371090976647284,
+  "escape_RF": 0.7371090976647284,
+  "state_dimensionless": [
+    -0.6886492604155244,
+    0.7250946118467241,
+    -0.019818327005878537,
+    0.010019386164076756
+  ],
+  "max_radius_sampled_rho": 1.0,
+  "nfev": 878,
+  "steps": 60,
+  "hidden_exit": false,
+  "voltage_V": 250.0,
+  "origin": "compiled_dop853",
+  "wall_s": 0.0003615000005083857,
+  "message": ""
+}

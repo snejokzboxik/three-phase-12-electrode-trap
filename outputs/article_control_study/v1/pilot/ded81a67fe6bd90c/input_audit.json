@@ -1,0 +1,314 @@
+{
+  "audited_utc": "2026-11-24T16:31:54.435067+00:00",
+  "scope": "saved files only; no assertion about running processes or missing local-only checkpoints",
+  "runs": [
+    {
+      "path": "outputs/octupole_comparison_home/dimensionless_acceptance_v12/runs/553b80612e379086a46e_matched_ref4mm_phase0_4x256",
+      "config_hash": "553b80612e379086a46e",
+      "planned": 3072,
+      "terminal": 6,
+      "counts": {
+        "escaped": 4,
+        "retained": 2
+      },
+      "terminal_by_model": {
+        "A_h50_scale1": {
+          "escaped": 1,
+          "retained": 1
+        },
+        "B_h50_scale1": {
+          "escaped": 2
+        },
+        "C_h50_scale1": {
+          "escaped": 1,
+          "retained": 1
+        }
+      },
+      "config_sha256": "4d74a50b716f4ed80cbb7239a2db0c66a4eb4be6cfbc5c578787ba2e251a4f8b"
+    },
+    {
+      "path": "outputs/octupole_comparison_home/dimensionless_acceptance_v12/runs/b84b837d21911f898fbb_phase_average_pilot",
+      "config_hash": "b84b837d21911f898fbb",
+      "planned": 24,
+      "terminal": 24,
+      "counts": {
+        "retained": 24
+      },
+      "terminal_by_model": {
+        "A_h50_scale1": {
+          "retained": 8
+        },
+        "B_h50_scale1": {
+          "retained": 8
+        },
+        "C_h50_scale1": {
+          "retained": 8
+        }
+      },
+      "config_sha256": "01335799f31cb736b5127f0fff6946de01b7836c284be8ee23f6ed50abbbba2d"
+    },
+    {
+      "path": "outputs/octupole_comparison_home/dimensionless_acceptance_v12/runs/e6bf3a33795e4a5354a8_equal_broad_lambda_h50_4x256",
+      "config_hash": "e6bf3a33795e4a5354a8",
+      "planned": 43008,
+      "terminal": 3707,
+      "counts": {
+        "escaped": 1471,
+        "retained": 2236
+      },
+      "terminal_by_model": {
+        "A_h50_scale0.25": {
+          "escaped": 14,
+          "retained": 3
+        },
+        "A_h50_scale0.5": {
+          "escaped": 10,
+          "retained": 6
+        },
+        "A_h50_scale0.75": {
+          "escaped": 4,
+          "retained": 12
+        },
+        "A_h50_scale1": {
+          "escaped": 136,
+          "retained": 888
+        },
+        "A_h50_scale1.5": {
+          "escaped": 3,
+          "retained": 13
+        },
+        "A_h50_scale2": {
+          "escaped": 4,
+          "retained": 12
+        },
+        "A_h50_scale4": {
+          "escaped": 8,
+          "retained": 9
+        },
+        "B_h50_scale0.25": {
+          "escaped": 17
+        },
+        "B_h50_scale0.5": {
+          "escaped": 17
+        },
+        "B_h50_scale0.75": {
+          "escaped": 16,
+          "retained": 1
+        },
+        "B_h50_scale1": {
+          "escaped": 892,
+          "retained": 132
+        },
+        "B_h50_scale1.5": {
+          "escaped": 15,
+          "retained": 2
+        },
+        "B_h50_scale2": {
+          "escaped": 12,
+          "retained": 5
+        },
+        "B_h50_scale4": {
+          "escaped": 10,
+          "retained": 7
+        },
+        "C_h50_scale0.25": {
+          "escaped": 14,
+          "retained": 3
+        },
+        "C_h50_scale0.5": {
+          "retained": 9,
+          "escaped": 7
+        },
+        "C_h50_scale0.75": {
+          "retained": 12,
+          "escaped": 4
+        },
+        "C_h50_scale1": {
+          "retained": 897,
+          "escaped": 127
+        },
+        "C_h50_scale1.5": {
+          "retained": 14,
+          "escaped": 2
+        },
+        "C_h50_scale2": {
+          "retained": 11,
+          "escaped": 6
+        },
+        "C_h50_scale4": {
+          "escaped": 8,
+          "retained": 9
+        },
+        "idealA_h50_scale0.25": {
+          "escaped": 15,
+          "retained": 1
+        },
+        "idealA_h50_scale0.5": {
+          "escaped": 11,
+          "retained": 5
+        },
+        "idealA_h50_scale0.75": {
+          "escaped": 7,
+          "retained": 9
+        },
+        "idealA_h50_scale1": {
+          "escaped": 4,
+          "retained": 12
+        },
+        "idealA_h50_scale1.5": {
+          "escaped": 3,
+          "retained": 13
+        },
+        "idealA_h50_scale2": {
+          "escaped": 2,
+          "retained": 14
+        },
+        "idealA_h50_scale4": {
+          "escaped": 5,
+          "retained": 11
+        },
+        "idealB_h50_scale0.25": {
+          "escaped": 16
+        },
+        "idealB_h50_scale0.5": {
+          "escaped": 12,
+          "retained": 4
+        },
+        "idealB_h50_scale0.75": {
+          "escaped": 11,
+          "retained": 5
+        },
+        "idealB_h50_scale1": {
+          "escaped": 9,
+          "retained": 7
+        },
+        "idealB_h50_scale1.5": {
+          "escaped": 4,
+          "retained": 12
+        },
+        "idealB_h50_scale2": {
+          "escaped": 3,
+          "retained": 13
+        },
+        "idealB_h50_scale4": {
+          "escaped": 6,
+          "retained": 10
+        },
+        "idealC_h50_scale0.25": {
+          "escaped": 13,
+          "retained": 3
+        },
+        "idealC_h50_scale0.5": {
+          "retained": 9,
+          "escaped": 7
+        },
+        "idealC_h50_scale0.75": {
+          "retained": 13,
+          "escaped": 3
+        },
+        "idealC_h50_scale1": {
+          "retained": 14,
+          "escaped": 2
+        },
+        "idealC_h50_scale1.5": {
+          "retained": 15,
+          "escaped": 1
+        },
+        "idealC_h50_scale2": {
+          "retained": 12,
+          "escaped": 4
+        },
+        "idealC_h50_scale4": {
+          "escaped": 7,
+          "retained": 9
+        }
+      },
+      "config_sha256": "eb13f6c070cdebad0fa73dd822fae5abd87536f16153fe4e30db732ede35e392"
+    }
+  ],
+  "baseline_estimates_source": "outputs/octupole_comparison_home/dimensionless_acceptance_v12/results/baseline_equal_250V_phase0_N1000/acceptance_estimates.csv",
+  "baseline_estimates_sha256": "1b1e2940fb5638877464d8baaa1b157af205aee2e216f81ce11a57ec7108151e",
+  "baseline_estimates": [
+    {
+      "model": "A_h50_scale1",
+      "kind": "A",
+      "mesh_um": "50",
+      "scale_factor": "1.0",
+      "voltage_V": "250.0",
+      "coupling_Lambda": "0.009546882869371316",
+      "horizon_RF": "1000",
+      "leading_order": "4",
+      "leading_quadrature_coefficient_norm": "0.7655697616633043",
+      "comparison_radius_m": "0.004",
+      "leading_rms_field_at_comparison_radius_V_m": "11962.027525989128",
+      "total_rms_field_at_comparison_radius_V_m": "11972.166977782477",
+      "samples_per_replicate": "256",
+      "complete_replicates": "4",
+      "retention_fraction_mean": "0.8671875",
+      "retention_fraction_replica_SE": "0.010211189545155028",
+      "retention_fraction_student_t_95pct_ci": "[0.8346909375594698, 0.8996840624405302]",
+      "a4_dimensionless_mean": "0.002872611487641831",
+      "a4_dimensionless_replica_SE": "3.382518819736274e-05",
+      "a4_dimensionless_student_t_95pct_ci": "[0.0027649646424376083, 0.0029802583328460545]",
+      "A4_m4_per_s2_mean": "4.645116146655178",
+      "A4_m4_per_s2_replica_SE": "0.05469654651705215",
+      "A4_m4_per_s2_student_t_95pct_ci": "[4.471047324280207, 4.8191849690301485]",
+      "replicate_fractions": "[0.84765625, 0.8828125, 0.8515625, 0.88671875]",
+      "complete_counts_by_replicate": "[256, 256, 256, 256]"
+    },
+    {
+      "model": "B_h50_scale1",
+      "kind": "B",
+      "mesh_um": "50",
+      "scale_factor": "1.0",
+      "voltage_V": "250.0",
+      "coupling_Lambda": "0.009546882869371316",
+      "horizon_RF": "1000",
+      "leading_order": "4",
+      "leading_quadrature_coefficient_norm": "0.5413395699434834",
+      "comparison_radius_m": "0.004",
+      "leading_rms_field_at_comparison_radius_V_m": "8458.430780366929",
+      "total_rms_field_at_comparison_radius_V_m": "8465.600455487522",
+      "samples_per_replicate": "256",
+      "complete_replicates": "4",
+      "retention_fraction_mean": "0.12890625",
+      "retention_fraction_replica_SE": "0.007973599423122325",
+      "retention_fraction_student_t_95pct_ci": "[0.10353069797607206, 0.15428180202392794]",
+      "a4_dimensionless_mean": "0.00042700981573054247",
+      "a4_dimensionless_replica_SE": "2.6413034436861084e-05",
+      "a4_dimensionless_student_t_95pct_ci": "[0.0003429517518756226, 0.0005110678795854623]",
+      "A4_m4_per_s2_mean": "0.6904902380163102",
+      "A4_m4_per_s2_replica_SE": "0.04271082715941584",
+      "A4_m4_per_s2_student_t_95pct_ci": "[0.5545653239272162, 0.8264151521054041]",
+      "replicate_fractions": "[0.140625, 0.1328125, 0.10546875, 0.13671875]",
+      "complete_counts_by_replicate": "[256, 256, 256, 256]"
+    },
+    {
+      "model": "C_h50_scale1",
+      "kind": "C",
+      "mesh_um": "50",
+      "scale_factor": "1.0",
+      "voltage_V": "250.0",
+      "coupling_Lambda": "0.009546882869371316",
+      "horizon_RF": "1000",
+      "leading_order": "6",
+      "leading_quadrature_coefficient_norm": "0.6759840978648081",
+      "comparison_radius_m": "0.004",
+      "leading_rms_field_at_comparison_radius_V_m": "3960.84432342661",
+      "total_rms_field_at_comparison_radius_V_m": "3960.8443236496596",
+      "samples_per_replicate": "256",
+      "complete_replicates": "4",
+      "retention_fraction_mean": "0.8759765625",
+      "retention_fraction_replica_SE": "0.008494784082486906",
+      "retention_fraction_student_t_95pct_ci": "[0.8489423682825067, 0.9030107567174933]",
+      "a4_dimensionless_mean": "0.002901725793259823",
+      "a4_dimensionless_replica_SE": "2.8139490410538506e-05",
+      "a4_dimensionless_student_t_95pct_ci": "[0.0028121733759702383, 0.0029912782105494073]",
+      "A4_m4_per_s2_mean": "4.692195026519926",
+      "A4_m4_per_s2_replica_SE": "0.04550256859549903",
+      "A4_m4_per_s2_student_t_95pct_ci": "[4.547385545212262, 4.83700450782759]",
+      "replicate_fractions": "[0.890625, 0.87890625, 0.8515625, 0.8828125]",
+      "complete_counts_by_replicate": "[256, 256, 256, 256]"
+    }
+  ]
+}

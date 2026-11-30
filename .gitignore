@@ -244,3 +244,41 @@ outputs/three_phase_12_electrode/*
 /outputs/abc_validation/raw_spatial_diagnosis/v2/h70/local_smooth_200.npz
 /outputs/fem_cache/variants/4169ae3c40d920944fc1/p2_basis.npz
 /outputs/fem_cache/variants/915052d897401e5b84c6/p2_basis.npz
+
+# Dense stage-2 RF samples remain local; configs, checkpoints and summaries are shared.
+/outputs/article_control_study/v2/runs/*/segments/*.npz
+/outputs/article_control_study/v3/runs/*/segments/*.npz
+/outputs/article_control_study/v4/runs/*/segments/*.npz
+/outputs/article_control_study/v4/runs/*/*.npz
+/outputs/article_control_study/v5/runs/*/segments/*.npz
+/outputs/article_control_study/v5/runs/*/*.npz
+
+# Platform-specific compiled binary; source, numerical tableau and hashes are retained.
+/outputs/article_control_study/v6/build/*.dll
+
+# Local PaperOrchestra runtime, downloads, generated drafts and credentials.
+/paper_orchestra/.runtime/
+/paper_orchestra/.venv/
+/paper_orchestra/.python/
+/paper_orchestra/.tools/
+/paper_orchestra/.cache/
+/paper_orchestra/.env
+/paper_orchestra/drafts/
+
+# Compiled working manuscript and private model-input reference abstracts.
+/paper_orchestra/manuscript/*.aux
+/paper_orchestra/manuscript/*.bbl
+/paper_orchestra/manuscript/*.blg
+/paper_orchestra/manuscript/*.log
+/paper_orchestra/manuscript/*.out
+/paper_orchestra/manuscript/*Notes.bib
+/paper_orchestra/manuscript/manuscript.pdf
+/paper_orchestra/manuscript/citation_map.json
+
+# Disposable TeX build files; final PDFs and source archives are published.
+/output/pdf/*.aux
+/output/pdf/*.bbl
+/output/pdf/*.blg
+/output/pdf/*.log
+/output/pdf/*.out
+/output/pdf/*Notes.bib

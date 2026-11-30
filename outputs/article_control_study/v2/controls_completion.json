@@ -1,0 +1,93 @@
+{
+  "all_jobs_completed": true,
+  "results": [
+    {
+      "folder": "outputs/article_control_study/v2/runs/b4d40ea4445929aa",
+      "key": "b4d40ea4445929aa",
+      "scheme": "R",
+      "mesh_um": 35,
+      "protocol": "constant",
+      "steps": 64,
+      "ramp_factor": 5.0,
+      "status": "retained",
+      "wall_s": 132.25293400000555
+    },
+    {
+      "folder": "outputs/article_control_study/v2/runs/8d2844ae019f22e4",
+      "key": "8d2844ae019f22e4",
+      "scheme": "R",
+      "mesh_um": 35,
+      "protocol": "compensated_down",
+      "steps": 64,
+      "ramp_factor": 5.0,
+      "status": "retained",
+      "wall_s": 132.28321300000061
+    },
+    {
+      "folder": "outputs/article_control_study/v2/runs/abf72cabbeafaf27",
+      "key": "abf72cabbeafaf27",
+      "scheme": "R",
+      "mesh_um": 50,
+      "protocol": "compensated_down",
+      "steps": 128,
+      "ramp_factor": 5.0,
+      "status": "retained",
+      "wall_s": 260.3613679000009
+    },
+    {
+      "folder": "outputs/article_control_study/v2/runs/aa08703518566521",
+      "key": "aa08703518566521",
+      "scheme": "R",
+      "mesh_um": 50,
+      "protocol": "constant",
+      "steps": 128,
+      "ramp_factor": 5.0,
+      "status": "retained",
+      "wall_s": 260.74910239999735
+    },
+    {
+      "folder": "outputs/article_control_study/v2/runs/89c872ad63362cd4",
+      "key": "89c872ad63362cd4",
+      "scheme": "D",
+      "mesh_um": 35,
+      "protocol": "constant",
+      "steps": 64,
+      "ramp_factor": 5.0,
+      "status": "retained",
+      "wall_s": 131.6617449000023
+    },
+    {
+      "folder": "outputs/article_control_study/v2/runs/891d7412f40c7ec5",
+      "key": "891d7412f40c7ec5",
+      "scheme": "D",
+      "mesh_um": 35,
+      "protocol": "compensated_down",
+      "steps": 64,
+      "ramp_factor": 5.0,
+      "status": "retained",
+      "wall_s": 132.06843599999047
+    },
+    {
+      "folder": "outputs/article_control_study/v2/runs/6c4122218d75ecdb",
+      "key": "6c4122218d75ecdb",
+      "scheme": "D",
+      "mesh_um": 50,
+      "protocol": "constant",
+      "steps": 128,
+      "ramp_factor": 5.0,
+      "status": "retained",
+      "wall_s": 262.0736015000002
+    },
+    {
+      "folder": "outputs/article_control_study/v2/runs/9ccdebb23af708ba",
+      "key": "9ccdebb23af708ba",
+      "scheme": "D",
+      "mesh_um": 50,
+      "protocol": "compensated_down",
+      "steps": 128,
+      "ramp_factor": 5.0,
+      "status": "retained",
+      "wall_s": 263.4560296999989
+    }
+  ]
+}

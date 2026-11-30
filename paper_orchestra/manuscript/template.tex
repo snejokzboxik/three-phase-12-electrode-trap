@@ -1,0 +1,78 @@
+% Original project scaffold using the installed APS REVTeX class.
+% Working target: Physical Review E, Regular Article. Not a submitted paper.
+\documentclass[aps,pre,reprint,superscriptaddress,amsmath,amssymb,longbibliography]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{bm}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\graphicspath{{figures/}}
+
+\begin{document}
+\title{Confinement and dynamical control in a twelve-electrode radio-frequency trap}
+% Insert real \author, \email and \affiliation commands from the researchers.
+% Do not invent identities or treat an AI system as an author.
+\begin{abstract}
+% Draft from the supplied measured results and their protocol limitations.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+\label{sec:introduction}
+% Integrate verified related work. The seed bibliography is not a novelty audit.
+
+\section{Geometry, voltage assignments, and numerical model}
+\label{sec:model}
+\subsection{Twelve electrodes and the R, S, and D assignments}
+% Figure 01_geometry.png. S is not the alternating D arrangement.
+\subsection{Full RF dynamics and spatial field reconstruction}
+% Physical-time equation, continuous phase, P4 gradients and N48 reconstruction.
+\subsection{Initial states, finite-time outcomes, and numerical controls}
+% Distinguish instantaneous ensemble launches from matched slow-state launches.
+
+\section{Spatial spectrum, averaged potential, and normalization}
+\label{sec:potential}
+% Leading n=4 versus n=6; local matching does not equate full spatial profiles.
+
+\section{Finite-time transverse confinement}
+\label{sec:confinement}
+\subsection{Equal peaks and matched field strength}
+% Figures 02_acceptance_harmonics.png and 03_normalization_phase.png.
+\subsection{Harmonic ablations and sensitivity}
+% Include grid, step, RF-phase and finite-horizon limitations.
+
+\section{Control with amplitude and frequency sweeps}
+\label{sec:chirp}
+% U/f compensation, radial action laws, micromotion and ABC/ACB controls.
+% Figure 04_chirp_robustness.png.
+
+\section{Angular response and the limits of the effective model}
+\label{sec:angular}
+% Model B/F/I, fixed-position parameter derivative, known prior mechanism.
+% Figures 05_paired_angular_response.png and 06_canonical_memory.png.
+% Preserve the failed primary absolute criterion and secondary diagnostic label.
+
+\section{Coherent response to finite amplitude-modulation pulses}
+\label{sec:am}
+% Figures 07_am_response_map.png and 08_am_transfer.png.
+% Define energy metric, power control, phase dependence and duration sign flip.
+
+\section{Discussion and conclusions}
+\label{sec:conclusions}
+% Conditional results; do not claim universal R superiority or ensemble cooling.
+
+\begin{acknowledgments}
+% Add actual funding and substantive AI-use disclosure after author verification.
+\end{acknowledgments}
+
+\section*{Data availability}
+% State exactly what is available and what large RF arrays remain local.
+% Do not fabricate a deposition identifier or assert unverified public access.
+
+% Optional appendices before the bibliography may describe state matching,
+% phase-aware filtering, uncertainty extraction, and the truncated derivation.
+% \appendix
+% \section{Slow-state matching and measurement conventions}
+
+\bibliography{references}
+\end{document}

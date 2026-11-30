@@ -1,0 +1,18 @@
+{
+  "provider": "codex",
+  "writer_model_name": "codex",
+  "reflection_model_name": "codex",
+  "use_plotting": false,
+  "idea_filename": "idea_sparse.md",
+  "experimental_log_filename": "experimental_log.md",
+  "research_cutoff": "2026-11-29",
+  "codex": {
+    "model": null,
+    "reasoning_effort": null,
+    "max_calls": 80,
+    "parse_attempts": 2,
+    "timeout_seconds": 900,
+    "max_pdf_pages": 40
+  },
+  "notes": "The codex aliases route all writer/reflection/search calls to the official CLI. A null model uses the configured CLI default. Chat history is not implicitly shared."
+}

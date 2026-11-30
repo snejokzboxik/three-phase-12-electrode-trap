@@ -1,0 +1,60 @@
+{
+  "variant": "N48",
+  "scheme": "R_plus",
+  "protocol": "up",
+  "ramp_periods": 5.0,
+  "mesh_um": 50,
+  "steps_per_fast_cycle": 64,
+  "role": "main",
+  "drive": {
+    "initial_frequency_hz": 80000.0,
+    "legs": [
+      [
+        0.0029876497252122702,
+        0.007469124313030676,
+        100000.0
+      ]
+    ],
+    "phase_rad": 0.0,
+    "reference_frequency_hz": 100000.0,
+    "reference_voltage_v": 250.0
+  },
+  "reference_frequency_Hz": 100000.0,
+  "reference_period_s": 0.0014938248626061351,
+  "horizon_s": 0.0164321875,
+  "tail_start_s": 0.010456774038242946,
+  "length_m": 0.008,
+  "mass_kg": 1.6605390666e-22,
+  "charge_C": 1.602176634e-19,
+  "slow_initial_SI": [
+    0.003695518130045147,
+    0.0015307337294603591,
+    0.0,
+    0.0
+  ],
+  "matched_initial_full_SI": [
+    0.003672051877835565,
+    0.0015198617748738404,
+    4.476458076729271,
+    -12.204848375772425
+  ],
+  "matched_initial_fixed_reference": [
+    0.4590064847294456,
+    0.18998272185923004,
+    0.0008905630380688782,
+    -0.00242807743586409
+  ],
+  "source_field": "outputs/abc_validation/direct_fem_validation/v2/h50_P4/diagnostic_N48.json",
+  "source_sha256": "a12b953c5fa5375ae09bf964c33e35fefcf5319141559f5f27df612d7a04c4d1",
+  "rtol": 2e-10,
+  "atol": 2e-12,
+  "samples_per_reference_cycle": 32,
+  "segment_reference_cycles": 100,
+  "kernel_sha256": {
+    "src/three_phase_trap/rf_control.py": "9143b14e427f1e3cf09a5d29f489554dbff9b5d6a4b75713f835950d8d778927",
+    "src/three_phase_trap/dimensionless_dynamics_v12.py": "4522f7226b5331fb5dca6b2ba07a20d5b877fa9a7ec4dc7fba876147a780dbb3",
+    "src/three_phase_trap/micromotion.py": "378e10be7abfea768358e287b56952ad847c0f65acc9ebb399d511f9413208d6",
+    "src/three_phase_trap/chirped_effective.py": "692dfe553cfb404c626deb4bf7e13cb509c3d2d8c0386af7cbe06e36a2fec8ad",
+    "scripts/run_article_control_stage4.py": "faf221e0b92717d8726ccbe33d8895d6d1bf1f137e5a14ffd14e0a5f4705bd35"
+  }
+}

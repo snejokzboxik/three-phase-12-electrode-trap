@@ -1,0 +1,9 @@
+{
+  "frequency_ratios": {
+    "R": 2.2,
+    "D": 2.2
+  },
+  "depth": 0.05,
+  "map_metrics_sha256": "4afb99e89af05cdcdc71d7b14cf724cc6da4c5f7f61666eaf6efb7871c01cad3",
+  "rule": "depth .05: earliest escape if any; else largest signed energy excess over power control; lower frequency breaks ties"
+}

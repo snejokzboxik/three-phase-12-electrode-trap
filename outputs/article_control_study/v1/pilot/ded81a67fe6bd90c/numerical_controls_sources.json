@@ -1,0 +1,53 @@
+{
+  "pilot": "outputs/article_control_study/v1/pilot/ded81a67fe6bd90c",
+  "controls": "outputs/article_control_study/v1/pilot/4837e2049e09f58c",
+  "source_sha256": {
+    "outputs\\article_control_study\\v1\\pilot\\ded81a67fe6bd90c\\config.json": "572ffbef3bea0b29dc9cc5fcfeb0009a604168e41857b81bb3a6eeaba403197a",
+    "outputs\\article_control_study\\v1\\pilot\\ded81a67fe6bd90c\\summary.csv": "3ca6f57c945b574f508b8ecced7f27b1e63f1ad18d2ebd8a74b52f007ffb3bc2",
+    "outputs\\article_control_study\\v1\\pilot\\4837e2049e09f58c\\config.json": "03765f9a3e76228fc337e6d6004def48216b9997bc77b95b283a53adec80df6f",
+    "outputs\\article_control_study\\v1\\pilot\\4837e2049e09f58c\\summary.csv": "524c536f84f8ac231a710ab41b5f2094a4e3d6005add66b931041af5dfe0590a"
+  },
+  "metric": "raw position vector differences at shared 5-reference-cycle samples; not a continuum error bound",
+  "comparisons": [
+    {
+      "control": "time_step",
+      "scheme": "R",
+      "left": "R_h50_compensated_down",
+      "right": "R_h50_compensated_down",
+      "samples": 21,
+      "position_vector_RMS_um": 3.705306237959553e-10,
+      "position_max_sampled_difference_um": 6.977923319698359e-10,
+      "final_position_difference_um": 6.977923319698359e-10
+    },
+    {
+      "control": "field_mesh",
+      "scheme": "R",
+      "left": "R_h35_compensated_down",
+      "right": "R_h50_compensated_down",
+      "samples": 21,
+      "position_vector_RMS_um": 0.36053139860654565,
+      "position_max_sampled_difference_um": 0.559307697783102,
+      "final_position_difference_um": 0.52610593603867
+    },
+    {
+      "control": "time_step",
+      "scheme": "D",
+      "left": "D_h50_compensated_down",
+      "right": "D_h50_compensated_down",
+      "samples": 21,
+      "position_vector_RMS_um": 4.3910229414503207e-10,
+      "position_max_sampled_difference_um": 8.688760587897858e-10,
+      "final_position_difference_um": 8.688760587897858e-10
+    },
+    {
+      "control": "field_mesh",
+      "scheme": "D",
+      "left": "D_h35_compensated_down",
+      "right": "D_h50_compensated_down",
+      "samples": 21,
+      "position_vector_RMS_um": 0.23580423468024592,
+      "position_max_sampled_difference_um": 0.4029825783508268,
+      "final_position_difference_um": 0.4029825783508268
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "case_id": "step128_C_r00_000019",
+  "panel": "step128",
+  "kind": "C",
+  "model": "C_h50_scale1",
+  "sample_id": "r00_000019",
+  "physics_hash": "d71eb5dc9a229601ea5e87554d6f52d2283b8cc9d8d6ab8d20e1cf234399ba32",
+  "status": "escaped",
+  "complete": true,
+  "horizon_RF": 1000,
+  "reached_RF": 0.4476604384673253,
+  "escape_RF": 0.4476604384673253,
+  "state_dimensionless": [
+    -0.8761513396396232,
+    -0.48203612940078855,
+    -0.09373139040499609,
+    -0.10787938562656427
+  ],
+  "max_radius_sampled_rho": 1.0,
+  "nfev": 1016,
+  "steps": 69,
+  "hidden_exit": false,
+  "voltage_V": 755.6575062984871,
+  "origin": "compiled_dop853",
+  "wall_s": 0.0004256000011082506,
+  "message": ""
+}

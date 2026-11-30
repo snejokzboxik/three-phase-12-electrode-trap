@@ -1,0 +1,119 @@
+{
+  "config_hash": "38c73cd352e2ad7b",
+  "state": [
+    -0.22901237175979003,
+    -0.44666846967994434,
+    0.0019259234712296902,
+    -0.000284597615518323
+  ],
+  "reached_reference_cycles": 1684.8950049529717,
+  "status": "retained",
+  "complete": true,
+  "nfev": 1617784,
+  "wall_s": 61.43817900000067,
+  "segments": [
+    {
+      "file": "segments/00000.npz",
+      "sha256": "a013b0ea54de0f2bb62f6fcc78f789dba37e6aded141485436df6e3b8b57e2c7",
+      "start_reference_cycles": 0.0,
+      "end_reference_cycles": 100.0
+    },
+    {
+      "file": "segments/00001.npz",
+      "sha256": "436f57ccfe5f406ec1e754ea067d302a2934a5ca6d8fbc4b48816e9d3fcd3c43",
+      "start_reference_cycles": 100.0,
+      "end_reference_cycles": 200.0
+    },
+    {
+      "file": "segments/00002.npz",
+      "sha256": "2f95f15104aca45987102c1122cefa641177c8cb11b79b4576582d9327cd5c3d",
+      "start_reference_cycles": 200.0,
+      "end_reference_cycles": 300.0
+    },
+    {
+      "file": "segments/00003.npz",
+      "sha256": "5140cb3bbbe57fa4e2e048d9de600eb59f3d19ed8313693fe3fa75fcf0d91377",
+      "start_reference_cycles": 300.0,
+      "end_reference_cycles": 400.0
+    },
+    {
+      "file": "segments/00004.npz",
+      "sha256": "cc147e0bcbb162dc11997a66b56fce0ca546947398187d0eedfef1fed040ca25",
+      "start_reference_cycles": 400.0,
+      "end_reference_cycles": 499.99999999999994
+    },
+    {
+      "file": "segments/00005.npz",
+      "sha256": "1bb5e02d778a2751baa9cc5b2ddca71ba14aba31f29919ffe72016aa76d3e244",
+      "start_reference_cycles": 499.99999999999994,
+      "end_reference_cycles": 600.0
+    },
+    {
+      "file": "segments/00006.npz",
+      "sha256": "4235b50f6317a122c6e08ea6345c30210a512f8e0e220f77eac27d81bc45e452",
+      "start_reference_cycles": 600.0,
+      "end_reference_cycles": 700.0
+    },
+    {
+      "file": "segments/00007.npz",
+      "sha256": "7a52f1c954c9755fc2de71227cf8d25a65920ba26efadadc909507ed18ad486b",
+      "start_reference_cycles": 700.0,
+      "end_reference_cycles": 800.0000000000001
+    },
+    {
+      "file": "segments/00008.npz",
+      "sha256": "dba56e189b5724c6f9a828354e988240131a5cd9ecad5e7c344ea7613214d99e",
+      "start_reference_cycles": 800.0000000000001,
+      "end_reference_cycles": 900.0
+    },
+    {
+      "file": "segments/00009.npz",
+      "sha256": "3b1c660df1390ca85a1487742f97943b3629901eae4a8a6326f8a0dcb07ee4ce",
+      "start_reference_cycles": 900.0,
+      "end_reference_cycles": 1000.0
+    },
+    {
+      "file": "segments/00010.npz",
+      "sha256": "f99b3108a9b09dc7f4ef055ec084a06bd1bef071dd73026e9f1c57a0890df679",
+      "start_reference_cycles": 1000.0,
+      "end_reference_cycles": 1100.0
+    },
+    {
+      "file": "segments/00011.npz",
+      "sha256": "cad311ca744e110d247f216f892f05ac1d19d3ca2e3e36df8a05ac2ad2a8ed0c",
+      "start_reference_cycles": 1100.0,
+      "end_reference_cycles": 1200.0
+    },
+    {
+      "file": "segments/00012.npz",
+      "sha256": "30ae7f9aa1250b6167fd16373368a6e0b727aeaad50d19c9936913db94239e57",
+      "start_reference_cycles": 1200.0,
+      "end_reference_cycles": 1300.0
+    },
+    {
+      "file": "segments/00013.npz",
+      "sha256": "be76594169742de0b8c0d47c5ce06951f4f8e5b0041ea5d5759f4ead20edde3d",
+      "start_reference_cycles": 1300.0,
+      "end_reference_cycles": 1400.0
+    },
+    {
+      "file": "segments/00014.npz",
+      "sha256": "04a85a072457562d411183e18c49f326fd2cbb50b49c3cbbe7ea7c0fcd1a8e3a",
+      "start_reference_cycles": 1400.0,
+      "end_reference_cycles": 1500.0
+    },
+    {
+      "file": "segments/00015.npz",
+      "sha256": "3026dca0b3855347a939505228c24d709f07fd32ce29080cf0bd4bd033ac00a3",
+      "start_reference_cycles": 1500.0,
+      "end_reference_cycles": 1600.0
+    },
+    {
+      "file": "segments/00016.npz",
+      "sha256": "34707694e517f7a7c0178bc2e3eed498be20b8e29e80e0ebbfc053aee83a52e5",
+      "start_reference_cycles": 1600.0,
+      "end_reference_cycles": 1684.8950049529717
+    }
+  ],
+  "sampled_max_radius_rho": 0.5312348319872112
+}

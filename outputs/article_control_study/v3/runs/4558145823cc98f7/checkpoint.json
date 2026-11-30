@@ -1,0 +1,39 @@
+{
+  "config_hash": "4558145823cc98f7",
+  "state": [
+    0.5635236348550128,
+    0.23350330188155685,
+    -0.00028207210268272936,
+    -0.005355899386135737
+  ],
+  "reached_reference_cycles": 2.0,
+  "status": "retained",
+  "complete": true,
+  "segments": [
+    {
+      "file": "segments/00000.npz",
+      "sha256": "102cb5d3feabec9520d3215385ed45174fa9f62a06c2e8c07904d6d1032bc55b",
+      "start_reference_cycles": 0.0,
+      "end_reference_cycles": 2.0,
+      "native_diagnostics": {
+        "method": "DOP853",
+        "checked_steps": 145,
+        "crossings": 20,
+        "minimum_barycentric_bound": -9.22274259484107e-15,
+        "minimum_sample_barycentric": 0.012157003110930806,
+        "maximum_clock_aware_barycentric_tolerance": 1.0096523990942314e-13,
+        "position_nudges": 0,
+        "velocity_nudges": 0,
+        "force": "native P4 polynomial gradient, variable amplitude and integral phase; no harmonic force"
+      }
+    }
+  ],
+  "nfev": 2301,
+  "wall_s": 0.22370469999987108,
+  "sampled_max_radius_rho": 0.629924802109326,
+  "native_crossings": 20,
+  "native_checked_steps": 145,
+  "native_minimum_bound": -9.22274259484107e-15,
+  "load_wall_s": 9.568655600000056,
+  "native_N48_ring_relative_rms": 2.8368734489119224e-10
+}

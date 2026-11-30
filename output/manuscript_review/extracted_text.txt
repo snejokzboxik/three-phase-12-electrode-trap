@@ -1,0 +1,2261 @@
+Confinement and dynamical control in a twelve-electrode radio-frequency trap
+How do voltage assignment and time-dependent driving change transverse confinement in a com-
+mon twelve-electrode geometry? We investigate this question using two-dimensional single-particle
+radio-frequency trajectories, spatial-harmonic controls, and truncated averaged dynamics. Rotating
+three-phase R, standing-quadrature S, and alternating-antiphase D assignments produce different
+spatial spectra.
+At equal electrode peaks, the finite-time R–D retention contrast is unresolved.
+Matching angular-mean field intensity at 4 mm instead gives an R–D difference of 26.17 percentage
+points, with a 95% replicate interval of [24.62,27.72]; the corresponding interval includes zero when
+matching at 6 mm.
+Removing all higher spatial modes substantially reduces the R–S contrast,
+demonstrating their combined contribution.
+Compensated amplitude/frequency sweeps preserve
+the leading frozen scalar potential and nearly preserve selected turning radii, while increasing mi-
+cromotion and changing a handed angular response. A candidate effective model passes only 4 of
+17 primary absolute angular-slope tests, although adding a parameter-derivative force improves an
+explicitly secondary paired diagnostic to 17 of 17 successes. Finite amplitude-modulation pulses
+produce coherent energy changes with strong phase and duration dependence, including a duration-
+induced sign reversal and limited transfer to another initial radius. These results concern finite
+observation horizons and selected transverse states; they establish neither ensemble cooling nor
+three-dimensional trapping.
+I.
+INTRODUCTION
+A common electrode geometry can generate different
+confining fields when its boundary voltages are reas-
+signed. The distinction matters at two levels. First, spa-
+tial spectra and voltage normalization determine which
+instantaneous initial states remain inside a specified
+transverse aperture. Second, time-dependent driving can
+change motion even when a leading averaged scalar po-
+tential remains fixed. This work connects these questions
+in a twelve-electrode model by comparing three voltage
+assignments, then examining continuous carrier sweeps
+and finite amplitude-modulation pulses.
+Radio-frequency confinement and multipole effective
+potentials provide the background for this investigation
+[1, 2]. Their use requires separating full driven trajec-
+tories from an averaged description. Here the latter is
+a leading frozen approximation: it describes the scalar
+potential obtained at fixed instantaneous drive parame-
+ters. Agreement at that level does not imply identical
+micromotion, finite-time retention, or angular response.
+Conversely, a change in a selected orbit does not establish
+a change in ensemble acceptance. We therefore maintain
+separate protocols for common instantaneous ensemble
+launches and for approximately matched slow states used
+in orbit-control studies.
+Neither multipole synthesis with twelve electrodes nor
+rotating radio-frequency confinement is introduced here.
+Boerboom describes twelve standard rod-voltage distri-
+butions in a dodecapole constellation and their mul-
+tipole expansions [3].
+Work on round-electrode mul-
+tipoles also explicitly addresses spatial harmonics [4].
+These sources motivate examining the boundary as-
+signment and higher-mode content rather than identi-
+fying a field solely by its electrode count.
+Rotating
+quadrupole confinement is established prior work [5].
+More recently, Park et al. reported experimental rotating
+quadrupole confinement in an eight-rod apparatus and
+reduced loss at matched central confinement [6]. Those
+results concern a different leading order and apparatus.
+They do not determine the retention comparison for the
+present octupole-leading and dodecapole-leading trans-
+verse fields.
+Our three assignments are a rotating three-phase pat-
+tern R, its standing sine-quadrature control S, and an
+alternating-antiphase pattern D. R and S lead at spatial
+order four, whereas D leads at order six. We compare
+equal electrode peaks and explicitly specified field match-
+ing, using common physical launch states. This separa-
+tion is necessary because equal voltage does not equalize
+field intensity, and matching intensity at one radius does
+not match the complete spatial profile. Higher-mode ab-
+lations then test how much of the observed comparison
+survives when only the leading spatial harmonic is re-
+tained.
+A second connection concerns averaging beyond a
+scalar potential. High-frequency effective Hamiltonians
+and the separation of slow and fast coordinates are es-
+tablished theoretical tools [7]. An effective Coriolis-like
+force in an inertial frame has been studied for a rotat-
+ing saddle [8], and a general ponderomotive magnetic-like
+force is also prior work [9]. We do not claim a new general
+velocity-dependent mechanism. Instead, we test a partic-
+ular incomplete truncation for slowly changing drive pa-
+rameters, including its absolute errors. The comparison
+asks whether adding a fixed-position parameter deriva-
+tive improves a measured angular response and whether
+that improvement survives a stronger absolute-accuracy
+requirement.
+Compensated sweeps provide a controlled setting for
+this test. Keeping the ratio of voltage amplitude to car-
+rier frequency constant preserves the entire leading frozen
+scalar potential for a fixed spatial field.
+Leading mi-
+cromotion and higher-order dynamics can nevertheless
+change.
+Adiabatic-invariant theory supplies a general
+context for radial scaling arguments [10], but the rele-
+vant exponents are derived here from the power-law po-
+tentials. We test the resulting predictions on selected re-
+
+2
+tained trajectories, including additional radii, RF phases,
+reversed handedness, and selected direct finite-element
+force controls.
+Finite modulation pulses pose a related question about
+coherent energy exchange.
+Classical parametric exci-
+tation supplies conceptual context [11], but neither a
+stationary resonance picture nor modulation frequency
+alone fixes a finite-pulse outcome. The pulse phase, du-
+ration, nonlinear radial dynamics, and initial radius all
+enter our tests. Energy reduction is interpreted as co-
+herent single-orbit de-excitation. No dissipative mecha-
+nism, temperature reduction, or ensemble-cooling mea-
+surement is present.
+The contribution is consequently specific to the ge-
+ometry, launch domain, normalization, horizons, and di-
+agnostics studied here.
+We establish a normalization-
+dependent
+retention
+comparison,
+a
+large
+combined
+higher-mode effect on R versus S, and compensated-drive
+control at nearly unchanged radial extent. We also retain
+two important negative findings:
+a truncated angular
+model fails most primary absolute tests, and successful
+nominal AM predictions do not imply uniform radius or
+duration transfer. The computation is two-dimensional
+and single-particle. It excludes axial motion, collisions,
+friction, gravity, collective forces, and hardware imper-
+fections, and supports no conclusion about infinite-time
+or three-dimensional trapping.
+II.
+GEOMETRY, VOLTAGE ASSIGNMENTS,
+AND NUMERICAL MODEL
+A.
+Twelve electrodes and the R, S, and D
+assignments
+The twelve identical circular electrode cross sections
+have centers
+rj = Re
+
+cos θj
+sin θj
+
+,
+θj = 2πj
+12 ,
+j = 0, . . . , 11,
+(1)
+where Re = 10 mm and each electrode radius is 1.5 mm.
+A grounded computational boundary is imposed at 25
+mm. The diagnostic aperture is the circle r = 8 mm,
+lying inside the nearest electrode surfaces at 8.5 mm.
+Crossing this aperture defines an absorbing outcome; it
+does not represent collision with an electrode.
+For R, the voltage sequence is ABCABCABCABC,
+with
+UA(t) = U(t) sin χ(t),
+UB(t) = U(t) sin[χ(t) −2π/3],
+(2)
+UC(t) = U(t) sin[χ(t) + 2π/3].
+The ACB sequence reverses the handedness. The stand-
+ing control S retains the sine quadrature:
+U S
+j (t) = U(t)wj sin χ(t),
+(3)
+where (w0, w1, w2) = (1, −1/2, −1/2) is repeated four
+times. D instead uses
+U D
+j (t) = (−1)jU(t) sin χ(t).
+(4)
+Throughout, U is the largest absolute electrode ampli-
+tude. S is not the alternating D assignment. R and S
+have leading spatial harmonic order n = 4, whereas D
+has n = 6.
+Figure 1 displays these assignments in the same geom-
+etry. It is a transverse schematic and implies no axial
+confinement. The reference particle has m = 100000 u =
+1.6605390666 × 10−22 kg and charge q = +e. The refer-
+ence carrier frequency and peak amplitude are 100 kHz
+and 250 V. No collisions, friction, gravity, space charge,
+axial fields, or hardware imperfections are included.
+B.
+Full RF dynamics and spatial field
+reconstruction
+For each assignment, normalized quadrature potentials
+solve the same two-dimensional Laplace boundary prob-
+lem. We write
+Φ(r, t) = U(t)
+
+ϕc(r) cos χ(t) + ϕs(r) sin χ(t)
+
+,
+(5)
+Ec = −∇ϕc,
+Es = −∇ϕs.
+The full trajectory obeys
+m¨r = qU(t)
+
+Ec(r) cos χ(t) + Es(r) sin χ(t)
+
+,
+(6)
+with continuous phase
+χ(t) = χ0 +
+Z t
+0
+Ω(s) ds,
+Ω(t) = 2πf(t).
+(7)
+A frequency sweep changes this integrated phase. It does
+not reset the carrier phase or rescale physical acceleration
+by the current frequency squared.
+The spatial discretization provides native element-
+wise P4 finite-element gradients on meshes with nom-
+inal sizing parameters h = 50 µm and 35 µm, respec-
+tively (h50 and h35).
+Smooth spatial-harmonic recon-
+structions through order N48 are fitted from these fields
+and used for most trajectories. N48 denotes the spatial
+cutoff, not the electrode number or a temporal integra-
+tion order. Leading-only controls retain order four for
+R/S or order six for D. Direct P4 integrations evaluate
+the native gradients and are identified separately from
+N48 calculations. This distinction is essential: agreement
+of two integrators using N48 tests temporal implementa-
+tion, whereas agreement with native P4 also probes the
+selected reconstruction.
+Temporal integration uses DOP853 [12] in physical
+time or a time coordinate normalized by one fixed ref-
+erence frequency. Typical N48 settings are relative toler-
+ance 2×10−10, scalar absolute tolerance 2×10−12 in the
+fixed dimensionless variables, and maximum step 1/64 of
+
+3
+10
+0
+10
+x (mm)
+10
+0
+10
+y (mm)
+A
+B
+C
+A
+B
+C
+A
+B
+C
+A
+B
+C
+8 mm aperture
+(a) R: ABCABC
+10
+0
+10
+x (mm)
+10
+0
+10
+1
+-1/2
+-1/2
+1
+-1/2
+-1/2
+1
+-1/2
+-1/2
+1
+-1/2
+-1/2
+8 mm aperture
+(b) S: standing control
+10
+0
+10
+x (mm)
+10
+0
+10
++
+-
++
+-
++
+-
++
+-
++
+-
++
+-
+8 mm aperture
+(c) D: alternating antiphase
+FIG. 1.
+Voltage assignments in the common twelve-electrode transverse geometry.
+Electrode centers lie at radius 10 mm
+and electrode radii are 1.5 mm. The dashed circle is the absorbing diagnostic aperture at 8 mm; electrode surfaces begin at
+8.5 mm. The grounded outer computational boundary at 25 mm lies outside the displayed window. (a) R groups carry sin χ,
+sin(χ−2π/3), and sin(χ+2π/3). (b) S weights (1, −1/2, −1/2) multiply sin χ. (c) D alternates the sign of sin χ. Labels indicate
+assignments, not instantaneous voltages. The leading orders are four for R/S and six for D; no axial trapping is represented.
+the relevant fastest drive cycle. Selected controls halve
+that maximum step. Restarts preserve the absolute RF
+clock, including when continuing survivors to a longer
+horizon.
+The ensemble uses a separately checked compiled C++
+DOP853 backend. It retains all N48 terms, uses double
+precision, and does not use fast-math. Comparisons with
+SciPy and corrected direct P4 controls are reported in
+Appendix B. Neither a spatial reconstruction nor an in-
+tegrator check is treated as experimental validation. The
+grounded outer boundary is part of the field model and
+remains present in every reported field comparison.
+C.
+Initial states, finite-time outcomes, and
+numerical controls
+The ensemble launch distribution is uniform in area in
+a position disk of radius rmax = 7.5 mm and indepen-
+dently uniform in area in a velocity disk satisfying
+m|v0|2
+2
+≤Emax,
+Emax = 5 eV.
+(8)
+Compared assignments receive identical instantaneous
+physical states.
+The primary initial phase is χ0 = 0,
+and the primary horizon is 1000 reference RF periods, or
+10 ms at 100 kHz.
+A first crossing of r = 8 mm is absorbing. Retention
+means no such crossing before the prescribed horizon. An
+unresolved integration or event audit would be neither re-
+tained nor escaped; no unresolved outcomes remain in the
+reported task. The four-dimensional acceptance measure
+is defined by
+A4 = bp
+ πr2
+max
+ πv2
+max
+
+,
+v2
+max = 2Emax
+m
+,
+(9)
+where bp is the retained fraction. Its units are m4 s−2. It
+measures the retained part of this launch domain, not
+the entire trapping phase space.
+Orbit-control starts are different. Their nominal slow
+position is 4 mm at azimuth +22.5◦, with zero slow veloc-
+ity and leading micromotion added to construct the full
+state. The map is approximate. Later controls use 4.5
+and 5 mm and RF phases 0◦and 90◦. Turning radii come
+from slow maxima, micromotion is measured by an RMS
+displacement diagnostic, and angular response uses a lo-
+cal slope of an unwrapped unoriented oscillation line. A
+full signed slow period is one complete signed oscillation,
+not a half radial period.
+Ensemble
+replication
+uses
+independent
+scrambled
+Sobol samples, with common points within each compar-
+ison [13]. Confidence intervals are computed across repli-
+cate means using Student-t factors. Pairing is retained
+for contrasts.
+These intervals are distinct from mesh
+differences, extraction-window sensitivity, and practical
+tolerances.
+Reference cycles freft must also be distin-
+guished from accumulated carrier cycles
+R
+f(t) dt, which
+differ during chirps.
+III.
+SPATIAL SPECTRUM, AVERAGED
+POTENTIAL, AND NORMALIZATION
+A.
+Leading scalar potential and harmonic content
+For fixed instantaneous parameters, the leading frozen
+pseudopotential energy is
+Ψ(r; U, Ω) = q2U 2
+4mΩ2
+
+|Ec(r)|2 + |Es(r)|2
+,
+ψ = Ψ
+m.
+(10)
+
+4
+The distinction between energy Ψ and energy per unit
+mass ψ is maintained in the effective equations.
+This
+approximation organizes the slow dynamics but does not
+replace Eq. (6) when classifying RF retention. Its role is
+consistent with the standard RF-trapping and averaging
+literature [1, 2, 7].
+A harmonic potential of spatial order n has a field pro-
+portional to rn−1.
+Its leading scalar energy therefore
+scales as
+Ψn ∝U 2
+Ω2 r2n−2.
+(11)
+R and S thus have leading radial energies proportional
+to r6, and D to r10. These powers describe the leading
+fields. Full N48 fields retain additional modes and the
+spatial structure inherited from the common boundary
+problem.
+A common amplitude envelope multiplies both quadra-
+tures.
+Equation (10) then changes through U 2, with-
+out independently changing the normalized spatial shape.
+Likewise, holding U/Ωconstant preserves the entire lead-
+ing frozen scalar potential for a fixed reconstructed field.
+Neither statement implies equality of the exact driven
+motion.
+The full-versus-leading controls remove all higher spa-
+tial modes together.
+This intervention measures their
+combined effect on a specified RF diagnostic.
+It can-
+not assign an observed retention difference uniquely to
+order eight, even though an order-four-plus-order-eight
+field is separately considered in the angular-model study.
+Different diagnostics and initial-state protocols must not
+be combined into an unsupported mode-specific causal
+claim.
+B.
+Equal peaks and explicitly local field matching
+Equal-peak comparisons set UR = US = UD = 250 V.
+They equalize the largest electrode amplitude but not the
+scalar field intensity in Eq. (10). The primary matched
+protocol instead uses
+UR = 250 V,
+US = 250
+√
+2 = 353.5533906 V,
+(12)
+UD = 755.6575063 V.
+The S amplitude matches the leading order-four quadra-
+ture intensity of R. R and S nevertheless retain differ-
+ent higher-mode content, so this is not complete full-field
+matching.
+To specify D matching, let
+IX(r) = 1
+2π
+Z 2π
+0
+ |Ec,X(r, θ)|2 + |Es,X(r, θ)|2
+dθ.
+(13)
+At common frequency, the local matching condition is
+U 2
+DID(r∗) = U 2
+RIR(r∗),
+r∗= 4 mm,
+(14)
+using the full R and D fields.
+Equality at one radius
+does not equate radial powers, angular structure, or the
+complete potential. The launch distribution extends well
+beyond the matching circle, making these distinctions rel-
+evant to retention.
+Figure 9 in Appendix C displays the full-field scalar
+profiles and their angular ranges.
+A sensitivity panel
+changes only the matching radius and the resulting D
+voltage. Its peaks are 3020.0801 V at 2 mm and 342.7784
+V at 6 mm, with the 4 mm value given above. These set-
+tings are separate normalization conditions rather than
+an optimization over voltage. In particular, the observed
+response to increased D voltage need not be monotonic
+for this launch domain and horizon. The numerical com-
+parisons below retain that dependence instead of using
+the matched setting to assert an unconditional ranking.
+IV.
+FINITE-TIME TRANSVERSE
+CONFINEMENT
+A.
+Equal peaks and matched field strength
+The original equal-peak reference uses four indepen-
+dent scrambles of 256 common states,
+giving 1024
+launches per assignment.
+At phase zero and 1000 RF
+periods, retained counts are 888 for R, 132 for S, and 897
+for D. The corresponding fractions are 86.72%, 12.89%,
+and 87.60%, with A4 = 4.645, 0.690, and 4.692 m4 s−2.
+The paired R–D contrast is −0.88 percentage points, with
+approximate 95% interval [−4.52, +2.76]. R and D are
+unresolved by this reference.
+Table I gives the primary matched ensemble, which
+doubles the independent scramble count to eight while re-
+taining 256 common states per replicate. R exceeds D by
+26.17 percentage points, with interval [24.62,27.72], and
+S by 63.87 percentage points, with interval [62.45,65.29].
+Both paired intervals meet the predeclared half-width
+target of at most five percentage points.
+These intervals describe variation across independent
+randomized scramble means. They are not binomial in-
+tervals obtained by declaring every Sobol point indepen-
+dent.
+The paired contrast interval is computed from
+within-replicate differences, rather than by combining
+endpoints of the two retention intervals.
+Neither type
+includes finite-element systematic uncertainty, and no
+simultaneous-coverage guarantee is assigned to the col-
+lection of comparisons.
+Figure 2 compares the two normalizations and the har-
+monic ablations. A strict comparison of normalization
+changes must use identical scrambles, rather than inter-
+preting the difference between 1024-state and 2048-state
+means as a wholly paired effect. On the first four matched
+scrambles, retained counts are R/S/D = 888/239/615,
+compared with 888/132/897 at equal peaks. Thus R is
+unchanged, S increases, and D decreases for these com-
+mon starts. Increasing the D peak from 250 V to the
+4 mm matched value does not monotonically improve
+
+5
+TABLE I. Primary matched-field retention at phase zero and 1000 RF periods (10 ms). Positions are uniform in area within
+7.5 mm and velocities within the 5 eV transverse-energy disk. Eight independent scrambles contain 256 common states each,
+or 2048 launches per scheme. Intervals are replicate Student-t 95% retention intervals. A4 is restricted to the prescribed launch
+domain.
+Scheme
+Peak (V) Retained/launches Retention (%) 95% interval (%) A4 (m4 s−2)
+R
+250
+1775/2048
+86.67
+[85.46,87.88]
+4.643
+S
+353.5533906
+467/2048
+22.80
+[21.66,23.95]
+1.221
+D
+755.6575063
+1239/2048
+60.50
+[59.67,61.32]
+3.241
+finite-time acceptance in this protocol.
+This observation does not identify every loss mecha-
+nism. The match is local, D has a different radial power,
+and the launches are instantaneous rather than slow-state
+matched.
+The supported conclusion is that a ranking
+based only on equal peak amplitude and a ranking based
+on local intensity matching can differ substantially. The
+unresolved equal-peak R–D contrast remains part of that
+conclusion.
+B.
+Harmonic ablations and sensitivity
+The matching-radius panel uses four scrambles of 64
+states, or 256 common starts per scheme and condi-
+tion. At 2, 4, and 6 mm, the paired R–D intervals are
+[51.99,64.42], [19.10,35.59], and [−2.50, 5.62] percentage
+points.
+The last includes zero.
+R retention stays at
+87.11%, while D changes from 28.91% to 59.77% and
+85.55%.
+Figure 3(a) therefore illustrates sensitivity to
+normalization rather than a measured optimum.
+At the 4 mm match, four initial RF phases preserve the
+observed ordering R > D > S on these starts [Fig. 3(b)].
+D changes from 59.77% at 0◦to 70.70% at 90◦, approxi-
+mately 10.94 percentage points. This deterministic vari-
+ation between sampled phases is different from the con-
+fidence interval at each phase. Four phases do not define
+a uniform phase average.
+The full-versus-leading results in Table II show the
+largest effect for S. The leading R–S contrast is only 8.40
+percentage points, with interval [5.99,10.81], compared
+with 63.38 percentage points for the full fields on iden-
+tical states. Hence the large full-field gap cannot be at-
+tributed solely to rotation of otherwise identical leading
+scalar potentials. Higher modes collectively enhance R
+retention and strongly reduce S retention in these tests.
+Their removal does not isolate n = 8. The D contrast is
+statistically unresolved and includes the stated normal-
+ization difference.
+Numerical checks also delimit the result. Reducing the
+maximum step from 1/64 to 1/128 RF periods changes
+no classifications among 128 checked starts per scheme.
+Switching from h50 to h35 changes none for R/S and two
+for D, with net +1.5625 percentage points in that subset.
+These are observed subset differences, not continuum-
+error bounds.
+An outcome-blind subset of 128 starts per scheme
+is continued from 1000 to 3000 RF periods.
+Retained
+counts change R 112 →112, S 29 →28, and D 75 →72,
+with prior exits remaining absorbing.
+This supports
+finite-horizon persistence for the selected R survivors, not
+infinite stability or zero late-loss probability. No 100000-
+RF series was completed. Full sensitivity values and im-
+plementation audits appear in the appendices.
+V.
+CONTROL WITH AMPLITUDE AND
+FREQUENCY SWEEPS
+A.
+Continuous-phase protocols and leading action
+predictions
+A smooth ramp is constructed from
+h(s) =
+
+
+
+
+
+0,
+s ≤0,
+3s2 −2s3,
+0 < s < 1,
+1,
+s ≥1.
+(15)
+Its endpoint derivatives vanish.
+We compare constant
+driving, an amplitude-only change 250 →200 V at 100
+kHz, an ordinary chirp 100 →80 kHz at 250 V, and a
+compensated change combining both ramps. Their final
+leading frozen-potential scale factors relative to the initial
+potential are respectively
+1,
+0.64,
+1.5625,
+1.
+(16)
+The
+compensation
+follows
+directly
+from
+U 2/Ω2
+in
+Eq. (10), while the full phase always follows Eq. (7).
+For nearly radial motion, write the leading signed-
+coordinate potential as C|x|2n−2, where C ∝U 2/Ω2. At
+turning amplitude aturn, the radial action is
+J = 4
+√
+2mC a n
+turn
+Z 1
+0
+p
+1 −s2n−2 ds.
+(17)
+Assuming adiabatic conservation of this action gives
+aturn ∝
+ Ω
+U
+1/n
+,
+T ∝
+ Ω
+U
+2/n
+.
+(18)
+These are leading radial predictions under the stated as-
+sumption, rather than exact driven-energy conservation.
+
+6
+FIG. 2. Finite-time transverse retention at 1000 RF periods (10 ms), 100 kHz, mass 100000 u, charge +e, and initial RF phase
+zero. Positions are uniform in the 7.5 mm disk and velocities in the disk with maximum transverse kinetic energy 5 eV. (a)
+Equal 250 V peaks use four independent scrambles and 1024 common states per scheme; the 4 mm matched comparison uses
+eight scrambles and 2048 states per scheme. Matched peaks are R 250 V, S 353.5534 V, and D 755.6575 V. Direct normalization
+contrasts use the identical first four scrambles. The equal-peak R–D contrast is unresolved. (b) Full N48 and leading-only
+controls use four identical scrambles and 1024 states per scheme. Error bars are 95% replicate Student-t retention intervals;
+paired-contrast intervals are reported separately. They are not FEM error bounds. Full and leading D use their respective
+normalization targets. Removing all higher modes measures their combined effect, and a local match does not equate spatial
+profiles.
+TABLE II. Harmonic ablations on the identical first four scrambles, 1024 launches per scheme, at phase zero and 1000 RF
+periods. R/S leading controls retain n = 4; D retains n = 6. Intervals concern paired full-minus-leading contrasts. D also has
+a small normalization distinction because full D matches full R and leading D matches leading R.
+Scheme Full N48 retention (%) Leading retention (%) Full minus leading 95% interval (percentage points)
+R
+86.72
+79.79
+[4.76,9.11]
+S
+23.34
+71.39
+[-51.98,-44.12]
+D
+60.06
+60.84
+[-1.66,0.10]
+General adiabatic-invariant theory supplies context [10];
+the exponents follow from the present power law.
+At fixed slow position, leading micromotion displace-
+ment scales as U/Ω2. Thus a compensated 100-to-80-kHz
+change predicts an increase by 1/0.8 = 1.25, despite an
+unchanged leading radial envelope. This is distinct from
+stationary dimensionless comparisons with U ∝f 2. A
+time change to RF phase introduces
+¨r = Ω2 d2r
+dχ2 + ˙Ωdr
+dχ,
+(19)
+so finite-speed chirps do not become dynamically identi-
+cal merely by preserving a stationary coupling.
+The measured full signed periods at 4 mm are TR =
+1.493825 ms and TD = 4.212238 ms. The nominal sweep
+uses T∗= TD, with initial hold T∗, ramp T∗or 5T∗, and
+final hold 2T∗.
+The slow protocol lasts 33.697900 ms.
+Equal physical ramps therefore span different numbers
+of R and D slow periods.
+B.
+Radial extent, micromotion, and handed
+transfer
+The matched-slow-state series contains 26 retained tra-
+jectories: two period calibrations, sixteen main runs, and
+eight numerical controls. An earlier 1 ms pilot with in-
+stantaneous zero velocity is excluded from secular-control
+conclusions. For the slow ramps, Table III shows expan-
+sion under amplitude reduction, contraction under the
+ordinary chirp, and nearly unchanged turning radii un-
+der compensation.
+Compensated micromotion RMS ratios are approxi-
+mately 1.249935 for R and 1.250017 for D, consistent with
+the leading factor 1.25. The action laws organize the ra-
+dial changes, although R agreement does not improve
+monotonically across the two measured ramp speeds.
+This prevents treating the slower of these two ramps as
+evidence of a uniformly converged adiabatic limit.
+The nominal R local angular slope changes from
+
+7
+FIG. 3. Sensitivity of 1000-RF retention on four scrambles with 64 shared states each, or 256 per scheme and condition. The
+launch domain is unchanged. (a) Matching radii 2, 4, and 6 mm at initial phase zero vary only the D peak, to 3020.0801,
+755.6575, and 342.7784 V; R/S remain at 250/353.5534 V. The paired R–D interval includes zero at 6 mm. Local intensity
+matching does not equate radial powers or complete profiles. (b) At the 4 mm match, initial phases 0◦, 90◦, 180◦, 270◦are
+separate checks, not a uniform phase average. Bars are replicate Student-t 95% retention intervals. Phase-to-phase variation
+is deterministic sampled variation; paired intervals are tabulated separately. Connecting lines do not establish an unmeasured
+optimum.
+TABLE III. Selected h50 slow-ramp turning radii for nominal
+4 mm matched slow starts. Constant controls remain approx-
+imately 4 mm. The ramp lasts 5T∗, with T∗= TD; values are
+extracted from slow maxima.
+Protocol
+R radius (mm) D radius (mm)
+Amplitude only
+4.228884
+4.151609
+Ordinary chirp
+3.783348
+3.853947
+Compensated chirp
+4.000051
+4.000010
+45.96823 to 49.81419 rad/s, a difference of +3.84596
+rad/s. This finite-tail line slope is not the same quan-
+tity as a gyro coefficient evaluated at fixed radius.
+In
+particular, it does not prove that whole-orbit precession
+scales as 1/f. D slopes drift across observation windows,
+so they are not established stationary precession frequen-
+cies.
+Figure 4 presents an additional fixed transfer panel at
+4.5 and 5 mm, RF phases 0◦and 90◦, R with ABC and
+ACB sequences, and D. It contains 28 N48 and six di-
+rect P4 trajectories, forming 17 constant/compensated
+pairs. All remain inside the aperture on their own fixed
+horizons. Scheduling uses previously transferred period
+estimates; these runs are distinct from the nominal 4 mm
+series.
+Every pair meets the practical turning-radius-change
+threshold of 0.1%.
+The largest observed absolute
+change is 0.00224255%, while micromotion ratios span
+1.2493536–1.2501721.
+The threshold is a practical de-
+cision rule, not a numerical error bar.
+ABC/ACB re-
+versal changes the angular-response sign in all four ra-
+dius/phase conditions.
+Odd components are approxi-
+mately 6.18 rad/s at 4.5 mm and 9.34–9.38 rad/s at 5
+mm. A nonzero even component prevents assuming equal
+and opposite magnitudes at fixed azimuth.
+Selected direct P4 controls compare R at 5 mm/90◦
+on h35 and h50 and D there on h50. Three force and
+three mesh comparisons satisfy a tolerance equal to the
+larger of 5% of the reference effect and twice the measured
+window sensitivity. This is deterministic agreement on
+selected retained orbits, not a confidence interval or val-
+idation of every trajectory. None of these tests measures
+chirp-enhanced ensemble capture.
+VI.
+ANGULAR RESPONSE AND THE LIMITS
+OF THE EFFECTIVE MODEL
+A.
+Nested effective dynamics and parameter
+derivatives
+Let R and V = ˙R denote slow position and velocity,
+and define
+b(t) = qU(t)
+m
+,
+Jc = DEc,
+Js = DEs.
+(20)
+Our commutator convention is
+[Jc, Js] = JcJs −JsJc.
+(21)
+
+8
+0.99900
+0.99925
+0.99950
+0.99975
+1.00000
+1.00025
+1.00050
+1.00075
+1.00100
+Turning radius / constant
+R_plus native P4
+D native P4
+0.1% practical band
+R_plus
+R_minus
+D
+1.00
+1.05
+1.10
+1.15
+1.20
+1.25
+1.30
+RF RMS / constant
+r=4.5 mm, phase=0 deg
+r=4.5 mm, phase=90 deg
+r=5 mm, phase=0 deg
+r=5 mm, phase=90 deg
+10.0
+7.5
+5.0
+2.5
+0.0
+2.5
+5.0
+7.5
+Local line-angle slope change (rad/s)
+FIG. 4. Held-out compensated-chirp controls at slow radii 4.5 and 5 mm, initial RF phases 0◦and 90◦, azimuth +22.5◦, and
+zero slow velocity with leading micromotion matching. Constant 100 kHz/250 V drives are paired with smooth 80 kHz/200 V
+endpoints at constant U/f, using continuous integrated phase and fixed case-specific protocol horizons. These additional-radius
+tests are separate from the nominal 4 mm sweep series. The panel contains 17 retained constant/chirped pairs, including selected
+direct P4 controls indicated by open squares. Top: turning-radius ratios; all changes satisfy the practical 0.1% threshold, with
+largest absolute change 0.00224255%. Middle: micromotion ratios, spanning 1.2493536–1.2501721. Bottom: local angular-
+slope changes; ABC/ACB reversal reverses the sign in all four conditions. Uncertainty marks represent extraction/window or
+deterministic control sensitivity, not ensemble confidence intervals. The direct controls do not validate every trajectory, and
+these orbit tests do not establish improved ensemble capture.
+The candidate model I is
+¨R = −∇ψ −b2
+Ω3 [Jc, Js]V −∂a
+∂t
+
+R
+,
+(22)
+a(R, t) = b2
+2Ω3 (JcEs −JsEc) .
+(23)
+All spatial factors are evaluated at the slow position. The
+derivative in Eq. (22) is taken at fixed position, rather
+than along the trajectory. We distinguish the vector a
+from the turning amplitude aturn.
+Model B retains only −∇ψ.
+F additionally evalu-
+ates the velocity term at the current parameters.
+I
+adds the parameter-derivative force.
+These labels de-
+scribe effective approximations and are unrelated to elec-
+trode groups or the R/S/D field assignments.
+Under
+U/f = constant, the prefactor b2/Ω3 is proportional to
+1/f; hence a ∝1/f at fixed position. Its time derivative
+can contribute during a compensated ramp even though
+ψ is unchanged.
+The general velocity-dependent averaging mechanism
+precedes this application [7–9]. Equations (22) and (23)
+
+9
+are tested as a candidate truncation, not asserted to be
+a complete next-order averaged theory.
+Effective-mass
+corrections, higher orders, and the complete corrected
+slow-state map are omitted. This selected truncation is
+not identified with the complete expansions of the cited
+high-frequency theories.
+Effective coefficients are derived from the fields with-
+out fitting RF endpoints. A common slow start is ex-
+tracted before the ramp, and alternative matching/filter
+windows are checked. These controls reduce some match-
+ing ambiguity but cannot restore omitted terms. The rel-
+evant accuracy question must therefore distinguish abso-
+lute slope prediction from changes measured relative to
+each approximation’s own stationary orbit.
+B.
+Primary absolute failure and secondary paired
+response
+The angular study comprises 27 retained RF trajec-
+tories: 23 main trajectories and four numerical controls.
+It compares pure n = 4, n = 4 + n = 8, and full N48
+R fields at nominal radius 4 mm, azimuth 22.5◦, and
+phase zero. For pure n = 4 and full N48, down-ramps
+last 1T, 5T, 15T, up-ramps last 1T, 5T, and closed cycles
+have two 1T or two 5T legs. The n = 4 + n = 8 panel
+uses 5T down, up, and closed-cycle protocols only. Here
+T = TR = 1.493825 ms is the common protocol reference
+period. Initial and final holds last 2T and 4T; cycles add
+a 2T hold between their legs. Constant controls extend
+to 21T.
+The primary absolute final-angular-slope test fails in
+most cases:
+I passes only 4 of 17 transitions.
+Thir-
+teen failures remain, and the conservative down/up dis-
+crimination requirement is unmet.
+Figure 10 in Ap-
+pendix C shows the absolute comparison alongside the
+paired main-text diagnostic.
+Even the pure n = 4
+stationary cases at 100 and 80 kHz exhibit absolute
+truncated-model slope bias. Thus adding the derivative
+term does not establish an accurate absolute theory of
+stationary precession.
+After identifying that bias, an explicitly secondary
+paired diagnostic was introduced. For a protocol P and
+model M, define
+∆ωM(P) = ωM(P; tage) −ωM(constant; tage),
+(24)
+using each model’s own stationary control at equal orbit
+age. RF differences use the corresponding RF control.
+This subtraction can cancel stationary bias; it does not
+show that the absolute slope has become correct.
+For nonclosed transitions, pointwise relative errors of I
+are at most 0.303% for pure n = 4, 1.439% for N48, and
+1.420% for n = 4+n = 8. The secondary criterion passes
+17 of 17 transitions, including cycles. Nearly zero closed-
+cycle slope changes do not support a precise relative-error
+claim. Figure 5 displays the pure-n = 4 and N48 paired
+changes and absolute paired errors; it does not display
+all primary absolute failures.
+TABLE IV. Secondary paired local angular-slope changes for
+the N48 5T ramps, in rad/s.
+Each entry subtracts that
+model’s own stationary control at equal orbit age. These val-
+ues do not measure absolute final-slope accuracy.
+Ramp
+RF
+F
+I
+Down +3.915795 +5.778290 +3.859439
+Up
+−3.866503 −5.769058 −3.853473
+Table IV gives the N48 5T examples.
+F overpre-
+dicts the magnitude of both down- and up-ramp changes,
+whereas including the derivative term brings the paired
+result closer to RF. The improvement concerns the sec-
+ondary subtraction, with no contradiction to the 13 pri-
+mary failures. The residual nonclosed errors also show
+why the reported bounds are separated by field represen-
+tation rather than collapsed into one accuracy claim.
+Selected new step/mesh controls change RF angular
+slopes by at most 0.00371537 rad/s. That observed sen-
+sitivity supports the selected comparisons but is not a
+uniform uncertainty interval. Direct P4 evidence for the
+chirped regime comes from the preceding transfer panel;
+no new native-P4 validation of every angular-model case
+was performed. The filter, extraction windows, and pri-
+mary and secondary decision rules are specified in Ap-
+pendix A.
+C.
+Canonical check and closed-cycle memory
+For the pure rotating octupole convention used in the
+calculations,
+a = −γ
+6 RR,
+R(x, y) = (−y, x).
+(25)
+Here γ denotes the scalar coefficient in this field-specific
+relation. The corresponding model-I canonical quantity
+is
+Pθ = Lz −γr2
+6 ,
+Lz = (R × V )z,
+(26)
+where angular momenta are per unit mass. Its conser-
+vation checks the internal rotationally symmetric trun-
+cated model. It is neither an exact RF invariant nor a
+constraint imposed on anisotropic N48.
+Figure 6 shows mechanical and canonical angular-
+momentum diagnostics for a pure-n = 4 compensated
+down-ramp lasting five initial periods. The shaded in-
+terval is a down-ramp, not a closed cycle.
+I preserves
+its canonical quantity, while F develops drift after omit-
+ting the parameter derivative. RF retains fast/extraction
+oscillations and only approximate agreement.
+Closed-cycle memory is a separate result.
+After the
+N48 5T down/up cycle, the additional unwrapped line
+angle relative to the appropriate constant-drive con-
+trol is 2.240036◦. F predicts 3.324803◦, and I predicts
+
+10
+down
+1T
+down
+5T
+down
+15T
+up
+1T
+up
+5T
+cycle
+1T
+cycle
+5T
+6
+4
+2
+0
+2
+4
+6
+Slope change vs own constant control (rad/s)
+m4
+F
+I
+RF
+down
+1T
+down
+5T
+down
+15T
+up
+1T
+up
+5T
+cycle
+1T
+cycle
+5T
+6
+4
+2
+0
+2
+4
+6
+Slope change vs own constant control (rad/s)
+N48
+F
+I
+RF
+down
+1T
+down
+5T
+down
+15T
+up
+1T
+up
+5T
+cycle
+1T
+cycle
+5T
+10
+3
+10
+2
+10
+1
+100
+Paired-response absolute error (rad/s)
+F
+I
+Diagnostic threshold
+down
+1T
+down
+5T
+down
+15T
+up
+1T
+up
+5T
+cycle
+1T
+cycle
+5T
+10
+1
+100
+Paired-response absolute error (rad/s)
+F
+I
+Diagnostic threshold
+FIG. 5. Explicitly secondary paired angular-response diagnostic, introduced after stationary absolute bias was identified. Left
+panels use the leading n = 4 field and right panels the full N48 R field. F contains the current-parameter velocity correction;
+I additionally includes the fixed-position derivative −∂ta.
+RF denotes full RF dynamics.
+Each change subtracts its own
+stationary control at equal orbit age. Upper panels show paired slope changes and lower panels their absolute prediction errors.
+Dotted curves are deterministic secondary thresholds, not statistical confidence intervals. Nonclosed pointwise I errors are at
+most 0.303% for n = 4 and 1.439% for N48; nearly zero closed-cycle slope changes require absolute-error assessment. Additional
+n = 4 + n = 8 cases are not plotted. The primary absolute criterion passes only 4/17 transitions. A local oscillation-line slope
+is not by itself a demonstrated stationary precession frequency.
+2.219519◦. Returning carrier parameters therefore does
+not erase the accumulated angle in this finite protocol.
+The result does not establish a timing-independent ge-
+ometric phase.
+Nor does a small final slope difference
+imply a vanishing integrated angle: the latter depends
+on the entire preceding evolution.
+VII.
+COHERENT RESPONSE TO FINITE
+AMPLITUDE-MODULATION PULSES
+A.
+Pulse protocol, power control, and energy
+diagnostic
+The AM study fixes the carrier at 100 kHz and uses a
+250 V baseline for both R and D, rather than the ensem-
+ble’s matched voltages. Starts have nominal slow radius
+4 mm, azimuth 22.5◦, zero slow velocity, and RF phase
+zero. The driven and power-control amplitudes are
+UAM(t) = 250 [1 + d g(t) cos ϑAM(t)] V,
+(27)
+ϑAM(t) = 2πfAM(t −ton) + ϕAM,
+Upower(t) = 250
+r
+1 + d2g(t)2
+2
+V.
+(28)
+The smooth envelope has an initial hold 1T, rise 0.5T,
+plateau 4T, fall 0.5T, and final hold 2T. Explicitly, using
+the clipped smoothstep h from Eq. (15), the nominal gate
+is
+g(t) = h
+t −T
+0.5T
+
+−h
+t −5.5T
+0.5T
+
+.
+(29)
+Here T is each field’s previously measured full signed slow
+period. The main R and D horizons are approximately
+11.95 and 33.70 ms. Equal pulse-cycle counts therefore
+do not imply equal physical observation times.
+At a fixed time, averaging U 2
+AM over modulation phase
+gives U 2
+power.
+This power control removes a phase-
+
+11
+0.0008
+0.0006
+0.0004
+0.0002
+0.0000
+0.0002
+Mechanical Lz / mass (m²/s)
+RF
+F
+I
+0
+2
+4
+6
+8
+10
+12
+14
+16
+Time (ms)
+0.00086
+0.00085
+0.00084
+0.00083
+0.00082
+0.00081
+0.00080
+0.00079
+0.00078
+Canonical P / mass (m²/s)
+RF
+F
+I
+FIG. 6. Mechanical angular momentum per unit mass (upper) and canonical angular momentum per unit mass (lower) for a
+pure rotating octupole during a compensated down-ramp lasting five initial slow periods. The shaded interval marks the ramp,
+not a closed down/up cycle. In the convention of Eq. (26), Pθ = Lz −γr2/6 is an invariant of truncated model I. F omits
+the parameter-derivative force and develops canonical drift. RF shows residual fast/extraction oscillations and approximate
+agreement rather than exact conservation. This invariant is not imposed on anisotropic N48. The separate N48 closed-cycle
+accumulated angles, quoted in the text, are measured relative to the corresponding constant-drive control at equal orbit age
+and are not plotted here.
+averaged squared-amplitude contribution; it does not ex-
+actly match the time-integrated RF dose of every finite
+pulse. A separate constant drive supplies the stationary
+baseline.
+Using phase-aware RF filtering, define
+E∗= m|Vslow|2
+2
++ Ψ250 V,
+(30)
+G = ⟨E∗⟩after
+⟨E∗⟩before
+,
+(31)
+δ = GAM −Gpower
+Gconst
+.
+(32)
+The plotted quantity is 100δ in percent. E∗is evaluated
+in the unmodulated potential; it is not exact instanta-
+neous RF energy, temperature, entropy, or a conserved
+quantity during the pulse.
+A practical effect requires
+|δ| ≥0.1 and a magnitude exceeding twice the observed
+numerical/window sensitivity. This is a deterministic de-
+cision rule, not a statistical significance test.
+B.
+Discrete response map and coherent phase
+dependence
+The complete AM series contains 84 retained RF
+trajectories: 56 main-map/control runs and 28 valida-
+tion/control runs, excluding two probes. The main se-
+ries has 48 AM points and eight constant/power controls.
+Depths are d = 0.01, 0.05, 0.15, and
+α = fAMT ∈{1, 1.5, 1.8, 2, 2.2, 2.5, 3, 4},
+(33)
+with modulation phase −π/2.
+Twenty of the 48 AM
+points satisfy the practical effect criterion. Figure 7 rep-
+resents the sampled cells directly, without interpolating
+a continuous resonance boundary.
+At depth 0.05, nearby sampled frequencies give op-
+posite energy responses (Table V). For R, α = 1.8
+gives −43.518% excess and a −9.065% turning-radius
+change, whereas α = 2.2 gives +88.686% and +11.114%.
+D changes from −33.010%,
+−3.928% to +58.545%,
+
+12
+TABLE V. Selected AM responses at depth 0.05 and mod-
+ulation phase −π/2.
+Energy excess is 100δ; turning-radius
+changes are relative to the corresponding constant control.
+These are selected-orbit responses, not ensemble statistics.
+Scheme
+α 100δ (%) Radius change (%)
+R
+1.8
+−43.518
+−9.065
+R
+2.2
++88.686
++11.114
+D
+1.8
+−33.010
+−3.928
+D
+2.2
++58.545
++4.716
++4.716%. The spatial scale is therefore also affected, al-
+though the energy metric and turning radius are separate
+diagnostics.
+The
+α
+=
+2.2,
+d
+=
+0.05
+phase
+check
+fur-
+ther
+demonstrates
+coherent
+dependence.
+At
+phases
+(−π/2, 0, +π/2, π),
+R
+excesses
+are
+(88.686, −13.316, 100.500, 32.922)%,
+while
+D
+gives
+(58.545, −10.904, 76.807, 34.448)%.
+The upper panels
+of Fig. 8 show these four conditions.
+Opposite phases
+need not give opposite final signs at this depth:
+the
+recorded response is nonlinear and integrated over a
+finite pulse. Four samples do not establish a complete
+phase optimization.
+The largest sampled radius in the full series is 5.1633
+mm, and all selected starts remain within the aperture.
+This absence of exits concerns the chosen orbit-control
+states and horizons. It is not an acceptance estimate for
+the launch ensemble of Sec. IV. The coherent energy in-
+creases and decreases likewise do not establish cooling,
+for which no dissipative or ensemble thermodynamic ev-
+idence is supplied.
+C.
+Radial reduction, transfer, and unfavorable
+duration response
+The reduced model uses the leading potentials r6 for
+R and r10 for D. In a signed radial coordinate,
+WX(x, t) = CX
+ U(t)
+250 V
+2
+|x|pX,
+(34)
+pR = 6,
+pD = 10,
+¨x = −pXCX
+m
+ U(t)
+250 V
+2
+|x|pX−2x.
+(35)
+Each CX is calibrated to the pre-existing stationary full
+signed period, not to AM endpoints. Thus the map com-
+parison tests a period-calibrated radial dynamics rather
+than a fitted final-energy curve.
+For the 24 main-map points per field, RMS energy-
+excess discrepancies relative to h50 RF are 0.679543
+percentage points for R and 0.023191 for D. These are
+discrepancies against a numerical reference, not exper-
+imental or continuum accuracy.
+At the selected α =
+2.2, d = 0.05 condition, mesh sensitivities are 0.328945
+and 1.390099 percentage points, respectively; step sen-
+sitivity is much smaller.
+The small D model residual
+lies below observed mesh sensitivity. The RMS residu-
+als and these selected sensitivities are different quanti-
+ties and must not be interpreted as interchangeable error
+bars.
+The validation frequency α = 2.2 was selected af-
+ter the complete map using a predeclared maximum-
+response/exit rule. It is therefore not an independently
+blind frequency choice.
+The additional transfer condi-
+tions did not enter selection. A transfer case passes when
+it remains retained, preserves the nominal response sign,
+and meets the practical effect threshold of Eq. (32), in-
+cluding |δ| ≥0.1 and the sensitivity check. Five of six
+cases pass.
+The 10% threshold refers to the response
+magnitude, not to relative prediction error.
+Doubling the plateau to 8T changes R from +88.686%
+to −17.485%, whereas D remains positive at +23.664%.
+The radial model captures R’s sign reversal, predicting
+−17.087%.
+This unfavorable duration outcome shows
+that a positive nominal response does not persist under
+longer exposure. At initial radius 4.5 mm, RF gives R
++73.016% and D +60.206%; the radial R prediction is
+approximately +89.920%, revealing limited quantitative
+radius transfer.
+Changing the initial RF phase to 90◦
+gives +89.134% and +57.899%.
+Figure 8 retains these phase and transfer outcomes.
+AM uses N48 without direct native-P4 validation. Se-
+lected numerical controls cannot supply uniform error
+bars for all map points, especially depth 0.15. The sup-
+ported conclusion is coherent finite-pulse energy control
+with a useful radial reduction and explicit transfer limits.
+VIII.
+DISCUSSION AND CONCLUSIONS
+Voltage assignment and normalization jointly con-
+dition finite-time confinement in this twelve-electrode
+model. Equal 250 V peaks leave R and D unresolved,
+whereas local intensity matching at 4 mm produces a
+well-resolved R advantage in the specified launch domain.
+Moving the matching radius to 6 mm again yields an in-
+terval containing zero. These observations are consistent
+because equal peaks, local matching at different radii,
+and equality of full spatial profiles are different require-
+ments. They do not support universal R superiority or a
+voltage optimum.
+Spatial content is equally consequential.
+The much
+smaller leading-mode R–S contrast, compared with the
+full-field contrast on identical starts, demonstrates a com-
+bined higher-mode contribution. Removing every higher
+mode cannot identify a unique responsible harmonic.
+The result also cautions against attributing the full con-
+trast solely to rotation of two leading scalar potentials.
+Orbit-control evidence addresses another question.
+Compensated sweeps preserve the leading frozen scalar
+potential and nearly preserve measured turning radii,
+while changing micromotion and a handed angular re-
+
+13
+1
+1.5
+1.8
+2
+2.2
+2.5
+3
+4
+AM frequency × initial full period
+0.01
+0.05
+0.15
+Voltage modulation depth
+-1.3
++0.2
+-3.5
++17.2
+-2.0
+-0.3
+-2.7
++5.6
+-6.4
++2.6
+-43.5
+-18.4
++88.7
+-5.1
+-4.4
+-8.7
+-12.4
+-37.3
+-1.8
++33.4
++4.6
+-17.2
++19.7
+-12.2
+R
+1
+1.5
+1.8
+2
+2.2
+2.5
+3
+4
+AM frequency × initial full period
+0.01
+0.05
+0.15
+Voltage modulation depth
+-0.9
++0.1
+-2.5
++13.5
+-1.5
+-0.3
+-2.4
++2.5
+-4.8
++2.1
+-33.0
+-11.6
++58.5
+-5.2
+-3.0
++3.9
+-10.1
+-25.9
+-16.7
++7.0
+-15.3
++13.0
+-3.9
+-16.6
+D
+80
+60
+40
+20
+0
+20
+40
+60
+80
+Final energy excess over power control (% of initial proxy)
+FIG. 7. Discrete finite-pulse AM response at carrier 100 kHz and baseline 250 V for matched slow starts at 4 mm, azimuth
+22.5◦, zero slow velocity, and RF phase zero. For R and D, α = fAMT takes 1, 1.5, 1.8, 2, 2.2, 2.5, 3, 4, depth takes 0.01, 0.05,
+0.15, and modulation phase is −π/2. The envelope contains 1T initial hold, 0.5T rise, 4T plateau, 0.5T fall, and 2T final
+hold. Color is 100δ, with δ = (GAM −Gpower)/Gconst, G = ⟨E∗⟩after/⟨E∗⟩before, and E∗= m|Vslow|2/2 + Ψ250 V. The power
+control matches phase-mean squared amplitude at fixed time. Of 48 AM points, 20 meet |δ| ≥0.1 and exceed twice observed
+numerical/window sensitivity. Cells are sampled points, not a smoothed resonance boundary. R/D horizons are approximately
+11.95/33.70 ms. All selected starts are retained; they are not an acceptance ensemble, and the metric is not temperature.
+sponse. Additional radii and RF phases support transfer
+within the tested panel, with selected direct P4 agree-
+ment. These retained-orbit tests remain separate from
+ensemble capture. A common voltage envelope changes
+the scale of a fixed leading potential; independent con-
+trol of its normalized spatial shape has not been demon-
+strated.
+The
+angular-model
+result
+is
+deliberately
+limited.
+Adding a fixed-position parameter derivative improves
+changes relative to each model’s own stationary control,
+but I passes only 4/17 primary absolute tests. The sec-
+ondary 17/17 success count does not remove station-
+ary bias or supply a complete next-order theory.
+The
+pure-order-four invariant tests internal consistency, and
+the residual closed-cycle line angle establishes finite-
+protocol memory rather than a timing-independent ge-
+ometric phase.
+Finite AM pulses provide coherent single-orbit exci-
+tation and de-excitation with strong phase dependence.
+A stationary-period-calibrated radial model reproduces
+the main map and the R duration-induced sign reversal,
+yet quantitative transfer to a different radius is limited.
+Longer exposure can reverse the nominal response. Nei-
+ther diagnostic energy reduction nor retention of selected
+starts is evidence for ensemble cooling.
+Several limitations remain.
+The field includes a fi-
+nite grounded outer boundary, and most trajectories use
+a smooth harmonic reconstruction. Direct-force checks
+cover selected states, not the full aperture or every pro-
+tocol. Initial slow-state matching and angular extraction
+are approximate; confidence intervals do not include spa-
+tial systematic errors. Retention is established only to
+finite horizons, with a restricted continuation subset. Ax-
+ial motion, collisions, imperfections, and collective effects
+are excluded.
+Future work could broaden phase and horizon sam-
+pling, strengthen reconstruction and native-force audits,
+complete the higher-order averaging and coordinate map,
+and test three-dimensional or laboratory realizations.
+Those tests have not been performed here. Within the
+documented scope, the study provides conditional con-
+finement comparisons and controlled-motion tests that
+expose both the usefulness and the limits of leading and
+truncated effective descriptions.
+DATA AVAILABILITY
+The accompanying draft package contains selected nu-
+merical tables, field quadratures, figure files, claim-to-
+source mappings, and selected measurement code. Large
+RF trajectory arrays and finite-element meshes are not
+included. No public data-deposit identifier is assigned to
+this draft. A final public-release and access statement
+requires author verification.
+USE OF ARTIFICIAL INTELLIGENCE
+PaperOrchestra and OpenAI Codex assisted with lit-
+erature organization, drafting, and editing. The numeri-
+
+14
+0.4
+0.2
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+AM phase / 
+0
+20
+40
+60
+80
+100
+Final energy excess (%)
+R: selected =2.2, d=0.05
+Radial model
+RF
+0.4
+0.2
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+AM phase / 
+0
+20
+40
+60
+80
+Final energy excess (%)
+D: selected =2.2, d=0.05
+Radial model
+RF
+Nominal
+RF phase 90°
+r=4.5 mm
+8T plateau
+20
+0
+20
+40
+60
+80
+Final energy excess (%)
+Nominal
+RF phase 90°
+r=4.5 mm
+8T plateau
+0
+10
+20
+30
+40
+50
+60
+Final energy excess (%)
+FIG. 8. AM phase and transfer checks at depth 0.05 and α = 2.2, selected after the main map by the predeclared maximum-
+response/exit rule. Additional transfer conditions did not enter that selection. Upper panels show four modulation phases;
+lower panels compare nominal, initial-RF-phase-90◦, initial-radius-4.5-mm, and 8T-plateau conditions. RF appears as circles
+or bars; crosses denote the radial model calibrated to pre-existing stationary periods, not AM endpoints. Five of six transfer
+conditions remain retained, keep the nominal sign, and meet the response-magnitude/sensitivity rule. The 8T plateau changes
+R from +88.686% to −17.485%, with radial prediction −17.087%, while D gives +23.664%. At 4.5 mm, R is approximately
++89.920% in the radial model versus +73.016% in RF. Main-map RMS discrepancies are 0.679543/0.023191 percentage points
+for R/D; selected mesh sensitivities are 0.328945/1.390099 percentage points.
+Upper bars combine observed filter-window
+sensitivity and the selected numerical budget, not statistical confidence or uniform continuum bounds. All 84 RF trajectories
+are retained on their own horizons. There is no direct native-P4 AM validation, cooling measurement, or ensemble-acceptance
+gain.
+cal results come from the separately recorded simulation
+study. This disclosure and the final manuscript require
+review by the named authors before submission.
+Appendix A: Slow-state matching and measurement
+conventions
+1.
+Leading state map and phase-aware
+measurements
+The distinction between ensemble and orbit-control
+starts is physical, not merely terminological.
+Ensem-
+ble points specify (r0, v0) directly and are copied un-
+changed across the compared fields. Because their micro-
+motion corrections differ, these common instantaneous
+states need not represent common slow states.
+Orbit-
+control starts instead specify a slow position and veloc-
+ity and add a leading fast correction. The resulting full
+states can differ across assignments.
+For frozen parameters, define
+Q(R, χ) = Ec(R) cos χ + Es(R) sin χ.
+(A1)
+A leading displacement consistent with Eq. (6) is
+ξ ≃−b
+Ω2 Q,
+r ≃R + ξ.
+(A2)
+
+15
+At fixed slow position, its fast velocity is
+˙ξ
+
+fast ≃b
+Ω(Ec sin χ −Es cos χ) .
+(A3)
+These formulas express the leading frozen map and its
+scaling. They do not include the full set of slow-position,
+parameter-derivative, or higher-order corrections. At the
+nominal zero-slow-velocity starts they supply the leading
+micromotion state, not an all-order identification of slow
+coordinates.
+Turning radii are extracted from slow maxima.
+In-
+stantaneous end positions are unsuitable because they
+depend on both slow phase and carrier phase. During a
+chirp, extraction uses RF-phase-aware windows; station-
+ary tails also permit comparison with an inverse leading
+micromotion map. Alternative matching and filter win-
+dows probe sensitivity to these choices.
+The recorded
+micromotion ratio compares RMS fast displacement with
+the appropriate constant control, rather than comparing
+arbitrary trajectory endpoints.
+The oscillation line is unoriented, so its angle is defined
+modulo π. A continuous branch is used for accumulated-
+angle differences and finite-tail slopes.
+The slope is a
+local diagnostic over the selected tail, especially for D,
+whose values drift with observation window.
+It is not
+automatically a time-independent precession frequency.
+The period convention is likewise important: a full signed
+oscillation contains both sides of the radial motion and
+must not be replaced by the spacing of consecutive radial
+maxima.
+Slow-state
+extraction
+uses
+a
+local
+seven-column
+weighted least-squares fit at centers spaced by 32 dense
+samples. The angular and AM analyses record 32 sam-
+ples per initial RF period.
+Window boundaries fol-
+low the integrated RF phase: the nominal half-width
+is one carrier cycle, and a two-cycle half-width sup-
+plies the sensitivity check. Thus the full windows con-
+tain two and four phase cycles. With u = (t −tc)/σ,
+σ = (tlast−tfirst)/(2w), the regressors are 1, u, u2 together
+with cos ∆χ, sin ∆χ, u cos ∆χ, u sin ∆χ. Trapezoidal time
+weights handle unequal endpoint spacing. The constant
+and linear coefficients give slow position and velocity; for
+central cosine/sine vector coefficients C, D, the fitted dis-
+placement is
+ξrms =
+p
+(|C|2 + |D|2)/2.
+(A4)
+No endpoint extrapolation is used. Fits require full rank
+and condition number at most 108.
+For the angular comparison, all effective models start
+from the same extracted state nearest 0.5T, before the
+ramp. Final-tail windows exclude four cycles of the min-
+imum carrier frequency at both ends; constant controls
+are evaluated over the same absolute interval as their
+driven partner. Radial maxima are found from |R|2 with
+minimum spacing 0.3T and prominence 5% of its trace
+range, then refined by roots of a cubic spline derivative.
+At least three maxima are required. The line angle is
+1
+2 unwrap[2 atan2(Y, X)], evaluated at the maxima; its
+unweighted linear-fit slope defines ω.
+Twice the mean
+spacing of consecutive maxima defines the signed full pe-
+riod.
+For a protocol P, let wX,P be the absolute differ-
+ence between slopes extracted with the two full window
+widths, for X = RF or model M. Let bv be the largest
+observed RF step/mesh difference for the field represen-
+tation v; the n = 4 + n = 8 control inherits the observed
+N48 budget. Define
+sP = wRF,P + wM,P + bv,
+(A5)
+spair = sP + wRF,0 + wM,0,
+(A6)
+ϵabs = max(0.05|∆ωRF|, 2sP),
+(A7)
+ϵpair = max(0.05|∆ωRF|, 2spair).
+(A8)
+The index 0 denotes the same-age stationary control, and
+∆ωRF is its RF-subtracted response. The primary test
+compares the absolute driven-model slope with RF us-
+ing ϵabs; the secondary test compares their separately
+control-subtracted changes using ϵpair.
+The 4/17 and
+17/17 counts therefore test different errors. These are
+deterministic sensitivity-based tolerances. The conserva-
+tive F-versus-I discrimination additionally requires the
+absolute-error improvement to exceed twice the sum of
+their sensitivities and to be reproduced for both direc-
+tions in the pure order-four field.
+For AM, pre-pulse energy is averaged over 0.1T ≤t ≤
+0.9T. Post-pulse energy is averaged from four RF periods
+after the pulse ends to four RF periods before the horizon.
+AM turning radii use mean detected slow-radius maxima
+in that post interval, with prominence 0.1a0, without the
+angular analysis’s spline refinement. Selected measure-
+ment and schedule implementations are included with the
+accompanying source material.
+2.
+Paired statistics and diagnostic definitions
+The primary ensemble has eight independent scrambles
+of 256 common states. Its seed prescription is
+sk = 121112 + 104729 k,
+(A9)
+where k = 0, . . . , 7 indexes the independent scrambles.
+The first four primary scrambles reproduce the original
+equal-peak starts. Strict comparisons with that reference
+and with the leading-mode ablations therefore use those
+first four scrambles rather than all eight.
+Let pX,k be the retained fraction for assignment X
+in replicate k, and let K be the number of independent
+scrambles. The reported retention interval has the form
+pX ± tK−1,0.975
+s(pX)
+√
+K
+.
+(A10)
+For an X −Y contrast, Eq. (A10) is applied to dk =
+pX,k −pY,k. Multiplication by 100 converts fractions to
+
+16
+percentage points. This preserves within-scramble pair-
+ing and does not assign independent Bernoulli uncer-
+tainty to each low-discrepancy point.
+The acceptance measure A4 is Eq. (9). AM quanti-
+ties are Eqs. (30)–(32), with before/after averaging on
+the corresponding stationary segments. Angular paired
+changes follow Eq. (24). Closed-cycle accumulated angles
+instead compare unwrapped line angles at equal orbit age
+against the appropriate constant-drive reference.
+Table VI summarizes distinct uncertainty and decision
+objects. In particular, a replicate confidence interval does
+not absorb a mesh discrepancy, and a practical thresh-
+old is not an estimate of numerical precision. Successful
+software checks also do not convert a selected sensitivity
+into a uniform bound.
+Appendix B: Numerical verification and
+truncated-theory details
+1.
+Solver, field, and outcome audits
+Twelve current SciPy/compiled N48 checks agree in
+outcome classification. The maximum final dimension-
+less state difference is approximately 1.35×10−11. Twelve
+corrected direct P4 controls cover two fixed initial states,
+three fields, and h35/h50 meshes through 1000 RF peri-
+ods. Their classifications agree, with maximum exit-time
+difference 3.13 × 10−5 RF periods and final dimension-
+less state difference approximately 7.96×10−6. These se-
+lected checks do not estimate reconstruction error across
+the entire ensemble.
+An earlier direct-control batch is rejected because its
+C-sector tiling was incorrect.
+The error arose from
+a legacy default-argument loader.
+Only the corrected
+batch contributes to the reported direct-control evidence;
+the primary N48 ensemble did not use that loader. This
+correction is an implementation audit, not an additional
+physical comparison.
+The total 14208 panel records are not independent
+observations. They comprise 1028 reused archival out-
+comes, 1024 reused physically identical radius-panel out-
+comes, 168 carried-forward absorbing exits, and 11988
+newly integrated records. The statistical denominators
+remain those stated for each comparison. In particular,
+reuse of a trajectory in a radius panel does not increase
+the number of independent scrambles.
+For the held-out transfer panel, native auditing records
+575732 steps and 90197 element crossings without posi-
+tion or velocity nudges. The selected native-force com-
+parisons therefore do not rely on manually moving a tra-
+jectory across an element boundary. Their scope remains
+the tested central retained states, rather than the aper-
+ture boundary or all possible launches.
+2.
+Truncated angular equations and invariant scope
+The fixed-position derivative in model I can be written
+∂ta|R = 1
+2
+d
+dt
+ b2
+Ω3
+
+(JcEs −JsEc),
+(B1)
+because the spatial field is fixed while its drive parameters
+change. Under compensation,
+∂ta|R = −
+˙Ω
+Ωa.
+(B2)
+Neither expression includes the convective derivative
+(Da)V in the parameter-derivative term. Its role is al-
+ready distinct from the explicitly retained velocity con-
+tribution in Eq. (22).
+For the pure rotating order-four convention, the canon-
+ical form can be checked within the truncated model us-
+ing the effective Lagrangian per unit mass
+LI = |V |2
+2
++ a · V −ψ.
+(B3)
+For electrostatic quadratures, the antisymmetric deriva-
+tive of Eq. (23) gives the retained velocity force with the
+stated commutator convention:
+
+(Da)T −Da
+
+V = −b2
+Ω3 [Jc, Js]V .
+(B4)
+In the rotationally symmetric pure-order-four case, a =
+−(γ/6)RR, so its azimuthal component is aθ = −γr/6.
+Consequently,
+∂LI
+∂˙θ
+= r2 ˙θ + raθ = Lz −γr2
+6 .
+(B5)
+Absence of explicit θ dependence gives the internal
+canonical invariant. The radial coefficient γ is defined
+by Eq. (25) for that pure field.
+This derivation verifies consistency of the selected
+equations, not completeness of the averaging expansion.
+Effective-mass terms, higher orders, and coordinate-map
+corrections remain omitted. Their omission is compatible
+with conserved internal canonical momentum and biased
+absolute angular slopes. The canonical check therefore
+cannot override the primary 4/17 absolute-success result
+or establish an exact RF invariant. Full N48 anisotropy
+also prevents transferring this rotational-symmetry argu-
+ment unchanged.
+3.
+Additional sensitivity tables and radial-model
+checks
+Tables VII and VIII give the normalization-radius and
+RF-phase checks. They share 256 starts per condition,
+rather than the 2048-state primary denominator.
+The
+normalization-radius panel changes D voltage; the phase
+
+17
+TABLE VI. Interpretation of uncertainty and decision objects used in the study. The listed objects are not interchangeable.
+Object
+Construction or example
+Interpretation and restriction
+Retention confidence in-
+terval
+Student-t interval across independent scram-
+ble means
+Replicate
+sampling
+uncertainty;
+excludes
+FEM systematic error.
+Paired-contrast interval
+Student-t
+interval
+across
+within-scramble
+differences
+Preserves common launches; not obtained by
+subtracting interval endpoints.
+Phase variation
+Differences among four sampled initial or
+modulation phases
+Deterministic sampled dependence; not a uni-
+form phase average.
+Mesh/step sensitivity
+Selected h35/h50 or 1/64/1/128 comparisons Observed numerical change on tested cases;
+not a continuum bound.
+Window sensitivity
+Changes under selected extraction or match-
+ing windows
+Measurement sensitivity; not a statistical con-
+fidence interval.
+Chirp radius threshold
+Absolute turning-radius change at most 0.1% Practical orbit-transfer criterion; not an error
+bar.
+Direct-control tolerance
+Maximum of 5% reference effect and twice
+window sensitivity
+Deterministic
+agreement
+rule
+for
+selected
+force/mesh comparisons.
+AM practical effect
+|δ| ≥0.1 and larger than twice observed sen-
+sitivity
+Practical response rule; not a significance test.
+TABLE VII. Matching-radius sensitivity at phase zero and 1000 RF periods, using four scrambles of 64 common states. R/S
+peaks stay at 250/353.5534 V. The paired R–D intervals are in percentage points and include zero at 6 mm.
+Matching radius (mm) D peak (V) R retention (%) D retention (%) R–D 95% interval
+2
+3020.0801
+87.11
+28.91
+[51.99,64.42]
+4
+755.6575
+87.11
+59.77
+[19.10,35.59]
+6
+342.7784
+87.11
+85.55
+[-2.50,5.62]
+TABLE VIII. Initial RF-phase sensitivity at the 4 mm match,
+using the same 256 states per condition and the 1000-RF hori-
+zon. Values are retention percentages; this is not a phase-
+averaged ensemble.
+Phase (degrees)
+R
+S
+D
+0 87.11 20.70 59.77
+90 86.33 27.73 70.70
+180 85.55 23.05 61.33
+270 85.94 24.22 70.31
+panel changes the instantaneous launch phase. Their er-
+ror bars and paired intervals do not represent the same
+operation.
+For completeness, Table IX records continuation of the
+identical outcome-blind subset. Earlier exits are carried
+forward, not reintegrated as new launches. The observed
+lack of additional R exits cannot estimate an arbitrarily
+long survival probability.
+The radial calibration in Eq. (35) can be stated with-
+out fitting a pulse endpoint. For W = C|x|p, stationary
+turning amplitude a0, and full signed period T0,
+T0 = 4
+r m
+2C a 1−p/2
+0
+Z 1
+0
+ds
+√1 −sp .
+(B6)
+The pre-existing period fixes C for the chosen leading
+TABLE IX. Finite-horizon continuation of 128 fixed starts per
+scheme, selected as 16 states per primary scramble. Counts
+include absorbing prior exits. No 100000-RF series is avail-
+able.
+Scheme Retained at 1000 RF Retained at 3000 RF
+R
+112/128
+112/128
+S
+29/128
+28/128
+D
+75/128
+72/128
+power. Subsequent modulation changes the scalar pref-
+actor, with no adjustment to reproduce an AM endpoint.
+Table X retains the transfer values, including the un-
+favorable duration response and the changed-radius dis-
+crepancy. The main-map RMS residuals summarize all
+24 nominal points per field; they do not bound these
+transfer errors or the depth-0.15 discretization sensitiv-
+ity. No additional trajectories, interpolated map values,
+or native-P4 AM results are inferred.
+Appendix C: Additional potential profiles and
+absolute angular comparison
+The profiles in Fig. 9 expose the limitation of matching
+at one radius: the R and D angular means are matched lo-
+
+18
+TABLE X. Selected AM phase/radius/duration conditions at depth 0.05 and the selected α = 2.2 setting. Entries are energy
+excesses 100δ in percent. A dash denotes a radial prediction not included in the selected transfer summary. These selected
+conditions do not define statistical uncertainty intervals.
+Condition
+R RF
+D RF R radial model
+Nominal 4T plateau
++88.686 +58.545
+—
+Initial RF phase 90◦
++89.134 +57.899
+—
+Initial slow radius 4.5 mm +73.016 +60.206
+≈+89.920
+8T plateau
+−17.485 +23.664
+−17.087
+cally while their radial powers and angular ranges differ.
+These leading frozen scalar curves organize the compari-
+son; the retention outcomes were computed with the full
+RF equations. Figure 10 retains the stronger absolute-
+error assessment. Its failures are compatible with an ac-
+curate change relative to a separately biased stationary
+control; the two tests answer different questions.
+[1] W. Paul, Electromagnetic traps for charged and neutral
+particles, Reviews of Modern Physics 62, 531 (1990).
+[2] R. Wester, Radiofrequency multipole traps:
+tools for
+spectroscopy and dynamics of cold molecular ions, Jour-
+nal of Physics B: Atomic, Molecular and Optical Physics
+42, 154001 (2009).
+[3] A. Boerboom, Ion optics of multipoles 2. field calcu-
+lations and contributions of higher harmonics, Interna-
+tional Journal of Mass Spectrometry and Ion Processes
+146-147, 131 (1995).
+[4] A. Konenkov, D. Douglas, and N. Konenkov, Spatial har-
+monics of linear multipoles with round electrodes, Inter-
+national Journal of Mass Spectrometry 289, 144 (2010).
+[5] T.
+Hasegawa
+and
+J.
+J.
+Bollinger,
+Rotating-radio-
+frequency ion traps, Physical Review A 72, 043403
+(2005).
+[6] S. Y. Park, A. Wang, K. B. Ng, P. H. Hernandez, A. Hart-
+man, T. A. Nguyen, R. Kompella, M. Athanasakis-
+Kaklamanakis, J. Ye, and E. A. Cornell, Experimental re-
+alization of a rotating radio-frequency ion trap for preci-
+sion metrology, Physical Review A 114, L050801 (2026).
+[7] S. Rahav, I. Gilary, and S. Fishman, Effective hamilto-
+nians for periodically driven systems, Physical Review A
+68, 013820 (2003).
+[8] O. Kirillov and M. Levi, A Coriolis force in an inertial
+frame, Nonlinearity 30, 1109 (2017).
+[9] G. Cox and M. Levi, The ponderomotive Lorentz force
+(2017), arXiv:1707.04970 [math.DS].
+[10] M. Kruskal, Asymptotic theory of hamiltonian and other
+systems with all solutions nearly periodic, Journal of
+Mathematical Physics 3, 806 (1962).
+[11] D. Rugar and P. Grütter, Mechanical parametric ampli-
+fication and thermomechanical noise squeezing, Physical
+Review Letters 67, 699 (1991).
+[12] E. Hairer, S. P. Nørsett, and G. Wanner, Solving Ordi-
+nary Differential Equations I: Nonstiff Problems, 2nd ed.
+(Springer, 1993).
+[13] A. B. Owen, Monte carlo variance of scrambled net
+quadrature, SIAM Journal on Numerical Analysis 34,
+1884 (1997).
+
+19
+FIG. 9. Leading frozen pseudopotential profiles of full spatial-order-48 R/S/D fields at the 4 mm matching normalization.
+Lines show angular means and shading the angular ranges, normalized to the mean R potential at 4 mm. The leading radial
+powers are six for R/S and ten for D. Scalar profiles alone do not predict the full-RF finite-time acceptance or establish a
+barrier-based loss mechanism.
+
+20
+down
+1T
+down
+5T
+down
+15T
+up
+1T
+up
+5T
+cycle
+1T
+cycle
+5T
+46
+48
+50
+52
+54
+Final local line-angle slope (rad/s)
+m4
+F
+I
+RF
+down
+1T
+down
+5T
+down
+15T
+up
+1T
+up
+5T
+cycle
+1T
+cycle
+5T
+46
+48
+50
+52
+54
+Final local line-angle slope (rad/s)
+N48
+F
+I
+RF
+down
+1T
+down
+5T
+down
+15T
+up
+1T
+up
+5T
+cycle
+1T
+cycle
+5T
+100
+Slow position RMS / 4 mm (%)
+F
+I
+down
+1T
+down
+5T
+down
+15T
+up
+1T
+up
+5T
+cycle
+1T
+cycle
+5T
+100
+Slow position RMS / 4 mm (%)
+F
+I
+FIG. 10. Absolute angular slopes and coordinate discrepancies of B/F/I effective approximations against full RF dynamics.
+Model I meets the primary absolute-slope criterion in only 4/17 transitions, and steady-drive bias persists in the pure order-four
+field. This failed stronger test accompanies the successful secondary paired diagnostic in Fig. 5. Extraction and mesh/step
+sensitivities are deterministic comparisons, not statistical confidence intervals or continuum bounds.

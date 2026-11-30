@@ -1,0 +1,274 @@
+{
+  "config_hash": "d9c7603715106ec8",
+  "state": [
+    0.2527097057306083,
+    -0.5564017340887167,
+    0.000867148686146142,
+    -0.0029963562418604027
+  ],
+  "reached_reference_cycles": 1380.28125,
+  "status": "retained",
+  "complete": true,
+  "segments": [
+    {
+      "file": "segments/00000.npz",
+      "sha256": "3e9be2fff9c9ff0a2477cdd82849d099ce7c17562a03a1cf7d74f9094f978160",
+      "start_reference_cycles": 0.0,
+      "end_reference_cycles": 100.0,
+      "native_diagnostics": {
+        "method": "DOP853",
+        "checked_steps": 7206,
+        "crossings": 1594,
+        "minimum_barycentric_bound": -8.415490526658687e-14,
+        "minimum_sample_barycentric": 8.91492547502678e-05,
+        "maximum_clock_aware_barycentric_tolerance": 4.649657739633438e-12,
+        "maximum_conversion_residual": 1.1046719095020308e-14,
+        "position_nudges": 0,
+        "velocity_nudges": 0,
+        "force": "native P4 polynomial gradient, variable amplitude and integral phase; no harmonic force"
+      }
+    },
+    {
+      "file": "segments/00001.npz",
+      "sha256": "b4fa94e3896774ded90e0e494d10493a11d9b51e6300fa8b16140b1ee7e13515",
+      "start_reference_cycles": 100.0,
+      "end_reference_cycles": 200.0,
+      "native_diagnostics": {
+        "method": "DOP853",
+        "checked_steps": 7195,
+        "crossings": 1601,
+        "minimum_barycentric_bound": -1.9233671532979801e-13,
+        "minimum_sample_barycentric": 0.00011982763256096882,
+        "maximum_clock_aware_barycentric_tolerance": 9.129330412490658e-12,
+        "maximum_conversion_residual": 2.215588823517578e-14,
+        "position_nudges": 0,
+        "velocity_nudges": 0,
+        "force": "native P4 polynomial gradient, variable amplitude and integral phase; no harmonic force"
+      }
+    },
+    {
+      "file": "segments/00002.npz",
+      "sha256": "1c32890be66604baa0606bce76846975f8bc5e298205050a9039b1d325e3025e",
+      "start_reference_cycles": 200.0,
+      "end_reference_cycles": 300.0,
+      "native_diagnostics": {
+        "method": "DOP853",
+        "checked_steps": 7206,
+        "crossings": 1584,
+        "minimum_barycentric_bound": -2.201953355107475e-13,
+        "minimum_sample_barycentric": 2.337332760929397e-05,
+        "maximum_clock_aware_barycentric_tolerance": 8.989954979788473e-12,
+        "maximum_conversion_residual": 6.050715484207103e-14,
+        "position_nudges": 0,
+        "velocity_nudges": 0,
+        "force": "native P4 polynomial gradient, variable amplitude and integral phase; no harmonic force"
+      }
+    },
+    {
+      "file": "segments/00003.npz",
+      "sha256": "314572702b11cf021922589f133c0d7598f81804c7beb8f4ebe715fb3befc118",
+      "start_reference_cycles": 300.0,
+      "end_reference_cycles": 400.0,
+      "native_diagnostics": {
+        "method": "DOP853",
+        "checked_steps": 7208,
+        "crossings": 1587,
+        "minimum_barycentric_bound": -4.59358549085747e-13,
+        "minimum_sample_barycentric": 3.7066020527939816e-06,
+        "maximum_clock_aware_barycentric_tolerance": 1.5522430082066872e-11,
+        "maximum_conversion_residual": 8.493206138382448e-14,
+        "position_nudges": 0,
+        "velocity_nudges": 0,
+        "force": "native P4 polynomial gradient, variable amplitude and integral phase; no harmonic force"
+      }
+    },
+    {
+      "file": "segments/00004.npz",
+      "sha256": "47e65db64d8fddf321bc8940b8b08e5b8670845dff833f9a118d678d5e6d72b9",
+      "start_reference_cycles": 400.0,
+      "end_reference_cycles": 500.0,
+      "native_diagnostics": {
+        "method": "DOP853",
+        "checked_steps": 7230,
+        "crossings": 1583,
+        "minimum_barycentric_bound": -4.767297667740422e-13,
+        "minimum_sample_barycentric": 7.5612598534518665e-06,
+        "maximum_clock_aware_barycentric_tolerance": 1.8039992707420042e-11,
+        "maximum_conversion_residual": 3.4294789230671086e-13,
+        "position_nudges": 0,
+        "velocity_nudges": 0,
+        "force": "native P4 polynomial gradient, variable amplitude and integral phase; no harmonic force"
+      }
+    },
+    {
+      "file": "segments/00005.npz",
+      "sha256": "5e9a8b3e880df9a858d35ca838291d323133558d41f48d74f9eb46322f615900",
+      "start_reference_cycles": 500.0,
+      "end_reference_cycles": 600.0,
+      "native_diagnostics": {
+        "method": "DOP853",
+        "checked_steps": 7223,
+        "crossings": 1614,
+        "minimum_barycentric_bound": -5.02376064190169e-13,
+        "minimum_sample_barycentric": 3.2053256480254935e-06,
+        "maximum_clock_aware_barycentric_tolerance": 1.846853828280186e-11,
+        "maximum_conversion_residual": 3.1308289294429414e-13,
+        "position_nudges": 0,
+        "velocity_nudges": 0,
+        "force": "native P4 polynomial gradient, variable amplitude and integral phase; no harmonic force"
+      }
+    },
+    {
+      "file": "segments/00006.npz",
+      "sha256": "bf43e802eeaaa2fcdbf54278ee31677778d9f5cfa52ae05e0c7886d2ef9edf10",
+      "start_reference_cycles": 600.0,
+      "end_reference_cycles": 700.0,
+      "native_diagnostics": {
+        "method": "DOP853",
+        "checked_steps": 7224,
+        "crossings": 1605,
+        "minimum_barycentric_bound": -5.493604437768716e-13,
+        "minimum_sample_barycentric": 4.541774552527619e-05,
+        "maximum_clock_aware_barycentric_tolerance": 1.83890375246544e-11,
+        "maximum_conversion_residual": 3.1558089474970075e-13,
+        "position_nudges": 0,
+        "velocity_nudges": 0,
+        "force": "native P4 polynomial gradient, variable amplitude and integral phase; no harmonic force"
+      }
+    },
+    {
+      "file": "segments/00007.npz",
+      "sha256": "3d03269a56bfd7076c891768a683c18c840b884c308624e8220455fd1fb5f6c6",
+      "start_reference_cycles": 700.0,
+      "end_reference_cycles": 800.0,
+      "native_diagnostics": {
+        "method": "DOP853",
+        "checked_steps": 7204,
+        "crossings": 1583,
+        "minimum_barycentric_bound": -9.554579349924097e-13,
+        "minimum_sample_barycentric": 0.0001748204438601908,
+        "maximum_clock_aware_barycentric_tolerance": 3.381104887308012e-11,
+        "maximum_conversion_residual": 3.5252356589410283e-13,
+        "position_nudges": 0,
+        "velocity_nudges": 0,
+        "force": "native P4 polynomial gradient, variable amplitude and integral phase; no harmonic force"
+      }
+    },
+    {
+      "file": "segments/00008.npz",
+      "sha256": "b7544be55a3606150ac6a3f9e3e7ac6f6e733f0383f552f58dac21fbcc181784",
+      "start_reference_cycles": 800.0,
+      "end_reference_cycles": 899.9999999999999,
+      "native_diagnostics": {
+        "method": "DOP853",
+        "checked_steps": 7203,
+        "crossings": 1582,
+        "minimum_barycentric_bound": -9.55470021506802e-13,
+        "minimum_sample_barycentric": 9.227559610330333e-06,
+        "maximum_clock_aware_barycentric_tolerance": 3.559825901300618e-11,
+        "maximum_conversion_residual": 9.153788838034416e-13,
+        "position_nudges": 0,
+        "velocity_nudges": 0,
+        "force": "native P4 polynomial gradient, variable amplitude and integral phase; no harmonic force"
+      }
+    },
+    {
+      "file": "segments/00009.npz",
+      "sha256": "f1bffd732c2d72e192464c82faf26abe8fbe94eee14bd8984e4a876d94e4d3dd",
+      "start_reference_cycles": 899.9999999999999,
+      "end_reference_cycles": 999.9999999999999,
+      "native_diagnostics": {
+        "method": "DOP853",
+        "checked_steps": 7222,
+        "crossings": 1598,
+        "minimum_barycentric_bound": -9.5812247025151e-13,
+        "minimum_sample_barycentric": 1.4277629517445156e-05,
+        "maximum_clock_aware_barycentric_tolerance": 3.6762126997676034e-11,
+        "maximum_conversion_residual": 3.4561242756581123e-13,
+        "position_nudges": 0,
+        "velocity_nudges": 0,
+        "force": "native P4 polynomial gradient, variable amplitude and integral phase; no harmonic force"
+      }
+    },
+    {
+      "file": "segments/00010.npz",
+      "sha256": "e78052b09bcdcfb89eea2d74927291a0fd3f81c3508048db4a09028578658bbc",
+      "start_reference_cycles": 999.9999999999999,
+      "end_reference_cycles": 1100.0,
+      "native_diagnostics": {
+        "method": "DOP853",
+        "checked_steps": 7224,
+        "crossings": 1613,
+        "minimum_barycentric_bound": -1.162847595992389e-12,
+        "minimum_sample_barycentric": 1.2861947466413781e-05,
+        "maximum_clock_aware_barycentric_tolerance": 3.6849373295985154e-11,
+        "maximum_conversion_residual": 5.287992266289621e-13,
+        "position_nudges": 0,
+        "velocity_nudges": 0,
+        "force": "native P4 polynomial gradient, variable amplitude and integral phase; no harmonic force"
+      }
+    },
+    {
+      "file": "segments/00011.npz",
+      "sha256": "fee4061678217e8783c6892cd5f1f259760aedbd6f7205650877458c2805403c",
+      "start_reference_cycles": 1100.0,
+      "end_reference_cycles": 1200.0,
+      "native_diagnostics": {
+        "method": "DOP853",
+        "checked_steps": 7202,
+        "crossings": 1592,
+        "minimum_barycentric_bound": -9.590370781803427e-13,
+        "minimum_sample_barycentric": 6.835023688225911e-05,
+        "maximum_clock_aware_barycentric_tolerance": 3.565352967397536e-11,
+        "maximum_conversion_residual": 1.833533325168446e-13,
+        "position_nudges": 0,
+        "velocity_nudges": 0,
+        "force": "native P4 polynomial gradient, variable amplitude and integral phase; no harmonic force"
+      }
+    },
+    {
+      "file": "segments/00012.npz",
+      "sha256": "4f5be30f0a7bbc8caf49822760555e69cfb4821d2ca8f3c41d03e27633c583f4",
+      "start_reference_cycles": 1200.0,
+      "end_reference_cycles": 1300.0,
+      "native_diagnostics": {
+        "method": "DOP853",
+        "checked_steps": 7204,
+        "crossings": 1586,
+        "minimum_barycentric_bound": -9.457660791474364e-13,
+        "minimum_sample_barycentric": 9.575128974982863e-06,
+        "maximum_clock_aware_barycentric_tolerance": 3.492118797127969e-11,
+        "maximum_conversion_residual": 5.555625404163322e-13,
+        "position_nudges": 0,
+        "velocity_nudges": 0,
+        "force": "native P4 polynomial gradient, variable amplitude and integral phase; no harmonic force"
+      }
+    },
+    {
+      "file": "segments/00013.npz",
+      "sha256": "80441defe3b68512558cbdb85bfa37861cbe2b5cb1f7715c0d9114b0c58b8698",
+      "start_reference_cycles": 1300.0,
+      "end_reference_cycles": 1380.28125,
+      "native_diagnostics": {
+        "method": "DOP853",
+        "checked_steps": 5785,
+        "crossings": 1265,
+        "minimum_barycentric_bound": -9.78122281233218e-13,
+        "minimum_sample_barycentric": 0.00020393593671838152,
+        "maximum_clock_aware_barycentric_tolerance": 3.6354042157945966e-11,
+        "maximum_conversion_residual": 6.45261621912141e-13,
+        "position_nudges": 0,
+        "velocity_nudges": 0,
+        "force": "native P4 polynomial gradient, variable amplitude and integral phase; no harmonic force"
+      }
+    }
+  ],
+  "nfev": 1537042,
+  "wall_s": 58.10641119999855,
+  "sampled_max_radius_rho": 0.631878140528321,
+  "native_crossings": 21987,
+  "native_checked_steps": 99536,
+  "native_minimum_bound": -1.162847595992389e-12,
+  "load_wall_s": 16.0634900999994,
+  "native_N48_ring_relative_rms": 7.795562688818787e-11
+}

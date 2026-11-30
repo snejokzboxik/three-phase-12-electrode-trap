@@ -1,0 +1,27 @@
+[
+  {
+    "name": "S01_potential_profiles.png",
+    "caption": "Leading frozen pseudopotential profiles of full N48 R/S/D at the 4 mm matching normalization. Lines show angular means and shading the angular ranges, normalized to the mean R potential at 4 mm. Leading R/S and D radial powers are 6 and 10. The scalar averaged profiles do not by themselves predict the full-RF finite-time acceptance or establish a barrier-based loss mechanism.",
+    "role": "supporting"
+  },
+  {
+    "name": "S02_radial_chirp_laws.png",
+    "caption": "Turning radii for constant, amplitude-only, ordinary and compensated chirps on matched slow starts at 4 mm. Reference f/U are 100 kHz/250 V; final values are 100 kHz/200 V, 80 kHz/250 V, and 80 kHz/200 V for the three changes. Ramp durations are T* or 5T*, T*=4.212237512382 ms, with a 1T* initial hold and 2T* final hold. R and D share physical times but not the same number of their own slow periods. Leading action-conservation predictions are approximate, and finite-speed agreement is not uniformly monotonic.",
+    "role": "supporting"
+  },
+  {
+    "name": "S03_absolute_angular_limits.png",
+    "caption": "Absolute angular slopes and coordinate discrepancies of the B/F/I effective approximations against full RF dynamics. The primary final absolute-slope criterion is met by I in only 4/17 transitions; steady-drive bias persists even in the pure order-4 field. This failed stronger test is retained alongside the successful secondary paired diagnostic. Deterministic extraction and mesh/step sensitivities are not statistical confidence intervals or continuum bounds.",
+    "role": "supporting"
+  },
+  {
+    "name": "S04_radial_AM_model.png",
+    "caption": "Full RF finite-pulse AM responses and an r^6/r^10 radial model calibrated only to previously measured constant-drive periods. The main-map energy-excess RMS errors against h50 RF are 0.679543 percentage points for R and 0.023191 for D; the D residual is below selected observed mesh sensitivity. The model describes the longer-pulse sign reversal but overpredicts the R 4.5 mm response (about 89.920% versus RF 73.016%). Joining lines guide the eye between evaluated frequencies and do not resolve an unmeasured band.",
+    "role": "supporting"
+  },
+  {
+    "name": "S05_finite_survival.png",
+    "caption": "Full-RF finite-time survival curves. (a) Primary matched ensemble: 2048 instantaneous physical starts per model, phase zero, matching radius 4 mm, horizon 1000 RF. (b) Fixed outcome-blind subset: 128 starts per model, followed to 3000 RF, with earlier exits absorbing. Between 1000 and 3000 RF, retained counts change R 112 to 112, S 29 to 28, D 75 to 72. These selected finite horizons do not demonstrate infinite stability; the smaller subset must not replace the primary ensemble denominator.",
+    "role": "supporting"
+  }
+]

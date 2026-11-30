@@ -1,0 +1,666 @@
+{
+  "plotting_plan": [
+    {
+      "figure_id": "fig_geometry_voltage_assignments",
+      "title": "One geometry, three voltage assignments",
+      "plot_type": "diagram",
+      "data_source": "both",
+      "objective": "Reuse 01_geometry.png to establish the common twelve-electrode geometry and distinguish R=ABCABCABCABC, S=standing sine-quadrature control, and D=alternating antiphase assignment. Identify the 10 mm electrode-center radius, 1.5 mm electrode radius, and 8 mm absorbing diagnostic aperture. State that electrode surfaces begin at 8.5 mm and that the grounded 25 mm computational boundary lies outside the schematic's displayed window. The diagram must not imply axial confinement.",
+      "aspect_ratio": "1:1",
+      "placement": "Geometry, voltage assignments, and numerical model",
+      "asset_policy": "Reuse the packaged figure without redrawing. The proposed aspect ratio is a layout preference; preserve the asset's native proportions."
+    },
+    {
+      "figure_id": "fig_retention_normalization_harmonic_ablation",
+      "title": "Finite-time retention and the combined effect of higher harmonics",
+      "plot_type": "plot",
+      "data_source": "both",
+      "objective": "Reuse 02_acceptance_harmonics.png. Read its existing discrete comparison panels as a grouped comparison chart of retention and harmonic ablations. Connect the unresolved equal-peak R-D contrast to the matched-field comparison and the substantially smaller leading-mode R-S gap. Preserve the distinct sample sizes: 1024 per scheme for the original reference and ablations, and 2048 for the primary matched ensemble. Any direct comparison between original and matched normalization must use the identical first four scrambles. State that removing all higher modes measures their combined effect and does not isolate n=8.",
+      "aspect_ratio": "16:9",
+      "placement": "Finite-time transverse confinement",
+      "caption_requirements": [
+        "Give normalization, launch domain, initial RF phase, horizon, independent scramble count, and denominator.",
+        "Identify replicate Student-t confidence intervals and distinguish retention intervals from paired-contrast intervals.",
+        "Retain the unresolved equal-peak R-D result rather than presenting a universal R advantage."
+      ],
+      "asset_policy": "Reuse the existing plot and its supplied caption; verify actual panel contents before assigning detailed panel references."
+    },
+    {
+      "figure_id": "fig_matching_radius_rf_phase_sensitivity",
+      "title": "Dependence on matching radius and launch phase",
+      "plot_type": "plot",
+      "data_source": "both",
+      "objective": "Reuse 03_normalization_phase.png as a discrete parameter-sensitivity chart. Explain the R-D matching-radius contrasts at 2, 4, and 6 mm, including the interval containing zero at 6 mm, and the four sampled initial RF phases at the 4 mm normalization. Establish that these are changes in drive normalization and a four-phase check, respectively; neither is a voltage optimization or a uniform phase average. Preserve the common 256-state sensitivity sample.",
+      "aspect_ratio": "16:9",
+      "placement": "Finite-time transverse confinement",
+      "caption_requirements": [
+        "Give the D voltage associated with each matching radius.",
+        "Separate confidence intervals from deterministic phase-to-phase variation.",
+        "State that local intensity matching does not equate radial powers or complete spatial profiles."
+      ],
+      "asset_policy": "Retain existing discrete sampling and uncertainty definitions; do not interpolate an unmeasured optimum."
+    },
+    {
+      "figure_id": "fig_compensated_chirp_radial_micromotion_handedness",
+      "title": "Compensated sweeps preserve radial extent while changing fine dynamics",
+      "plot_type": "plot",
+      "data_source": "both",
+      "objective": "Reuse 04_chirp_robustness.png. Use its existing paired-response and parameter-sensitivity charts to connect U/f compensation with nearly unchanged turning radii, micromotion ratios near 1.25, and reversal of the angular-response sign under ABC/ACB reversal. Distinguish the nominal 4 mm sweep study from the 17 held-out constant/compensated pairs at additional radii and phases. Report the practical radius threshold separately from numerical sensitivity and selected direct P4 agreement.",
+      "aspect_ratio": "16:9",
+      "placement": "Control with amplitude and frequency sweeps",
+      "caption_requirements": [
+        "Specify continuous RF phase and the fixed protocol horizons.",
+        "State that all 17 transfer pairs satisfy the practical turning-radius change threshold of 0.1%, with largest observed absolute change 0.00224255%.",
+        "Report the micromotion ratio range 1.2493536-1.2501721.",
+        "Identify selected direct P4 controls without implying validation of every trajectory."
+      ],
+      "asset_policy": "Use the existing figure; do not infer improved ensemble retention from these selected retained orbits."
+    },
+    {
+      "figure_id": "fig_paired_effective_angular_response",
+      "title": "Parameter derivatives improve a secondary paired angular diagnostic",
+      "plot_type": "plot",
+      "data_source": "both",
+      "objective": "Reuse 05_paired_angular_response.png as a paired prediction-versus-reference chart for B/F/I and RF angular changes. Highlight the N48 5T down-ramp values RF=+3.915795, F=+5.778290, I=+3.859439 rad/s and up-ramp values RF=-3.866503, F=-5.769058, I=-3.853473 rad/s. Explain subtraction of each model's own stationary control at equal orbit age. Present the failed primary absolute criterion prominently in the adjacent text or an existing supporting plot: I passes only 4/17 primary transitions. Do not imply that the secondary 17/17 pass rate establishes absolute accuracy.",
+      "aspect_ratio": "16:9",
+      "placement": "Angular response and the limits of the effective model",
+      "caption_requirements": [
+        "Label the paired diagnostic as secondary and introduced after identifying stationary bias.",
+        "Separate nonclosed relative-error bounds from nearly zero closed-cycle slope changes.",
+        "Distinguish local oscillation-line slope from a demonstrated stationary precession frequency."
+      ],
+      "asset_policy": "Reuse the existing plot. If primary failures are absent from its panels, retain them explicitly in the main text rather than modifying the image."
+    },
+    {
+      "figure_id": "fig_truncated_invariant_closed_cycle_memory",
+      "title": "Internal canonical check and finite-protocol phase memory",
+      "plot_type": "plot",
+      "data_source": "both",
+      "objective": "Reuse 06_canonical_memory.png. Interpret its existing invariant-residual and accumulated-angle charts separately: conservation of P_theta=L_z-gamma*r^2/6 tests pure-n=4 model I internally, while the N48 5T closed cycle produces an additional RF oscillation-line angle of 2.240036 degrees, compared with F=3.324803 and I=2.219519 degrees. Establish finite-protocol memory after the carrier parameters return, without claiming a timing-independent geometric phase or an exact RF invariant.",
+      "aspect_ratio": "3:2",
+      "placement": "Angular response and the limits of the effective model",
+      "caption_requirements": [
+        "Identify the appropriate constant-drive reference for accumulated angle.",
+        "Restrict the canonical invariant to the pure rotating n=4 truncated model.",
+        "Do not impose the invariant on anisotropic N48 or the full RF trajectory."
+      ],
+      "asset_policy": "Reuse the supplied figure and verify its precise panel definitions from the packaged caption."
+    },
+    {
+      "figure_id": "fig_finite_am_energy_response_map",
+      "title": "Discrete finite-pulse amplitude-modulation response",
+      "plot_type": "plot",
+      "data_source": "both",
+      "objective": "Reuse 07_am_response_map.png as a discrete response-map chart, using the existing heatmap or sampled-map representation. Show 100*delta over depths 0.01, 0.05, 0.15 and alpha=f_AM*T in {1,1.5,1.8,2,2.2,2.5,3,4}, separately for R and D at modulation phase -pi/2. Explain the constant and phase-averaged-power controls, and identify that 20/48 sampled AM points meet the practical effect criterion. At depth 0.05, preserve the opposite responses at alpha=1.8 and 2.2, including their turning-radius changes.",
+      "aspect_ratio": "16:9",
+      "placement": "Coherent response to finite amplitude-modulation pulses",
+      "caption_requirements": [
+        "Define E*, G, delta, and the practical threshold rather than describing them as temperature or statistical significance.",
+        "State that equal pulse-cycle counts produce different physical horizons for R and D.",
+        "Do not smooth the discrete map into a continuous resonance boundary.",
+        "State that all selected starts are retained, without treating them as an acceptance ensemble."
+      ],
+      "asset_policy": "Use the packaged map without generating new samples, redrawing, or smoothing."
+    },
+    {
+      "figure_id": "fig_am_transfer_duration_phase_radial_model",
+      "title": "Phase, duration, and radius delimit AM transfer",
+      "plot_type": "plot",
+      "data_source": "both",
+      "objective": "Reuse 08_am_transfer.png as a discrete validation chart comparing RF response and the stationary-period-calibrated radial model. Preserve the four-phase dependence, five-of-six transfer success count, and unfavorable duration result: doubling the plateau changes R from +88.686% to -17.485%, while D becomes +23.664%. Include the radial model's R long-pulse prediction -17.087% and limited radius transfer at 4.5 mm, approximately +89.920% predicted versus +73.016% RF. Distinguish main-map RMS residuals from selected mesh sensitivities.",
+      "aspect_ratio": "16:9",
+      "placement": "Coherent response to finite amplitude-modulation pulses",
+      "caption_requirements": [
+        "State that alpha=2.2 was selected after the map by a predeclared rule, while additional transfer conditions did not enter selection.",
+        "Identify model calibration to pre-existing stationary periods, not AM endpoints.",
+        "Retain R/D RMS errors of 0.679543/0.023191 percentage points and selected mesh sensitivities of 0.328945/1.390099 percentage points as different quantities.",
+        "State that AM has no direct native-P4 validation."
+      ],
+      "asset_policy": "Reuse the existing plot; preserve unfavorable transfer outcomes and the numerical-reference qualification."
+    }
+  ],
+  "intro_related_work_plan": {
+    "source_and_scope_policy": {
+      "current_evidence": "Use only the supplied idea.md, experimental_log.md, template.tex, and conference guidelines for this outline. Referenced bibliography files, figure captions, source tables, and images were not reproduced in full in the supplied text; their detailed contents must be checked downstream rather than presumed inspected.",
+      "literature_cutoff": "2026-11-29",
+      "verification_rule": "These are instructions for a downstream literature agent, not claims that the proposed searches or full-text checks have been completed. Verify every source's existence, metadata, publication date, and precise supporting passage.",
+      "quantitative_comparison_boundary": "Only R/S/D, their documented normalization and harmonic controls, B/F/I, and the supplied radial model are numerical comparators. Newly located papers provide conceptual context; do not introduce new methods to beat, unreported datasets, or fabricated benchmark results.",
+      "anonymity": "Do not infer author identities, affiliations, funding, repository ownership, or acknowledgments.",
+      "research_graph_construction": "Record paper nodes with verified identifiers, publication dates, literature tier, and supporting passages. Connect them to narrowly stated claims through supports, limits, precedes, or differs-in-protocol edges. Attach the relevant normalization, geometry, dimensionality, horizon, or approximation order to each comparison."
+    },
+    "introduction_strategy": {
+      "placement": "Integrate macro context and a concise technical synthesis within the template's Introduction; do not add a separate top-level Related Work section.",
+      "target_paper_count": "10-20 distinct foundational, survey, or broad-context papers",
+      "hook_hypothesis": "A shared multipole-electrode geometry can support different transverse confinement and driven-motion behavior when its voltage pattern and time dependence change. Verify the broader relevance of understanding this distinction without asserting unprovided applications, laboratory performance, or urgency.",
+      "problem_gap_hypothesis": "For the supplied two-dimensional twelve-electrode Laplace model, electrode count and a frozen leading scalar potential do not by themselves determine finite-time retention or the fine response to compensated drive changes. The supported investigation concerns a specified launch disk and velocity disk, finite horizons, selected matched slow-state orbits, and explicitly conditional voltage normalizations; it does not establish universal multipole superiority, axial trapping, mass filtering, ensemble cooling, or long-term stability.",
+      "search_directions": [
+        "Find foundational or review papers on radio-frequency multipole confinement that explain the practical importance of electrode voltage assignment, transverse acceptance, and micromotion; verify which real-world statements are supported rather than importing application claims.",
+        "Search for reviews of multipole ion traps and radio-frequency pseudopotential theory, focusing on how boundary voltage symmetry determines leading spatial harmonic order.",
+        "Using the supplied Paul (1990), DOI 10.1103/RevModPhys.62.531, as one seed, identify 3-5 foundational papers establishing RF confinement, high-frequency averaging, and adiabatic action arguments; verify titles and supporting derivations.",
+        "Find broad reviews or foundational treatments of time-dependent RF confinement and coherent parametric excitation that distinguish single-orbit energy exchange from dissipative cooling.",
+        "Search for broad methodological discussions of finite-time numerical stability and normalization-dependent comparisons in driven trapping; retain only sources directly supporting the manuscript's narrowly stated motivation."
+      ],
+      "citation_overlap_control": "Assign foundational and survey nodes to Introduction. Reserve recent specialized implementations, protocol-specific theory, and detailed failure analyses for the technical related-work tier. Do not repeat the same sources merely to reach both target counts."
+    },
+    "related_work_strategy": {
+      "overview": "Build a separate 30-50-paper technical tier across four clusters, targeting roughly 8-12 unique papers per cluster with an overall cap of 50. Integrate the synthesis into the Introduction and relevant theory discussions. Search only work available on or before 2026-11-29. Every limitation below is a hypothesis to check, not a pre-established defect of all prior methods.",
+      "subsections": [
+        {
+          "subsection_title": "Voltage-pattern-dependent multipole confinement",
+          "methodology_cluster": "Standing, rotating, and alternating multipole boundary assignments",
+          "sota_investigation_mission": "Find specialized numerical and theoretical studies of multipole or dodecapole ion traps, rotating RF multipoles, and finite-time transverse acceptance published by the cutoff. Compare electrode assignments, spatial spectra, voltage conventions, matching radii, initial-state protocols, and escape definitions. Use these studies for conceptual comparison; the supplied numerical comparisons remain exclusively R/S/D and their ablations.",
+          "limitation_hypothesis": "Comparisons based only on electrode count, peak voltage, or leading harmonic order may conflate unequal field intensity and different higher-harmonic content. The supplied results establish that these distinctions matter here, but do not show that prior studies universally neglect them.",
+          "limitation_search_queries": [
+            "\"multipole ion trap\" \"equal voltage\" \"pseudopotential\" acceptance",
+            "\"dodecapole\" \"higher harmonics\" numerical confinement",
+            "\"rotating RF multipole\" \"standing\" field normalization",
+            "\"multipole trap\" \"initial phase\" finite-time loss"
+          ],
+          "bridge_to_our_method": "Use one fixed geometry, common instantaneous launch states, equal-peak and explicitly matched-field comparisons, matching-radius sensitivity, and full-versus-leading-mode ablations. Scope the bridge to the measured domains: equal-peak R-D is unresolved, and the 6 mm matched R-D interval includes zero."
+        },
+        {
+          "subsection_title": "Beyond-leading-order averaging of rotating RF fields",
+          "methodology_cluster": "High-frequency effective Hamiltonians and velocity-dependent ponderomotive forces",
+          "sota_investigation_mission": "Starting from the supplied Rahav, Gilary and Fishman DOI 10.1103/PhysRevA.68.013820, Kirillov and Levi DOI 10.1088/1361-6544/aa59a0, and Cox and Levi arXiv:1707.04970, verify full-text derivations and locate specialized follow-up work through the cutoff. Compare retained orders, effective-mass terms, coordinate maps, commutator conventions, and treatment of changing parameters. Keep these technical seeds out of the macro paper count.",
+          "limitation_hypothesis": "A frozen scalar pseudopotential omits the supplied handed angular response, while adding selected higher-order terms can still leave substantial absolute slope bias when other terms and a complete corrected slow-state map are omitted. Do not attribute this truncation to a cited theory unless its actual approximations match.",
+          "limitation_search_queries": [
+            "\"high-frequency effective Hamiltonian\" \"effective mass\" coordinate transformation",
+            "\"ponderomotive magnetic\" \"time-dependent\" parameters",
+            "\"effective Coriolis force\" \"inertial frame\" averaging",
+            "\"rotating multipole\" precession higher-order averaging"
+          ],
+          "bridge_to_our_method": "Test nested B/F/I approximations using coefficients derived from the supplied fields and paired stationary controls. The bridge is evidence for improved secondary paired response after adding the fixed-position parameter derivative, accompanied by the primary 13/17 failure count and explicit omissions; it is not a new claim for the general magnetic-like mechanism."
+        },
+        {
+          "subsection_title": "Slowly changing drives and compensated chirps",
+          "methodology_cluster": "Adiabatic action control, frequency sweeps, and micromotion-aware state matching",
+          "sota_investigation_mission": "Locate technical work through the cutoff on slowly varying RF amplitudes and frequencies, continuous-phase chirps, action conservation in nonlinear traps, and matching between slow and full states. Compare drive paths and measurement windows rather than seeking additional numerical competitors.",
+          "limitation_hypothesis": "Equality of an instantaneous leading scalar potential need not imply equality of micromotion or higher-order dynamics. Conversely, stationary dimensionless scaling does not establish dynamical equivalence during a finite-speed chirp. Check whether prior work makes these distinctions before claiming a gap.",
+          "limitation_search_queries": [
+            "\"radio frequency trap\" chirp \"continuous phase\"",
+            "\"multipole trap\" \"adiabatic invariant\" frequency amplitude",
+            "\"micromotion\" \"frequency ramp\" pseudopotential",
+            "\"high frequency averaging\" \"slowly varying parameters\" derivative"
+          ],
+          "bridge_to_our_method": "Contrast amplitude-only, ordinary, and U/f-compensated ramps using continuous phase, matched leading slow states, measured full signed periods, and additional radius/phase/handedness controls. Claim preserved leading frozen potential and nearly unchanged measured radial extent, not exact dynamical equivalence or improved ensemble capture."
+        },
+        {
+          "subsection_title": "Finite-pulse coherent excitation",
+          "methodology_cluster": "Amplitude modulation and nonlinear radial parametric response",
+          "sota_investigation_mission": "Find specialized finite-duration amplitude-modulation and parametric-excitation studies in nonlinear RF multipoles published by the cutoff. Examine modulation phase, envelope, duration, nonlinear frequency shifts, power controls, and distinctions between coherent energy reduction and cooling. Compare assumptions with the documented R/D pulse and radial-model protocols only.",
+          "limitation_hypothesis": "A stationary resonance description or a nominal modulation frequency alone may not predict finite-pulse energy transfer because phase, nonlinear amplitude dependence, pulse duration, and initial radius can change the outcome. The supplied duration sign reversal and limited radius transfer motivate this hypothesis.",
+          "limitation_search_queries": [
+            "\"multipole ion trap\" \"amplitude modulation\" \"pulse duration\"",
+            "\"parametric excitation\" \"nonlinear oscillator\" \"initial phase\" finite pulse",
+            "\"radio frequency trap\" \"coherent\" energy reduction cooling",
+            "\"power-law potential\" \"parametric\" amplitude-dependent frequency"
+          ],
+          "bridge_to_our_method": "Provide a discrete depth-frequency map, constant and phase-averaged-power controls, four modulation phases, and a stationary-period-calibrated radial model. Preserve the unfavorable long-pulse result and changed-radius discrepancy. Interpret the response as coherent single-orbit excitation/de-excitation."
+        }
+      ],
+      "novelty_audit": "Build a claim-by-source matrix before drafting a novelty sentence. Specifically reject unsupported first claims for RF multipole trapping, rotating RF fields, nonlinear precession, parametric resonance, or effective magnetic forces. Any narrower contribution must identify its geometry, protocol, diagnostic, and comparison conditions."
+    }
+  },
+  "section_plan": [
+    {
+      "section_title": "Abstract",
+      "latex_command": "\\begin{abstract} ... \\end{abstract}",
+      "target_word_count": 200,
+      "content_bullets": [
+        "Plan a 180-220-word abstract for an English-language numerical and theoretical physics Regular Article, following the supplied PRE scaffold rather than an ML-conference structure.",
+        "Open with the question linking voltage assignment to finite-time transverse confinement and time-dependent control in the same twelve-electrode geometry.",
+        "Summarize the conditional ensemble result: equal-peak R-D is unresolved; at 4 mm matched field strength, R-D=26.171875 percentage points with 95% interval [24.620357,27.723393]; the 6 mm interval includes zero.",
+        "State that higher harmonics materially change the full-field R/S comparison and that compensated sweeps change micromotion and handed angular response at nearly unchanged radial extent.",
+        "Include the effective model's failed primary absolute criterion and distinguish its successful secondary paired diagnostic.",
+        "Describe finite AM pulses as coherent single-orbit energy control with phase/duration dependence, including transfer limits. Avoid claims of laboratory validation, ensemble cooling, or three-dimensional trapping."
+      ],
+      "citation_hints": [],
+      "citation_policy": "Keep the abstract self-contained; place verified background and numerical-method citations in the body."
+    },
+    {
+      "section_title": "Introduction",
+      "latex_command": "\\section{Introduction}",
+      "target_word_count": 800,
+      "content_bullets": [
+        "Implement the macro and micro literature strategies above within this section and later theory discussions; retain the template's integrated related-work organization.",
+        "Use idea.md's central question to connect static voltage assignment, finite-time retention, and controlled motion beyond the leading frozen scalar potential.",
+        "Preview the source-supported contributions in their conditional form: normalization/spectrum dependence, higher-mode effects, compensated orbit control, limited truncated angular theory, and finite-pulse AM response.",
+        "Identify the supplied four bibliographic seeds as starting points rather than a systematic novelty audit. Explicitly acknowledge that the general velocity-dependent averaging mechanism precedes this work.",
+        "Define the study as two-dimensional single-particle computation with excluded physics and finite observation horizons. Reserve detailed numerical values and uncertainty definitions for the corresponding results sections.",
+        "Do not introduce external benchmark datasets, optimizer comparisons, learning architectures, or quantitative competitors absent from the supplied materials."
+      ],
+      "citation_hints": [
+        "research paper or technical report introducing 'RF-trapping background' — supplied bibliographic locator: Paul (1990), DOI 10.1103/RevModPhys.62.531; verify its exact title and supporting passages before citation"
+      ],
+      "citation_policy": "Each hint here targets one supplied bibliographic record. Additional citations must come from the verified downstream search, with one canonical work per dependency and no invented author/title metadata."
+    },
+    {
+      "section_title": "Geometry, voltage assignments, and numerical model",
+      "latex_command": "\\section{Geometry, voltage assignments, and numerical model}",
+      "target_word_count": 1000,
+      "subsections": [
+        {
+          "subsection_title": "Twelve electrodes and the R, S, and D assignments",
+          "latex_command": "\\subsection{Twelve electrodes and the R, S, and D assignments}",
+          "target_word_count": 280,
+          "content_bullets": [
+            "Specify theta_j=2*pi*j/12, j=0,...,11, the 10 mm center radius, 1.5 mm electrode radius, and grounded 25 mm outer computational boundary from both sources.",
+            "Distinguish the chosen absorbing aperture at 8 mm from electrode surfaces beginning at 8.5 mm; reference fig_geometry_voltage_assignments.",
+            "Write the R phases, repeated S weights (1,-1/2,-1/2), and D weights (-1)^j explicitly. Define U as the largest absolute electrode amplitude and ABC/ACB as opposite handedness.",
+            "State that R/S lead at n=4 and D at n=6; twelve electrodes alone do not specify a dodecapolar leading field.",
+            "Give m=100000 u=1.6605390666e-22 kg, q=+e, and reference f=100 kHz and U=250 V. List the excluded forces and axial dynamics."
+          ],
+          "citation_hints": []
+        },
+        {
+          "subsection_title": "Full RF dynamics and spatial field reconstruction",
+          "latex_command": "\\subsection{Full RF dynamics and spatial field reconstruction}",
+          "target_word_count": 390,
+          "content_bullets": [
+            "Formalize Phi=U(t)[phi_c cos(chi)+phi_s sin(chi)], E_c,s=-grad(phi_c,s), m*r_ddot=q*U(t)[E_c cos(chi)+E_s sin(chi)], and chi=chi_0+integral Omega dt with Omega=2*pi*f, exactly as supplied in idea.md.",
+            "Explain the common two-dimensional Laplace boundary problem, native elementwise P4 gradients on h50/h35 meshes, and smooth N48 spatial harmonic reconstruction. Do not interpret N48 as an electrode count or temporal integration order.",
+            "Specify physical time or fixed-reference-time integration, continuous phase through ramps, and preservation of the absolute RF clock at restarts. Prohibit acceleration rescaling by the current frequency squared.",
+            "Report DOP853, typical N48 rtol=2e-10 and scalar atol=2e-12 in the fixed dimensionless units, maximum step 1/64 of the relevant fastest cycle, and selected 1/128 controls.",
+            "Describe the separately validated compiled C++ ensemble backend as double precision, retaining all N48 terms and using no fast-math. Give implementation-specific details only where reproducibility requires them."
+          ],
+          "citation_hints": [
+            "research paper or technical report introducing 'DOP853'",
+            "research paper or technical report introducing 'SciPy'",
+            "research paper or technical report introducing 'finite-element method'"
+          ]
+        },
+        {
+          "subsection_title": "Initial states, finite-time outcomes, and numerical controls",
+          "latex_command": "\\subsection{Initial states, finite-time outcomes, and numerical controls}",
+          "target_word_count": 330,
+          "content_bullets": [
+            "Define ensemble positions uniform in area within r0<=7.5 mm and velocities uniform in area within E_perp<=5 eV; comparisons use identical instantaneous physical states.",
+            "Define the separate orbit-control protocol: nominal slow radius 4 mm, azimuth +22.5 degrees, zero slow velocity, and leading micromotion added to the full state. Explain that the map is approximate rather than an all-order coordinate transformation.",
+            "Define absorbing first exits and finite-time retention; unresolved solver/event outcomes must not be classified. State that no unresolved outcomes remain in the reported task.",
+            "Define A4 as retained fraction times the chosen four-dimensional launch-domain measure, not the full trapping phase-space volume. Explain the full signed slow period, slow turning maxima, micromotion RMS, and local unoriented-line slope as study-specific measurement conventions.",
+            "Summarize paired scrambled-Sobol replication and replicate-level Student-t intervals, reserving detailed sensitivity and backend audits for the appendices.",
+            "Separate reference cycles f_ref*t from accumulated cycles integral f dt and distinguish practical thresholds, confidence intervals, mesh differences, and filter-window sensitivity."
+          ],
+          "citation_hints": [
+            "research paper or technical report introducing 'Sobol sequence'",
+            "research paper or technical report introducing 'scrambled Sobol sampling'",
+            "research paper or technical report introducing 'Student-t distribution'"
+          ],
+          "citation_policy": "A4, retention under the chosen aperture/horizon, and the orbit diagnostics are defined by the supplied study. Do not invent canonical metric papers for these internal definitions."
+        }
+      ]
+    },
+    {
+      "section_title": "Spatial spectrum, averaged potential, and normalization",
+      "latex_command": "\\section{Spatial spectrum, averaged potential, and normalization}",
+      "target_word_count": 650,
+      "subsections": [
+        {
+          "subsection_title": "Leading scalar potential and harmonic content",
+          "latex_command": "\\subsection{Leading scalar potential and harmonic content}",
+          "target_word_count": 330,
+          "content_bullets": [
+            "State Psi=q^2*U^2*(|E_c|^2+|E_s|^2)/(4*m*Omega^2), distinguish energy Psi from psi=Psi/m, and identify this as the leading frozen approximation rather than the exact RF force.",
+            "Connect n=4 and n=6 to leading radial energies proportional to r^6 and r^10, respectively, using the source conventions.",
+            "Explain that a common amplitude envelope changes the potential scale through U^2 without independently altering its normalized spatial shape.",
+            "Introduce full-versus-leading spectral controls without assigning all observed differences uniquely to n=8. Defer numerical ablation outcomes to confinement."
+          ],
+          "citation_hints": [
+            "research paper or technical report introducing 'RF-trapping background' — supplied bibliographic locator: Paul (1990), DOI 10.1103/RevModPhys.62.531; verify the precise pseudopotential discussion",
+            "research paper or technical report introducing 'high-frequency effective-Hamiltonian foundation' — supplied bibliographic locator: Rahav, Gilary and Fishman (2003), DOI 10.1103/PhysRevA.68.013820; verify exact title and applicable expansion"
+          ]
+        },
+        {
+          "subsection_title": "Equal peaks and explicitly local field matching",
+          "latex_command": "\\subsection{Equal peaks and explicitly local field matching}",
+          "target_word_count": 320,
+          "content_bullets": [
+            "Separate equal-peak U=250 V comparisons from the primary matched protocol R=250 V, S=353.5533906 V, and D=755.6575063 V.",
+            "Explain that S matches R's leading order-4 quadrature intensity while preserving different higher harmonics.",
+            "Define D matching through the angular mean of |E_c|^2+|E_s|^2 of full R at r*=4 mm; matching at one radius does not match the entire field or radial potential.",
+            "Give the sensitivity normalizations D=3020.0801 V at 2 mm and 342.7784 V at 6 mm, with the 4 mm value already defined.",
+            "Prepare readers for the nonmonotonic acceptance observation without treating the chosen voltage values as optimized settings."
+          ],
+          "citation_hints": []
+        }
+      ]
+    },
+    {
+      "section_title": "Finite-time transverse confinement",
+      "latex_command": "\\section{Finite-time transverse confinement}",
+      "target_word_count": 950,
+      "subsections": [
+        {
+          "subsection_title": "Equal peaks and matched field strength",
+          "latex_command": "\\subsection{Equal peaks and matched field strength}",
+          "target_word_count": 500,
+          "content_bullets": [
+            "Report the original four-scramble, 1024-state-per-scheme, phase-0, 1000-RF=10-ms equal-peak result: R=888/1024, S=132/1024, D=897/1024; retention 86.71875%, 12.890625%, 87.597656%.",
+            "Preserve R-D=-0.878906 percentage points with approximate 95% interval [-4.52,+2.76], establishing an unresolved comparison.",
+            "Present the eight-scramble primary matched table: R=1775/2048, 86.669922%, interval [85.455040,87.884804], A4=4.642501; S=467/2048, 22.802734%, interval [21.658904,23.946565], A4=1.221435; D=1239/2048, 60.498047%, interval [59.671190,61.324904], A4=3.240596 m^4/s^2.",
+            "Report paired R-S=63.867188 percentage points [62.449060,65.285315] and R-D=26.171875 [24.620357,27.723393]. State that the predeclared half-width target <=5 percentage points is met.",
+            "Explain intervals across independent scramble means, preserving within-scramble pairing; they are not binomial intervals and exclude FEM systematic uncertainty and simultaneous-coverage guarantees.",
+            "Use the identical first four matched scrambles for normalization comparisons: counts R/S/D=888/239/615 versus 888/132/897 at equal peaks. State that increasing D voltage does not monotonically improve this protocol's finite-time acceptance, without inferring every loss mechanism.",
+            "Reference fig_retention_normalization_harmonic_ablation and preserve meaningful precision in final tables."
+          ],
+          "citation_hints": [],
+          "citation_policy": "Use the canonical sampling and interval citations introduced in the numerical-model section; these retention and A4 results are original supplied measurements."
+        },
+        {
+          "subsection_title": "Harmonic ablations and sensitivity",
+          "latex_command": "\\subsection{Harmonic ablations and sensitivity}",
+          "target_word_count": 450,
+          "content_bullets": [
+            "Report matching-radius R-D intervals [51.99,64.42], [19.10,35.59], and [-2.50,5.62] percentage points at 2/4/6 mm on the common 256 states. Explicitly retain the unresolved 6 mm comparison.",
+            "Describe the four-phase check, its R>D>S ordering on those panels, and approximately 10.94-percentage-point D change between 0 and 90 degrees; do not call this a phase average.",
+            "Give full/leading retention R=86.718750/79.785156%, S=23.339844/71.386719%, and D=60.058594/60.839844%, with full-minus-leading intervals [4.76,9.11], [-51.98,-44.12], and [-1.66,0.10] percentage points.",
+            "Contrast ideal R-S=8.398438 percentage points [5.99,10.81] with full R-S=63.378906 on identical states. Note the D ablation's small accompanying full/leading normalization distinction.",
+            "Summarize the 128-state-per-scheme controls: no step-induced classification changes, no h35/h50 changes for R/S, and two D changes with net +1.5625 percentage points. Do not present the subset as a continuum-error bound.",
+            "Report identical-subset 1000-to-3000-RF counts R=112->112, S=29->28, D=75->72. State that no 100000-RF series exists and zero additional R exits does not establish infinite stability.",
+            "Reference fig_matching_radius_rf_phase_sensitivity and move implementation audits to the appendix without hiding the sensitivity qualifications."
+          ],
+          "citation_hints": []
+        }
+      ]
+    },
+    {
+      "section_title": "Control with amplitude and frequency sweeps",
+      "latex_command": "\\section{Control with amplitude and frequency sweeps}",
+      "target_word_count": 800,
+      "subsections": [
+        {
+          "subsection_title": "Continuous-phase protocols and leading action predictions",
+          "latex_command": "\\subsection{Continuous-phase protocols and leading action predictions}",
+          "target_word_count": 380,
+          "content_bullets": [
+            "Specify h(s)=3s^2-2s^3 clipped outside [0,1], with zero endpoint derivative, and the constant, amplitude-only 250->200 V, ordinary 100->80 kHz, and compensated 250->200 V/100->80 kHz protocols.",
+            "Give final leading frozen-potential scale factors 1, 0.64, 1.5625, and 1. Derive compensation directly from U^2/Omega^2 in the supplied potential.",
+            "Under the stated nearly radial adiabatic-action assumption, formulate a proportional to (Omega/U)^(1/n) and full signed T proportional to (Omega/U)^(2/n). State that these are leading radial laws rather than exact driven-energy conservation.",
+            "Explain fixed-position micromotion scaling U/Omega^2 and the compensated 100-to-80-kHz prediction of 1.25.",
+            "Use measured T_R=1.493824862606 ms and T_D=4.212237512382 ms, with common T*=T_D, initial hold T*, ramp T* or 5T*, and final hold 2T*. Equal physical ramp times imply different R/D slow-cycle counts.",
+            "Distinguish U proportional to f^2 stationary dimensionless scaling from finite-speed chirp equivalence; changing the time coordinate to phase introduces a parameter-derivative term."
+          ],
+          "citation_hints": [
+            "research paper or technical report introducing 'adiabatic action invariant'"
+          ],
+          "citation_policy": "Verify the canonical source for the external action principle downstream; the two radial exponents and their application must be derived from the supplied potential, not borrowed as untested general laws."
+        },
+        {
+          "subsection_title": "Radial extent, micromotion, and handed transfer",
+          "latex_command": "\\subsection{Radial extent, micromotion, and handed transfer}",
+          "target_word_count": 420,
+          "content_bullets": [
+            "Identify the matched-slow-state series of 26 retained trajectories and exclude the earlier 1 ms instantaneous-zero-velocity pilot from secular-control conclusions.",
+            "Report slow-ramp turning radii: amplitude-only R/D=4.228884/4.151609 mm, ordinary chirp=3.783348/3.853947 mm, compensated=4.000051/4.000010 mm, versus approximately 4 mm controls.",
+            "Report compensated micromotion ratios approximately 1.249935 and 1.250017. Explain that R agreement with radial adiabatic laws is not monotonically improved across the two measured ramp speeds.",
+            "Give the nominal R local slope change 45.96823->49.81419 rad/s, difference +3.84596 rad/s. Distinguish this from the gyro coefficient and avoid assigning a stationary precession frequency to drifting D slopes.",
+            "Describe the fixed transfer panel at 4.5/5 mm and RF phases 0/90 degrees, including R ABC/ACB and D: 28 N48 plus six direct P4 trajectories, forming 17 pairs on their own horizons.",
+            "Report all-pair radius-threshold success, the 1.2493536-1.2501721 micromotion range, and angular sign reversal in all four radius/phase conditions. State that a nonzero even component prevents assuming equal opposite magnitudes.",
+            "Explain the selected direct-force/mesh agreement criterion max(5% of the reference effect, twice window sensitivity), and retain its status as a tolerance rather than a confidence interval.",
+            "Reference fig_compensated_chirp_radial_micromotion_handedness; do not infer chirp-enhanced ensemble capture."
+          ],
+          "citation_hints": []
+        }
+      ]
+    },
+    {
+      "section_title": "Angular response and the limits of the effective model",
+      "latex_command": "\\section{Angular response and the limits of the effective model}",
+      "target_word_count": 1100,
+      "subsections": [
+        {
+          "subsection_title": "Nested effective dynamics and parameter derivatives",
+          "latex_command": "\\subsection{Nested effective dynamics and parameter derivatives}",
+          "target_word_count": 400,
+          "content_bullets": [
+            "Define b=qU/m, J_c,s=D E_c,s, slow velocity V, and [J_c,J_s]=J_c*J_s-J_s*J_c using idea.md's conventions.",
+            "Write model I explicitly: R_ddot=-grad(psi)-(b^2/Omega^3)[J_c,J_s]V-partial_t a, with a=b^2*(J_c E_s-J_s E_c)/(2*Omega^3). Evaluate the time derivative at fixed slow position.",
+            "Define B as the scalar-only model, F as B plus the current-parameter velocity term, and I as F plus the derivative term. Keep these labels separate from R/S/D.",
+            "Show from the supplied coefficient scaling that a is proportional to 1/f for U/f constant. Distinguish the vector a from the radial turning amplitude through notation and typography.",
+            "Describe field-derived coefficients, common extracted slow start, and alternative matching/filter windows. Do not introduce fitted RF endpoint parameters.",
+            "Explicitly list omitted effective-mass corrections, higher orders, and the complete corrected slow-state map. State that this is a candidate truncated model and not a complete next-order theory.",
+            "Use verified full-text comparison to distinguish this application from the already known velocity-dependent averaging mechanism."
+          ],
+          "citation_hints": [
+            "research paper or technical report introducing 'high-frequency effective-Hamiltonian foundation' — supplied bibliographic locator: Rahav, Gilary and Fishman (2003), DOI 10.1103/PhysRevA.68.013820",
+            "research paper or technical report introducing 'inertial-frame effective Coriolis force' — supplied bibliographic locator: Kirillov and Levi (2017), DOI 10.1088/1361-6544/aa59a0",
+            "research paper or technical report introducing 'general ponderomotive magnetic-like force' — supplied bibliographic locator: Cox and Levi, arXiv:1707.04970"
+          ],
+          "citation_policy": "Each locator identifies a single supplied seed. Verify exact titles, assumptions, and equation-level correspondence before citing; do not reconstruct missing metadata from memory."
+        },
+        {
+          "subsection_title": "Primary absolute failure and secondary paired response",
+          "latex_command": "\\subsection{Primary absolute failure and secondary paired response}",
+          "target_word_count": 420,
+          "content_bullets": [
+            "Describe the 27 retained RF trajectories, including 23 main and four numerical controls, and the pure n=4, n=4+n=8, and full N48 fields.",
+            "State the primary result before the secondary analysis: I meets the absolute final-slope criterion in only 4/17 transitions; thirteen failures and the unmet conservative down/up discrimination requirement remain.",
+            "Explain stationary bias even for pure n=4 at 100 and 80 kHz. Do not treat local slope agreement as a complete theory of stationary precession.",
+            "Define the secondary subtraction against each model's own stationary prediction at equal orbit age and disclose that it was introduced after the stationary bias was identified.",
+            "Report nonclosed pointwise relative errors <=0.303% for n=4, <=1.439% for N48, and <=1.420% for n=4+n=8. State secondary criterion success in 17/17, but do not assign precise relative errors to nearly zero cycle slope changes.",
+            "Use the N48 5T down/up RF/F/I values from experimental_log.md to show the derivative term's practical effect without suppressing absolute failure.",
+            "Report maximum RF angular-slope change 0.00371537 rad/s under selected new mesh/step controls. Do not claim new direct P4 validation for every angular-model case.",
+            "Reference fig_paired_effective_angular_response and retain the primary failure visibly in the main article."
+          ],
+          "citation_hints": [],
+          "citation_policy": "Absolute slope, paired slope change, and their error criteria are study-defined diagnostics; specify their reference and selection history rather than inventing external metric citations."
+        },
+        {
+          "subsection_title": "Canonical check and closed-cycle memory",
+          "latex_command": "\\subsection{Canonical check and closed-cycle memory}",
+          "target_word_count": 280,
+          "content_bullets": [
+            "For the supplied pure rotating octupole convention, state a=-gamma*J*R/6 with J(x,y)=(-y,x), and P_theta=L_z-gamma*r^2/6 as the model-I canonical invariant.",
+            "Restrict the conservation check to internal truncated-model consistency. Do not assert exact RF conservation or extend rotational invariance to anisotropic full N48.",
+            "Report the N48 5T closed-cycle additional line angle 2.240036 degrees relative to its appropriate constant control, with F=3.324803 and I=2.219519 degrees.",
+            "Explain that returning carrier parameters can leave finite accumulated angle, but the supplied protocol does not establish a timing-independent geometric phase.",
+            "Reference fig_truncated_invariant_closed_cycle_memory. Place any extended invariant calculation in the appendix and require missing coefficient definitions to be verified before expanding the derivation."
+          ],
+          "citation_hints": []
+        }
+      ]
+    },
+    {
+      "section_title": "Coherent response to finite amplitude-modulation pulses",
+      "latex_command": "\\section{Coherent response to finite amplitude-modulation pulses}",
+      "target_word_count": 1050,
+      "subsections": [
+        {
+          "subsection_title": "Pulse protocol, power control, and energy diagnostic",
+          "latex_command": "\\subsection{Pulse protocol, power control, and energy diagnostic}",
+          "target_word_count": 330,
+          "content_bullets": [
+            "Write U_AM(t)=250[1+d*g(t)*cos(2*pi*f_AM*(t-t_on)+phi_AM)] V and U_power(t)=250*sqrt(1+d^2*g(t)^2/2) V from experimental_log.md.",
+            "Specify hold 1T, turn-on 0.5T, plateau 4T, turn-off 0.5T, final hold 2T, using each field's measured full signed T. Give approximate R/D horizons 11.95/33.70 ms.",
+            "State that the power control matches mean squared amplitude over modulation phase at fixed time, not an exactly equal integrated RF dose for every finite pulse.",
+            "Define E*=m*|V_slow|^2/2+Psi_250V using phase-aware filtering, G=<E*>_after/<E*>_before, delta=(G_AM-G_power)/G_const, and plotted 100*delta in percent.",
+            "Explain that E* is a diagnostic in the unmodulated potential, not exact instantaneous RF energy, temperature, entropy, or a conserved quantity during the pulse.",
+            "Define the practical effect rule |delta|>=0.1 and exceeding twice observed numerical/window sensitivity; do not call it a statistical significance test."
+          ],
+          "citation_hints": [],
+          "citation_policy": "The finite-pulse protocol, phase-averaged-power control, E*, G, delta, and practical threshold are explicitly defined in the supplied study. They have no supplied external canonical metric source."
+        },
+        {
+          "subsection_title": "Discrete response map and coherent phase dependence",
+          "latex_command": "\\subsection{Discrete response map and coherent phase dependence}",
+          "target_word_count": 350,
+          "content_bullets": [
+            "Describe the 84 retained trajectories, 56 main-map/control and 28 validation/control, excluding two probes. Distinguish 48 AM points from eight constant/power runs in the main series.",
+            "Give depths 0.01, 0.05, 0.15, eight alpha values, phi_AM=-pi/2, and 20/48 points passing the practical criterion. Preserve the discrete map.",
+            "At depth 0.05 report R alpha=1.8: -43.518% energy excess, -9.065% turning-radius change; R alpha=2.2: +88.686%, +11.114%; D alpha=1.8: -33.010%, -3.928%; D alpha=2.2: +58.545%, +4.716%.",
+            "At alpha=2.2 and depth 0.05, preserve four-phase energy excesses R=(88.686,-13.316,100.500,32.922)% and D=(58.545,-10.904,76.807,34.448)% for phases (-pi/2,0,+pi/2,pi).",
+            "Explain that these are nonlinear final responses and four sampled phases do not establish a complete phase optimization or antisymmetric opposite-phase outcomes.",
+            "State highest sampled radius 5.1633 mm and distinguish no exits on selected starts from an ensemble-retention estimate.",
+            "Reference fig_finite_am_energy_response_map."
+          ],
+          "citation_hints": []
+        },
+        {
+          "subsection_title": "Radial reduction, transfer, and unfavorable duration response",
+          "latex_command": "\\subsection{Radial reduction, transfer, and unfavorable duration response}",
+          "target_word_count": 370,
+          "content_bullets": [
+            "Formulate only the supplied radial reduction in r^6 and r^10 potentials, calibrated to pre-existing stationary periods rather than AM endpoints. Derive any radial force directly from those potentials; do not invent fitted parameters.",
+            "Report main-map energy-excess RMS discrepancies against h50 RF: 0.679543 percentage points for R and 0.023191 for D. Identify these as numerical-reference discrepancies rather than experimental or continuum accuracy.",
+            "Contrast selected mesh sensitivities 0.328945 and 1.390099 percentage points with the model residuals. State that the small D residual lies below observed mesh sensitivity.",
+            "Disclose post-map selection of alpha=2.2 by the predeclared maximum-response/exit rule and distinguish it from selection of the additional transfer conditions.",
+            "Report five of six transfer conditions passing the original sign/10% rule. Preserve doubled-plateau results R=-17.485% and D=+23.664%, and the radial model's R prediction -17.087%.",
+            "Report changed-radius RF responses R=+73.016%, D=+60.206%, and RF-phase-90-degree responses R=+89.134%, D=+57.899%. Explain limited quantitative radius transfer through R's approximately +89.920% radial prediction at 4.5 mm.",
+            "State that AM uses N48 without direct native-P4 validation and that selected controls do not give uniform error bars across all points, especially depth 0.15.",
+            "Reference fig_am_transfer_duration_phase_radial_model; connect coherent energy exchange to the technical literature without labeling energy reduction as cooling."
+          ],
+          "citation_hints": [],
+          "citation_policy": "The radial reduction and RMS discrepancy are defined from the supplied potential and numerical comparison. Add only verified finite-pulse conceptual references from the downstream literature graph."
+        }
+      ]
+    },
+    {
+      "section_title": "Discussion and conclusions",
+      "latex_command": "\\section{Discussion and conclusions}",
+      "target_word_count": 550,
+      "content_bullets": [
+        "Answer the connected question: voltage assignment and normalization condition finite-time transverse confinement, while time-dependent drives control selected motion beyond the leading frozen scalar potential.",
+        "Reconcile unresolved equal-peak R-D, the matched-4-mm advantage, and the unresolved 6 mm comparison; do not summarize these as universal R superiority.",
+        "Attribute the large full-field R/S gap to the combined role of their differing higher harmonics and dynamics, preserving the distinction from the smaller leading-mode gap.",
+        "Separate ensemble-confinement evidence from single-orbit control, and distinguish a common scalar envelope from independent spatial reshaping.",
+        "Retain the failed primary angular criterion, successful secondary paired response, finite-protocol memory qualification, and AM duration/radius transfer limits.",
+        "Discuss finite outer boundary, approximate state matching, finite horizons, selected direct-force checks, and omitted collisions, axial motion, imperfections, and collective effects as limits of applicability.",
+        "List future tests only as unperformed work: broader phase/horizon studies, stronger reconstruction audits, complete higher-order averaging, and laboratory or three-dimensional validation. Do not imply their completion.",
+        "Make any novelty statement conditional on the completed literature audit and avoid all prohibited broad first claims."
+      ],
+      "citation_hints": [],
+      "citation_policy": "Use only already verified references when comparing scope or theory; do not introduce new dependencies in the conclusion."
+    },
+    {
+      "section_title": "Acknowledgments",
+      "latex_command": "\\begin{acknowledgments} ... \\end{acknowledgments}",
+      "target_word_count": 0,
+      "content_bullets": [
+        "Retain the template environment as an author-controlled completion item without drafting names, affiliations, funders, or institutional identifiers.",
+        "Keep the review draft anonymous. Do not infer acknowledgment content from local paths or bibliography metadata.",
+        "Flag substantive AI-use disclosure for truthful author verification under the supplied policy guidance; do not claim tools or workflow stages that were not actually used."
+      ],
+      "citation_hints": []
+    },
+    {
+      "section_title": "Data availability",
+      "latex_command": "\\section*{Data availability}",
+      "target_word_count": 150,
+      "content_bullets": [
+        "Plan a factual statement distinguishing copied tables, claim mappings, figure assets, available source/checkpoints, and large RF segment arrays retained locally.",
+        "Do not claim that all raw trajectories are public, invent a deposit identifier, or infer public availability from a repository's existence.",
+        "State that the base commit alone does not identify the complete dataset because the supplied record includes additional uncommitted work.",
+        "Leave access location and release commitments for author verification; do not include identifying repository information in the anonymous outline.",
+        "Require final checking of the actual data-access situation before converting this plan into a submission statement."
+      ],
+      "citation_hints": []
+    },
+    {
+      "section_title": "Appendix: Slow-state matching and measurement conventions",
+      "latex_command": "\\appendix\\section{Slow-state matching and measurement conventions}",
+      "target_word_count": 700,
+      "subsections": [
+        {
+          "subsection_title": "Leading state map and phase-aware measurements",
+          "latex_command": "\\subsection{Leading state map and phase-aware measurements}",
+          "target_word_count": 350,
+          "content_bullets": [
+            "Expand the supplied distinction between instantaneous ensemble starts and leading slow/micromotion-matched control starts.",
+            "Document turning-radius extraction from slow maxima, RF-phase-aware windows during chirps, stationary-tail inverse leading mapping, and window comparisons.",
+            "Define oscillation-line angle unwrapping and finite-tail slope only to the extent supported by the supplied measurement records; do not invent filter kernels or fit lengths.",
+            "Clarify full signed slow period, reference-time units, restart phase preservation, and different protocol horizons."
+          ],
+          "citation_hints": []
+        },
+        {
+          "subsection_title": "Paired statistics and diagnostic definitions",
+          "latex_command": "\\subsection{Paired statistics and diagnostic definitions}",
+          "target_word_count": 350,
+          "content_bullets": [
+            "Specify eight independent primary scrambles of 256 common states, seed 121112+104729*replicate, and first-four-scramble reuse for strict comparisons.",
+            "Document replicate-mean Student-t intervals and pairing. Do not replace them with independent-point binomial intervals.",
+            "Give the launch-domain interpretation of A4 and the exact supplied definitions of E*, G, delta, micromotion RMS ratios, and angular paired changes.",
+            "Tabulate which uncertainty objects are confidence intervals, deterministic differences, observed sensitivities, or practical decision thresholds.",
+            "If exact filtering or primary-criterion details are missing from the provided records, identify them as required reproducibility information rather than supplying guessed values."
+          ],
+          "citation_hints": [],
+          "citation_policy": "Refer back to the single canonical sampling and Student-t citations in the main methods; internal diagnostic definitions require source documentation rather than invented metric papers."
+        }
+      ]
+    },
+    {
+      "section_title": "Appendix: Numerical verification and truncated-theory details",
+      "latex_command": "\\section{Numerical verification and truncated-theory details}",
+      "target_word_count": 1100,
+      "subsections": [
+        {
+          "subsection_title": "Solver, field, and outcome audits",
+          "latex_command": "\\subsection{Solver, field, and outcome audits}",
+          "target_word_count": 400,
+          "content_bullets": [
+            "Report twelve current SciPy/compiled checks agreeing in classification, maximum final dimensionless difference approximately 1.35e-11, and twelve corrected direct P4 controls agreeing through 1000 RF with maximum exit-time difference 3.14e-5 RF and final state difference approximately 7.97e-6.",
+            "Document the rejected direct-control batch's incorrect C-sector tiling as an audit correction; state that the primary N48 ensemble did not use that loader. Avoid internal version names and machine paths in the main exposition.",
+            "Explain that 14208 panel records include reuse and absorbing carry-forward: 1028 archival outcomes, 1024 physically identical radius-panel outcomes, 168 prior exits, and 11988 newly integrated records. Do not enlarge statistical denominators.",
+            "Document the transfer-panel native audit of 575732 steps and 90197 element crossings without position or velocity nudges, while restricting conclusions to selected retained trajectories.",
+            "Place the supplied test counts in reproducibility context: 23 ensemble, 49 transfer, 57 angular, and 64 AM associated tests. Passing software tests does not supply physical validation or uniform numerical error bars."
+          ],
+          "citation_hints": []
+        },
+        {
+          "subsection_title": "Truncated angular equations and invariant scope",
+          "latex_command": "\\subsection{Truncated angular equations and invariant scope}",
+          "target_word_count": 350,
+          "content_bullets": [
+            "Expand the supplied B/F/I equations, explicit commutator convention, and fixed-position time derivative without presenting the truncation as a complete next-order expansion.",
+            "Show how the pure-n=4 canonical invariant follows within the supplied model convention only after verifying coefficient definitions from source material.",
+            "Document which effective-mass terms, higher orders, and coordinate-map corrections are omitted; do not supply unverified correction formulas.",
+            "Include optional supporting evidence for absolute slope bias and all thirteen primary failures, while retaining their count and interpretation in the main text.",
+            "Compare equations to the supplied high-frequency and magnetic-like-force seeds only after full-text verification."
+          ],
+          "citation_hints": [
+            "research paper or technical report introducing 'high-frequency effective-Hamiltonian foundation' — supplied bibliographic locator: Rahav, Gilary and Fishman (2003), DOI 10.1103/PhysRevA.68.013820",
+            "research paper or technical report introducing 'inertial-frame effective Coriolis force' — supplied bibliographic locator: Kirillov and Levi (2017), DOI 10.1088/1361-6544/aa59a0",
+            "research paper or technical report introducing 'general ponderomotive magnetic-like force' — supplied bibliographic locator: Cox and Levi, arXiv:1707.04970"
+          ]
+        },
+        {
+          "subsection_title": "Additional sensitivity tables and radial-model checks",
+          "latex_command": "\\subsection{Additional sensitivity tables and radial-model checks}",
+          "target_word_count": 350,
+          "content_bullets": [
+            "Use existing supporting figures and copied tables for radial-law comparisons, stationary potentials, survival curves, AM model residuals, and measurement-window sensitivity; do not create new trajectory evidence.",
+            "Preserve all denominators, normalization choices, phases, horizons, and numerical-reference qualifications in supplemental captions.",
+            "Include the full phase and matching-radius tables, the finite-horizon continuation subset, and the unfavorable AM long-pulse and changed-radius cases.",
+            "Keep supporting figures subordinate to the eight main candidates; they must not displace essential negative results from the main article."
+          ],
+          "citation_hints": []
+        }
+      ],
+      "manuscript_sizing_and_validation": {
+        "venue_interpretation": "Use the supplied PRE Regular Article working target with REVTeX 4.2 and aps,pre,reprint options. No journal-imposed Regular Article page limit is supplied, so do not invent a page-derived word ceiling or apply a Letter limit.",
+        "main_body_target_words": 6900,
+        "abstract_target_words": 200,
+        "data_availability_target_words": 150,
+        "appendix_target_words": 1800,
+        "main_figure_target": 8,
+        "word_count_convention": "The 6900-word body target covers Introduction through Discussion and conclusions. Abstract, data statement, appendices, captions, tables, and references are budgeted separately. Adjust within the local 6000-8500 main-text recommendation without removing limitations.",
+        "formatting_checks": [
+          "Preserve the template's primary section order and its existing model/confinement subsection titles.",
+          "Every subdivided section has at least two subsections; leave Abstract, Introduction, conclusions, acknowledgments, and data availability undivided.",
+          "Use numbered amsmath equations, distinguish Psi from psi, and use the supplied units and commutator convention.",
+          "Use table/table* with ruledtabular and figure/figure* at column/text width, preserving native image proportions.",
+          "Verify packaged captions and figure dimensions before detailed layout; the outline's proposed aspect ratios are not measurements of unseen assets.",
+          "Check final rendered pages for clipped equations, unreadable panels, missing labels, and undefined references."
+        ],
+        "citation_completeness_audit": [
+          "No external benchmark datasets, ML architectures, training optimizers, or learning frameworks are present in the supplied study; do not introduce any.",
+          "Provide canonical-source verification for the external numerical dependencies DOP853, SciPy, finite-element methods, Sobol sequences, scrambling, and Student-t inference.",
+          "Verify the four supplied bibliographic seed records by their DOI or arXiv identifier and retain them where their precise content applies.",
+          "Verify a canonical source for the adiabatic-action principle before citing it.",
+          "Treat R/S/D, N48 reconstruction, B/F/I, the radial reduction, retention, A4, local angular slopes, E*, G, delta, practical thresholds, and numerical RMS discrepancies as supplied study definitions or implementations, not as external datasets/models requiring invented introduction papers.",
+          "For every additional external method or named metric introduced downstream, add a targeted hint for one verified canonical paper before drafting. Do not guess authors or titles."
+        ]
+      }
+    }
+  ]
+}

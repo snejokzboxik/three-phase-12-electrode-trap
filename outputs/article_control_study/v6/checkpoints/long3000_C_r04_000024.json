@@ -1,0 +1,27 @@
+{
+  "case_id": "long3000_C_r04_000024",
+  "panel": "long3000",
+  "kind": "C",
+  "model": "C_h50_scale1",
+  "sample_id": "r04_000024",
+  "physics_hash": "1d54e8f98d18319e3d951a978d16011ef34ac65cb33cc83c88ceea9a4110e3ca",
+  "status": "retained",
+  "complete": true,
+  "horizon_RF": 3000,
+  "reached_RF": 3000.0,
+  "escape_RF": null,
+  "state_dimensionless": [
+    -0.5367325774705979,
+    -0.23274250764118953,
+    -0.006289493651772037,
+    0.0009674096687307215
+  ],
+  "max_radius_sampled_rho": 0.709128204766992,
+  "nfev": 2880204,
+  "steps": 128008,
+  "hidden_exit": false,
+  "voltage_V": 755.6575062984871,
+  "origin": "compiled_dop853",
+  "wall_s": 0.4275949999992008,
+  "message": ""
+}

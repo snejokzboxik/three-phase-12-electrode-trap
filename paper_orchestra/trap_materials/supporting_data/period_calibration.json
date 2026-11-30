@@ -1,0 +1,64 @@
+{
+  "baseline_index_sha256": "eaba1759b967aa88f98e9230b54dfb2ba044b45fd38dbf136473a86a392de6a3",
+  "periods": {
+    "R": {
+      "full_period_s": 0.0014938248626061351,
+      "period_relative_std": 5.436756929531077e-06,
+      "mean_turning_radius_m": 0.003999992242475978,
+      "turning_radius_std_m": 7.065881230922062e-09,
+      "precession_rad_s": 46.092161175094205,
+      "line_angle_residual_rms_rad": 2.7758505376823605e-05,
+      "micromotion_rms_at_turning_m": 2.066254329904185e-05,
+      "radial_maxima_count": 8,
+      "peak_times_s": [
+        0.0007468140813875243,
+        0.0014937229307510815,
+        0.0022406348582420252,
+        0.0029875500418568785,
+        0.003734459261431852,
+        0.004481367315584035,
+        0.005228287778182656,
+        0.005975201100508997
+      ],
+      "window_period_difference_s": 3.1359652244780656e-10,
+      "window_turning_radius_difference_m": 3.705067532291939e-09,
+      "window_precession_difference_rad_s": 0.00034149152596540944,
+      "window_micromotion_difference_m": 1.0209001457439404e-07,
+      "leading_pseudopotential_period_s": 0.0014958354009501332,
+      "source_folder": "outputs/article_control_study/v2/runs/c739e80a531dde86"
+    },
+    "D": {
+      "full_period_s": 0.00421223751238243,
+      "period_relative_std": 9.814747524205853e-07,
+      "mean_turning_radius_m": 0.004000017308434203,
+      "turning_radius_std_m": 4.182246565626148e-10,
+      "precession_rad_s": 0.2431942280297203,
+      "line_angle_residual_rms_rad": 0.00031166294572830837,
+      "micromotion_rms_at_turning_m": 6.842474091903583e-06,
+      "radial_maxima_count": 8,
+      "peak_times_s": [
+        0.0021061471856748597,
+        0.004212263779613292,
+        0.006318384198711823,
+        0.008424505412543418,
+        0.010530620386699063,
+        0.01263674055585702,
+        0.0147428593671752,
+        0.016848978479013364
+      ],
+      "window_period_difference_s": 6.647382306060323e-10,
+      "window_turning_radius_difference_m": 2.7778320234317366e-09,
+      "window_precession_difference_rad_s": 5.569244935249573e-06,
+      "window_micromotion_difference_m": 9.571490258354794e-09,
+      "leading_pseudopotential_period_s": 0.004212409878312211,
+      "source_folder": "outputs/article_control_study/v2/runs/2b6d3dd7fbd610e4"
+    }
+  },
+  "checkpoint_sha256": {
+    "R": "34a54c33077a52cbd730954b9e9b422d3092670342706f4f23041e384ad29f71",
+    "D": "611d24e5a703c220e12ab018bb18354c7f02edffacfca1afe113d58f48a4a5b6"
+  },
+  "method": "twice radial-maxima spacing of phase-aware quadratic trend; half-window 1 RF cycle, checked at 2 cycles",
+  "analysis_code_sha256": "c1451aa0a243d403b575480f91e610142e1d60a8e22618962bbfd534c220d18b",
+  "common_reference_period_s": 0.00421223751238243
+}

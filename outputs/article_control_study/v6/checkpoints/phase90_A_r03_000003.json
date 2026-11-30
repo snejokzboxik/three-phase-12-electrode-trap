@@ -1,0 +1,27 @@
+{
+  "case_id": "phase90_A_r03_000003",
+  "panel": "phase90",
+  "kind": "A",
+  "model": "A_h50_scale1",
+  "sample_id": "r03_000003",
+  "physics_hash": "228f84d90fe8141caf0218c69f275023e301d5a03fce092de4b5f4a536181be9",
+  "status": "retained",
+  "complete": true,
+  "horizon_RF": 1000,
+  "reached_RF": 1000.0,
+  "escape_RF": null,
+  "state_dimensionless": [
+    0.25830243900190075,
+    0.5238164053593689,
+    0.015796931990202514,
+    -0.010554640836873267
+  ],
+  "max_radius_sampled_rho": 0.886535989646282,
+  "nfev": 960068,
+  "steps": 64004,
+  "hidden_exit": false,
+  "voltage_V": 250.0,
+  "origin": "compiled_dop853",
+  "wall_s": 0.30699639999875217,
+  "message": ""
+}

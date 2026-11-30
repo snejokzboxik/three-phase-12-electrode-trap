@@ -1,0 +1,29 @@
+{
+  "initial_index_sha256": "0270003e2e41ff8f9484ce26077d4e71f60b7fa6c552da857e9044a49c503036",
+  "initial_native_kernel_sha256": "9e3a768f3313e4f5a9fa4c382499873d6a9dc8b109186f0e2fa47e2faa364ff0",
+  "corrected_native_kernel_sha256": "be7d7ee9070d2771a5fc8b0dddad92e667902cb5605e87396095117e1da5fa4c",
+  "failure": "controlled native dense geometry conversion mismatch",
+  "reproduced_example": {
+    "scheme": "R_plus",
+    "mesh_um": 50,
+    "protocol": "constant",
+    "time_s": 0.004,
+    "first_step_duration_s": 1.5625000000015626e-07,
+    "cell": 28027,
+    "fractions": [
+      0.173,
+      0.617,
+      1.0
+    ],
+    "residuals": [
+      1.9946544416171719e-13,
+      1.7752466163756253e-13,
+      1.1102230246251565e-16
+    ],
+    "base_tolerance": 5.684341886080802e-14,
+    "clock_aware_tolerance": 8.886661939978981e-12
+  },
+  "resolution": "Use the existing a priori global-clock geometry envelope also for dense representation comparison. No state/time nudge; all final native cases restarted from zero with new config hashes.",
+  "regression_test": "test_dense_geometry_check_accounts_for_global_clock_rounding",
+  "related_tests_passed": 49
+}

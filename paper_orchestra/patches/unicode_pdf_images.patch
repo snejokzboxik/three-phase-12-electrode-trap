@@ -1,0 +1,16 @@
+diff --git a/utils/pdf_utils.py b/utils/pdf_utils.py
+--- a/utils/pdf_utils.py
++++ b/utils/pdf_utils.py
+@@ -262,6 +262,11 @@
+ 
+         grid_path = os.path.join(output_dir, f"grid_{i//4 + 1}.png")
+         grid_bgr = cv2.cvtColor(grid, cv2.COLOR_RGB2BGR)
+-        cv2.imwrite(grid_path, grid_bgr)
++        success, encoded = cv2.imencode(".png", grid_bgr)
++        if not success:
++            raise RuntimeError("Unable to encode page grid as PNG")
++        # Python's file API handles Unicode Windows paths; cv2.imwrite does not.
++        with open(grid_path, "wb") as stream:
++            stream.write(encoded.tobytes())
+ 
+         grid_image_paths.append(grid_path)

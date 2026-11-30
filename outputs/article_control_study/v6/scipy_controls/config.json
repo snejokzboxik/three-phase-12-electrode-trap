@@ -1,0 +1,211 @@
+{
+  "cases": [
+    {
+      "panel": "primary",
+      "kind": "A",
+      "model": "A_h50_scale1",
+      "spec_key": "d5b702afcf939f024a21508c3c9828a7ad5e38e1426525f05198eb423f1ae8a7",
+      "sample_id": "r01_000000",
+      "state": [
+        -0.47477434501017096,
+        -0.6074743560409778,
+        -0.008788877660128182,
+        -0.007992642145081042
+      ],
+      "horizon": 1000,
+      "step": 0.015625,
+      "case_id": "primary_A_r01_000000",
+      "physics_hash": "a5f51be2eec77f3641ac2efd6a5ceeee6da42b9fa1aaea2d2d4ddb1a566a0a20"
+    },
+    {
+      "panel": "primary",
+      "kind": "A",
+      "model": "A_h50_scale1",
+      "spec_key": "d5b702afcf939f024a21508c3c9828a7ad5e38e1426525f05198eb423f1ae8a7",
+      "sample_id": "r01_000001",
+      "state": [
+        0.5644633134237718,
+        0.16490281777861968,
+        0.009753879748032665,
+        0.014005906465813284
+      ],
+      "horizon": 1000,
+      "step": 0.015625,
+      "case_id": "primary_A_r01_000001",
+      "physics_hash": "bed7a96a424c0b9e401295344041b38e823298f1a5defbe71d6e3ca3d26f7112"
+    },
+    {
+      "panel": "primary",
+      "kind": "A",
+      "model": "A_h50_scale1",
+      "spec_key": "d5b702afcf939f024a21508c3c9828a7ad5e38e1426525f05198eb423f1ae8a7",
+      "sample_id": "r01_000002",
+      "state": [
+        0.01683613468532611,
+        -0.06454490782129862,
+        0.00040525785605564663,
+        -0.0022084396151214243
+      ],
+      "horizon": 1000,
+      "step": 0.015625,
+      "case_id": "primary_A_r01_000002",
+      "physics_hash": "f3bae266325d18a38844cbe41ba2d74e730f2fdd69efe316fab36395260335d9"
+    },
+    {
+      "panel": "primary",
+      "kind": "A",
+      "model": "A_h50_scale1",
+      "spec_key": "d5b702afcf939f024a21508c3c9828a7ad5e38e1426525f05198eb423f1ae8a7",
+      "sample_id": "r01_000003",
+      "state": [
+        -0.6550771447958074,
+        0.5102840292825817,
+        -0.015372052072100895,
+        0.0006569604595200098
+      ],
+      "horizon": 1000,
+      "step": 0.015625,
+      "case_id": "primary_A_r01_000003",
+      "physics_hash": "7af710f271e4806f63f2fad3890213b0ec914a1da0e3d721f3e1810ee2fededb"
+    },
+    {
+      "panel": "primary",
+      "kind": "B",
+      "model": "B_h50_scale1",
+      "spec_key": "d016dd82288ccf4f71a9ed700ea8f2cc0fefb6348fa5061156164754000e5134",
+      "sample_id": "r01_000000",
+      "state": [
+        -0.47477434501017096,
+        -0.6074743560409778,
+        -0.008788877660128182,
+        -0.007992642145081042
+      ],
+      "horizon": 1000,
+      "step": 0.015625,
+      "case_id": "primary_B_r01_000000",
+      "physics_hash": "18d8de464e7c6e0a17d6060f8a2209daf5b194b05bba2dd7b9a4103b43abb9ab"
+    },
+    {
+      "panel": "primary",
+      "kind": "B",
+      "model": "B_h50_scale1",
+      "spec_key": "d016dd82288ccf4f71a9ed700ea8f2cc0fefb6348fa5061156164754000e5134",
+      "sample_id": "r01_000001",
+      "state": [
+        0.5644633134237718,
+        0.16490281777861968,
+        0.009753879748032665,
+        0.014005906465813284
+      ],
+      "horizon": 1000,
+      "step": 0.015625,
+      "case_id": "primary_B_r01_000001",
+      "physics_hash": "28861079d8908a08051da3c7630fc8a038f98955ff4ad8c8955f3424cad55188"
+    },
+    {
+      "panel": "primary",
+      "kind": "B",
+      "model": "B_h50_scale1",
+      "spec_key": "d016dd82288ccf4f71a9ed700ea8f2cc0fefb6348fa5061156164754000e5134",
+      "sample_id": "r01_000002",
+      "state": [
+        0.01683613468532611,
+        -0.06454490782129862,
+        0.00040525785605564663,
+        -0.0022084396151214243
+      ],
+      "horizon": 1000,
+      "step": 0.015625,
+      "case_id": "primary_B_r01_000002",
+      "physics_hash": "897d77c0851fbc88677270a5c6aeaf2edfb03a8c9caba4d7c79aa5ad60b6404c"
+    },
+    {
+      "panel": "primary",
+      "kind": "B",
+      "model": "B_h50_scale1",
+      "spec_key": "d016dd82288ccf4f71a9ed700ea8f2cc0fefb6348fa5061156164754000e5134",
+      "sample_id": "r01_000003",
+      "state": [
+        -0.6550771447958074,
+        0.5102840292825817,
+        -0.015372052072100895,
+        0.0006569604595200098
+      ],
+      "horizon": 1000,
+      "step": 0.015625,
+      "case_id": "primary_B_r01_000003",
+      "physics_hash": "8c31369f86ff570a5a8a7f0c2f5d07ac9fc6261c4c59712e1c5be3a9356fc671"
+    },
+    {
+      "panel": "primary",
+      "kind": "C",
+      "model": "C_h50_scale1",
+      "spec_key": "5778ea20b086bebed11393fa287267a18981d3711d2fde65ffe4db72806062ed",
+      "sample_id": "r01_000000",
+      "state": [
+        -0.47477434501017096,
+        -0.6074743560409778,
+        -0.008788877660128182,
+        -0.007992642145081042
+      ],
+      "horizon": 1000,
+      "step": 0.015625,
+      "case_id": "primary_C_r01_000000",
+      "physics_hash": "eea5814bc0139a167d889b4480ddd099943572b0ac5d925e319adcdcd891267b"
+    },
+    {
+      "panel": "primary",
+      "kind": "C",
+      "model": "C_h50_scale1",
+      "spec_key": "5778ea20b086bebed11393fa287267a18981d3711d2fde65ffe4db72806062ed",
+      "sample_id": "r01_000001",
+      "state": [
+        0.5644633134237718,
+        0.16490281777861968,
+        0.009753879748032665,
+        0.014005906465813284
+      ],
+      "horizon": 1000,
+      "step": 0.015625,
+      "case_id": "primary_C_r01_000001",
+      "physics_hash": "6ee92406b39c0adce0ea7deea9f170e45edb08ff1ce9382d57470685c097c0d3"
+    },
+    {
+      "panel": "primary",
+      "kind": "C",
+      "model": "C_h50_scale1",
+      "spec_key": "5778ea20b086bebed11393fa287267a18981d3711d2fde65ffe4db72806062ed",
+      "sample_id": "r01_000002",
+      "state": [
+        0.01683613468532611,
+        -0.06454490782129862,
+        0.00040525785605564663,
+        -0.0022084396151214243
+      ],
+      "horizon": 1000,
+      "step": 0.015625,
+      "case_id": "primary_C_r01_000002",
+      "physics_hash": "6f9edb9f211e97905bc92692933c1f31ed09434bf89edc02873fcb76d0f71b39"
+    },
+    {
+      "panel": "primary",
+      "kind": "C",
+      "model": "C_h50_scale1",
+      "spec_key": "5778ea20b086bebed11393fa287267a18981d3711d2fde65ffe4db72806062ed",
+      "sample_id": "r01_000003",
+      "state": [
+        -0.6550771447958074,
+        0.5102840292825817,
+        -0.015372052072100895,
+        0.0006569604595200098
+      ],
+      "horizon": 1000,
+      "step": 0.015625,
+      "case_id": "primary_C_r01_000003",
+      "physics_hash": "8e40af8f73921d41b34266ebd94651c2a999438060a378d8b1f3d348de409376"
+    }
+  ],
+  "source_sha256": "01e313c63c0428f68dab41fa1254901092ddb1f9d085f0ecb2146bfcf2b1e1ec",
+  "reference_kernel_sha256": "4522f7226b5331fb5dca6b2ba07a20d5b877fa9a7ec4dc7fba876147a780dbb3",
+  "tolerances": "2e-10,2e-12,max_step1/64RF,segments250RF"
+}

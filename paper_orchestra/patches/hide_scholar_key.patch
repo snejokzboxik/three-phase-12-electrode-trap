@@ -1,0 +1,12 @@
+diff --git a/utils/scholar_utils.py b/utils/scholar_utils.py
+--- a/utils/scholar_utils.py
++++ b/utils/scholar_utils.py
+@@ -25,7 +25,7 @@
+ cur_dir = os.path.dirname(os.path.realpath(__file__))
+ load_dotenv(os.path.join(cur_dir, "../.env"))
+ S2_API_KEY = os.environ.get("SEMANTIC_SCHOLAR_API_KEY")
+-print(f"Using S2 API Key: {S2_API_KEY}")
++print("Semantic Scholar API key configured." if S2_API_KEY else "Semantic Scholar API key not configured.")
+ 
+ 
+ # --- SEMANTIC SCHOLAR UTILS ---

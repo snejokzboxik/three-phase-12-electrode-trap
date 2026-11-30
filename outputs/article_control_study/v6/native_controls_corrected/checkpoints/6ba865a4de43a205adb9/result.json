@@ -1,0 +1,32 @@
+{
+  "job_id": "6ba865a4de43a205adb9",
+  "model": "C",
+  "x0_m": -0.0009839556198941652,
+  "y0_m": 0.0063654723896194925,
+  "vx0_m_s": 8.43461940694093,
+  "vy0_m_s": -55.67146318030891,
+  "phase_rad": 0.0,
+  "voltage_V": 755.6575062984871,
+  "mesh_um": 35,
+  "representation": "P4",
+  "horizon_RF": 1000,
+  "reason": "r00_000000",
+  "nfev": 16400,
+  "checked_steps": 966,
+  "crossings": 954,
+  "max_zero_time_run": 0,
+  "wall_s": 1.0222401000009995,
+  "sampled_max_radius_m": 0.008,
+  "status": "escaped",
+  "escape_RF": 4.572597440319488,
+  "reached_RF": 4.572597440319488,
+  "final_state_SI": [
+    0.006757823824075689,
+    -0.004281567138648534,
+    335.7371808583542,
+    -403.9706440892388
+  ],
+  "trajectory_path": "checkpoints/6ba865a4de43a205adb9",
+  "error": null,
+  "native_N48_ring_relative_rms": 2.854425877790259e-06
+}

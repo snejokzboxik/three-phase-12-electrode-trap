@@ -1,0 +1,206 @@
+\documentclass[11pt,twocolumn,a4paper]{article}
+\usepackage[margin=18mm,columnsep=6mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,graphicx,booktabs,microtype,multicol}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage[font=small,labelfont=bf]{caption}
+\setlength{\parindent}{1em}
+\newcommand{\RF}{\mathrm{RF}}
+\newcommand{\Rea}{\operatorname{Re}}
+\input{numbers.tex}
+\title{Long-time confinement and spatial-harmonic effects\\in a twelve-electrode radio-frequency trap}
+\author{}
+\date{}
+\begin{document}
+\raggedbottom
+\maketitle
+\begin{abstract}
+The number of rods alone does not determine the confining field of a radio-frequency trap. We compare three phase assignments in one twelve-electrode geometry, focusing on rotating and standing octupoles with the same leading pseudopotential intensity. Finite-element field reconstructions are combined with full time-dependent trajectories, common scrambled Sobol initial conditions and absorbing aperture exits. On 1024 common starts, adding the eighth spatial harmonic to the fourth changes the fraction retained at 1000 RF periods from 79.8\% to 87.2\% for the rotating field and from 71.4\% to 23.1\% for the standing field. Cancellation of a fourth--eighth harmonic cross term explains the contrasting averaged potentials; residual differences with the full field delimit this explanation. A continuous-event integration of 2048 starts per configuration to $10^5$ RF periods gives rotating, standing and locally matched dodecapole survival fractions of \RetentionR\%, \RetentionS\% and \RetentionD\%, respectively. Late losses and outcome sensitivity remain measurable. An equal-voltage archive changes the rotating--dodecapole comparison, so neither universal superiority nor permanent trapping follows from these finite-horizon results.
+\end{abstract}
+
+\section{Introduction}
+Radio-frequency (RF) multipole traps use the spatial variation of an oscillating electric field to confine charged particles. The familiar effective-potential description and its limitations are well established \cite{Paul1990,Wester2009}. In a real rod assembly, however, both electrode shape and voltage assignment determine the spatial harmonics. A twelve-rod structure is therefore not automatically a pure dodecapole: its leading order depends on the pattern of applied phases. Boerboom calculated fields for twelve standard rod-voltage distributions \cite{Boerboom1995}; round-rod multipole harmonics and their geometric optimization have subsequently been examined in detail \cite{Konenkov2010,Bugrov2023}.
+
+Rotating RF confinement is also established physics. Hasegawa and Bollinger developed rotating-quadrupole trapping and noted counter-rotating higher multipoles in finite-electrode realizations \cite{Hasegawa2005}. Park \emph{et al.} recently demonstrated a rotating RF trap experimentally, including reduced angular nonuniformity and ion loss relative to a standing quadrupole at matched central strength \cite{Park2026}. Thus the existence of rotation, the importance of higher harmonics and the possibility of improved confinement are not the new claims here. Phase-space studies have likewise shown why an averaged potential alone need not describe escape in an RF trap \cite{Roberdel2018}.
+
+The more specific question is how these effects combine for a \emph{leading octupole} in a fixed twelve-rod geometry, and whether a short-horizon confinement difference persists when early survivors are followed for two further decades of RF time. Equal leading intensity is a useful control because it removes a simple central-strength explanation without making the full fields identical. It also exposes a distinction between removing all higher harmonics and identifying the contribution of one harmonic.
+
+We address this question through common-start ensemble ablations, an explicit fourth--eighth harmonic calculation, and first-exit survival measurements through $10^5$ periods. A conventional alternating-sign dodecapole provides an additional, normalization-dependent control. The purpose is to quantify a finite-domain, finite-horizon effect and its numerical limits, rather than infer a universal stability theorem from individual retained trajectories.
+
+\section{Geometry, fields and comparison protocol}
+\subsection{A fixed geometry with three drives}
+Twelve circular electrodes of radius 1.5 mm have centres on a circle of radius 10 mm. A concentric grounded boundary lies at 25 mm. The absorbing diagnostic aperture has radius $R_{\rm ap}=8$ mm, inside the nearest electrode surface at 8.5 mm. We treat a two-dimensional transverse cross section, with no axial field, collisions, dissipation, space charge or electrode errors. The test particle has charge $q=+e$ and mass $m=100000$ u; the drive frequency is $f=100$ kHz and $\Omega=2\pi f$. The maximum horizon, $10^5/f$, is one second.
+
+For the rotating configuration R, successive electrodes follow ABCABCABCABC with
+\begin{align}
+ V_A&=U_R\sin\chi,\quad
+ V_B=U_R\sin(\chi-2\pi/3),\nonumber\\
+ V_C&=U_R\sin(\chi+2\pi/3),\qquad \chi=\Omega t+\phi_0.
+\end{align}
+The standing configuration S keeps only the sine quadrature: its repeated electrode weights are $(1,-1/2,-1/2)$ multiplying $U_S\sin\chi$. Configuration D instead applies alternating signs, $(-1)^j U_D\sin\chi$. R and S have leading spatial order $n=4$, corresponding to an octupole; D has $n=6$, a dodecapole. Here ``rotating'' names the drive and its leading mode, not a claim that the entire reconstructed potential rotates rigidly.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{figures/fig1_geometry_spectrum.pdf}
+\caption{One geometry and three drives. Left: R phase classes A/B/C, S sine weights and D alternating signs; the dashed circle is the 8 mm diagnostic aperture. The grounded 25 mm boundary is outside these views. Right: spatial field amplitudes at the aperture, each divided by its own leading amplitude; R/S share the displayed geometric harmonic pattern. Components below $10^{-6}$ are omitted from this spectrum plot, but the primary full-field trajectories retain all coefficients through $n=48$.}
+\label{fig:geometry}
+\end{figure*}
+
+The finite-element (FEM) potentials use fourth-order elements, with characteristic mesh scales labelled h50 and h35. Harmonic reconstruction on the electrode-free disk gives
+\begin{align}
+ \Phi/U&=\Rea\{C(z)\cos\chi+P(z)\sin\chi\},\nonumber\\
+ z&=\rho_x+i\rho_y,\quad \boldsymbol\rho=\mathbf r/R_{\rm ap},
+ \label{eq:field}
+\end{align}
+where $C(z)=\sum_{n=0}^{48}c_nz^n$ and $P(z)=\sum_{n=0}^{48}s_nz^n$ are dimensionless quadratures per applied volt. We call this reconstruction N48; the name specifies a spectral cutoff, not the FEM degree. For S, $C=0$ and $P$ is the R sine quadrature. D uses an independent alternating-sign FEM solution. In the ideal symmetric pattern, R/S contain $n=4,8,16,20,\ldots$, whereas D contains $n=6,18,30,42$; small reconstruction residuals are retained in the new primary calculations.
+
+\subsection{Two distinct voltage normalizations}
+In the primary \emph{matched} protocol, $U_R=250$ V and $U_S=250\sqrt2=353.5533906$ V, equating the leading octupole pseudopotential. D is matched to the angular mean of the full R field intensity on the circle $r=4$ mm, giving $U_D=755.6575063$ V. This local matching of different radial powers is distinct from R/S leading-mode matching. It neither equates the full potentials throughout the aperture nor respects a hypothetical 250 V hardware ceiling.
+
+The second protocol fixes the largest electrode-voltage amplitude to 250 V in all three drives. We use the imported long-time archive for that comparison and retain its numerical qualification. R is physically the same drive in the two protocols; its repeated curve is not an independent dataset. These definitions are essential when interpreting a rotating--dodecapole ranking.
+
+Writing $\tau=\Omega t$, the full RF equations are
+\begin{equation}
+ \boldsymbol\rho''=-\kappa\nabla_{\rho}F(\boldsymbol\rho,\tau),
+ \qquad \kappa=\frac{|q|U}{m\Omega^2R_{\rm ap}^2}.
+ \label{eq:motion}
+\end{equation}
+Here $F=\Phi/U$. The matched couplings are 0.00954688, 0.01350133 and 0.02885669 for R/S/D. These equations, rather than equations of motion in an averaged potential, generate every trajectory reported below.
+
+\subsection{Starts, exits and uncertainty}
+Initial positions are uniform in area on $r_0\leq7.5$ mm; initial velocities are independently uniform in area on the disk corresponding to $E_\perp\leq5$ eV. Positions and velocities are instantaneous laboratory-frame values. The primary phase is $\phi_0=0$. Eight independent scrambled Sobol replicates contain 256 states each, with seeds $121112+104729k$, $k=0,\ldots,7$ \cite{Owen1997}. Each state is shared across compared drives. The ablation uses the first four complete replicates, 1024 states, without selecting outcomes.
+
+Let $T_\RF=1/f$. The first outward crossing of the aperture defines $\tau_{\rm esc}$, and
+\begin{equation}
+ S(N)=\Pr(\tau_{\rm esc}>NT_\RF).
+ \label{eq:survival}
+\end{equation}
+Escaped trajectories are absorbed permanently. Retained trajectories are right-censored at the requested horizon. Checkpoint continuation preserves both the final state and the absolute RF clock. Unresolved numerical events are separate outcomes and are never silently counted as either survivors or physical losses.
+
+We integrate the full N48 equations with DOP853 \cite{Hairer1993}, using relative tolerance $2\times10^{-10}$, absolute dimensionless tolerance $2\times10^{-12}$ and maximum step $T_\RF/16$. The established compiled implementation checks the dense interpolant over each accepted step for aperture crossings, including cases with both endpoints inside. Production trajectories are checkpointed at $10^3,3\times10^3,10^4,3\times10^4,10^5$ periods. Controls reduce the maximum step to $T_\RF/64$ and replace h50 by h35 on a prespecified, outcome-enriched subset. Separate native-P4 controls examine selected discrepancies directly in the FEM field. Their scope and all mismatches are detailed in the Supplementary Material (SM); such a subset is not a new acceptance ensemble.
+
+For survival fractions and paired differences, intervals are Student-$t$ intervals over independent scramble means, not binomial intervals treating all Sobol points as independent. Late conditional loss is the fraction lost after 1000 RF among survivors at 1000 RF; its uncertainty uses a delete-one-scramble jackknife. Numerical sensitivity is reported separately from these sampling intervals. Eight scrambles provide limited information about rare tails.
+
+\section{What the eighth harmonic changes}
+\subsection{Quadrature cross term}
+For a rapidly varying RF field, the leading averaged energy is
+\begin{equation}
+ \Psi=\frac{q^2U^2}{4m\Omega^2R_{\rm ap}^2}
+ \left(|C'(z)|^2+|P'(z)|^2\right).
+ \label{eq:psi}
+\end{equation}
+This diagnostic assumes sufficiently small micromotion and separation of RF and secular timescales \cite{Wester2009}. It is not an exact conserved energy for Eq.~\eqref{eq:motion}. The usual single-mode scalings $\Phi_n\propto r^n$ and $\Psi_n\propto r^{2n-2}$ give $r^6$ for the octupole and $r^{10}$ for the dodecapole. These known nonlinear scalings alone do not establish the confinement difference.
+
+The actual R coefficients, in the convention of Eq.~\eqref{eq:field}, satisfy to reconstruction precision
+\begin{equation}
+ P_{4,8}=c_4z^4+c_8z^8,\qquad
+ C_{4,8}=ic_4z^4-ic_8z^8,
+ \label{eq:two}
+\end{equation}
+with real $c_4=0.5413395699$ and $c_8=0.1783493816$. For an analytic polynomial $Q$, the gradient of $\Rea Q$ is $(\Rea Q',-\Im Q')$, so its squared norm is $|Q'|^2$. Put $a=4c_4\rho^3$, $b=8c_8\rho^7$, and $K=q^2U_R^2/(2m\Omega^2R_{\rm ap}^2)$. Differentiating Eq.~\eqref{eq:two} gives opposite interference terms in the two R quadratures. Their sum yields
+\begin{align}
+ \Psi_R^{(4,8)}&=K(a^2+b^2),\label{eq:rot}\\
+ \Psi_S^{(4,8)}&=K\{a^2+b^2+2ab\cos(4\theta)\}.
+ \label{eq:stand}
+\end{align}
+The same $K$ applies to S because $U_S^2=2U_R^2$. Thus both single-mode self-contributions are matched, while only S retains this cross term. Direct evaluation with the complex FEM coefficients agrees with these formulas to relative error below $10^{-9}$ on 1024 test points.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=.96\textwidth]{figures/fig2_potential_profiles.pdf}
+\caption{Matched pseudopotentials from the actual field coefficients. (a,b) Angular profiles at $r=7.2$ mm: full N48 and the fourth--eighth harmonic truncation. Different vertical scales resolve the small residual R angular structure. (c,d) Full radial profiles at $\theta=0^\circ$ and $45^\circ$ (coloured), with their two-mode counterparts (thin grey). R has exact two-mode angular cancellation to reconstruction precision, while the full field can retain angular structure. These averaged-energy profiles diagnose field geometry; the survival calculations integrate the full RF equations.}
+\label{fig:potential}
+\end{figure*}
+
+For the positive coefficients here, S has valleys at $\theta=45^\circ+90^\circ j$. At a fixed radius its two-mode angular extrema are $K(a\mp b)^2$. The field ratio $b/a=2(c_8/c_4)\rho^4$ increases from about $1.6\times10^{-4}$ at 1 mm to 0.659 at the aperture, so a harmonic weak near the centre can strongly reshape the outer averaged potential. Along a valley the radial potential reaches a maximum when $b/a=3/7$, giving $r=7.184$ mm and $\Psi=0.958$ eV in the two-mode model. Beyond this barrier, the averaged radial force points outward before the diagnostic aperture is reached. This is a property of the approximate potential, not an exact energy threshold for RF escape. R instead gains an isotropic positive $Kb^2$ term. The full N48 potential includes further mode pairs, and need not be isotropic or admit a single rotating-frame integral. Figure~\ref{fig:potential} explicitly keeps that distinction.
+
+\subsection{Ensemble interventions}
+We recomputed four fields for each of R and S: only $n=4$; $n=4+8$; full N48; and full N48 with $n=8$ deleted. All four retain the same leading coefficient, matched voltages, physical initial states and integration controls. Mode deletion is a diagnostic intervention on the reconstructed field; it is not asserted to correspond to an independently realizable electrode drive.
+
+\begin{table}[t]
+\centering\caption{Matched retention at 1000 RF on 1024 common starts (four scrambles). The last column is a paired difference with a 95\% scramble-$t$ interval in percentage points (pp).}
+\label{tab:ablation}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrrl}\toprule
+Field & R & S & R--S (pp)\\\midrule
+$n=4$ &817&731&8.40 [5.99,10.81]\\
+$n=4+8$ &893&237&64.06 [61.85,66.27]\\
+Full N48 &888&239&63.38 [61.52,65.23]\\
+Full without $n=8$ &812&698&11.13 [7.12,15.15]\\\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:ablation} and Fig.~\ref{fig:ablation} show that adding $n=8$ increases R retention from 79.79\% to 87.21\%, while reducing S retention from 71.39\% to 23.14\%. Full-field fractions are close to the two-mode fractions, 86.72\% and 23.34\%. Conversely, deleting $n=8$ from the full field increases S retention to 68.16\% and reduces R retention to 79.30\%. The large R/S contrast therefore responds to this specific harmonic in both addition and deletion experiments; it is not merely the effect of removing an unspecified set of higher orders.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{figures/fig3_ensemble_ablation.pdf}
+\caption{Common-start interventions at 1000 RF (1024 states, four scrambles). (a) Retention fractions and 95\% scramble-$t$ intervals. (b) Paired R--S differences with their own intervals. (c) First-crossing angle histograms for S, normalized separately by the number of exits in each field, using 15$^\circ$ bins. The two-mode valleys organize the exit geometry, but small differences in ensemble fractions do not imply identical individual trajectories.}
+\label{fig:ablation}
+\end{figure*}
+
+The mechanism has a defined limit. Even the leading-only R and S fields differ in survival by 8.40 pp despite equal leading averaged potentials. Their instantaneous RF dynamics and launch micromotion differ. Moreover, deleting $n=8$ does not reduce the full model exactly to $n=4$, and an agreement of aggregate fractions can hide exchanges of individual outcomes. The cross-term calculation explains the dominant \emph{change caused by $n=8$} at this horizon; it is not a complete effective theory of all escapes or their late-time tail. Previous native-P4 checks of selected early and late starts in this geometry support the same restricted interpretation (SM).
+
+\section{Long-time survival}
+\subsection{A checked continuation of the matched ensemble}
+The imported archive contains Yoshida fourth-order integrations with 32 steps per RF period, symmetry-allowed N48 coefficients and endpoint aperture checks. We verified all 41 entries of its checksum manifest. Its 2048 initial states have the same Sobol ordering as the original generator; coordinate differences are below $1.2\times10^{-16}$ in dimensionless position and $3.5\times10^{-18}$ in velocity. The new production run uses these archived starts and the complete complex N48 coefficients, with continuous dense-event detection. Archive trajectories are not substituted for unresolved production cases.
+
+The independently integrated matched survival counts are given in Table~\ref{tab:survival}. At $10^5$ periods, the R--S difference is \GapRS{} pp, with a 95\% paired scramble interval [\GapRSLo, \GapRSHi] pp. This separation remains large after two additional decades beyond the original 1000-period endpoint. Its persistence is a finite-horizon statement for the specified launch measure.
+
+\begin{table}[t]
+\centering\caption{Continuous-event DOP853 matched survival. Each column begins with the same 2048 physical starts. RF periods are converted to seconds by division by $10^5$.}
+\label{tab:survival}
+\begin{tabular}{rrrr}\toprule
+$N$ (RF periods)&R&S&D\\\midrule
+\PrimarySurvivalRows
+\bottomrule\end{tabular}
+\end{table}
+
+Among production survivors at 1000 RF, \LateCountR/\EarlyCountR{} in R, \LateCountS/\EarlyCountS{} in S and \LateCountD/\EarlyCountD{} in D subsequently exit by $10^5$ RF. The corresponding conditional losses are \LateR\%, \LateS\% and \LateD\%. These conditional denominators differ between schemes and must not be confused with losses as a fraction of all injected starts. The data show why an early acceptance estimate and long-time retention are related but different observables.
+
+\begin{figure*}[t]
+\centering\IfFileExists{figures/fig4_survival.pdf}{\includegraphics[width=\textwidth]{figures/fig4_survival.pdf}}{\fbox{Production survival figure pending: layout preview only}}
+\caption{Survival at five nested horizons. (a) New matched continuous-event DOP853 ensemble. (b) Equal-250-V Yoshida-32 archive, shown with its distinct provenance. Markers are computed horizons; connecting segments are guides, not intermediate simulations. Intervals are 95\% scramble-$t$ intervals. (c) Conditional loss between 1000 and $10^5$ RF, with delete-one-scramble jackknife intervals. R is the same physical drive in both protocols; repeated archive R records are not independent evidence.}
+\label{fig:survival}
+\end{figure*}
+
+\subsection{Numerical and voltage controls}
+Outcome-enriched controls deliberately include archived late exits as well as predetermined survivors. Differences in individual first-exit times, and sometimes in binary fate, remain under changes in integration step and FEM mesh. For example, R start 2027 exits near 371 RF in h50 N48 but is retained to 1000 RF in native h50 P4; native h35 P4 exits near 236 RF. S start 318 exits near 450.55 RF in h50 N48 and 450.56 RF in native h50 P4. These checks support selected early-loss behaviour while exposing sensitivity near a boundary. Such discrepancies cannot be diagnosed as chaos merely from numerical divergence. The SM gives the selected IDs, counts, tolerance checks and native-P4 comparisons, without converting this nonrandom diagnostic subset into a population confidence interval. The long-time table describes the specified N48 model; precise rare-loss rates are not certified for the underlying FEM field. The large ensemble R/S separation and the much smaller number of late events require different levels of numerical confidence.
+
+The archive also shows the importance of voltage normalization. With 250 V on all drives, survival at $10^5$ RF is 1766/2048 for R, 243/2048 for S and 1747/2048 for D. The paired R--D difference is 0.93 pp, with a 95\% scramble interval $[-1.21,3.07]$ pp, including zero. This is compatible with similar retention in that protocol, rather than evidence for a general rotating-field advantage. In the matched protocol, D requires 755.66 V and has a different radial power; its comparison with R is therefore a local-intensity control, not a comparison at equal available hardware voltage.
+
+The equal-voltage archive has partial 32/64-step controls only in the matched protocol through 30000 RF. At that horizon the aggregate differences are at most 0.098 pp, although individual outcomes differ. No full equal-voltage continuous-event rerun or long-time native-P4 ensemble is available. Consequently Fig.~\ref{fig:survival}(b) is retained as a qualified secondary control, not presented as equally validated primary evidence.
+
+\subsection{Tail descriptions and limits}
+We compared descriptive exponential and power-law tails, each with either a fitted nonnegative plateau or a plateau fixed to zero. Fits begin at either 1000 or 3000 RF, and are repeated after deleting each scramble in turn. Since the five survival values are nested observations of the same trajectories, ordinary regression intervals assuming independent time points would be inappropriate. The SM reports fit residuals and parameter sensitivity as descriptions, with no confidence interval inferred from five curve points and no asymptotic model-selection claim.
+
+In particular, late exits continue beyond the first apparent plateau. The monotonic survival function has a limit, but these censored finite-time observations do not establish that the limit is positive. A small fitted residual or a slowly varying final decade is insufficient to identify permanent trapping. The small number of R late losses also limits precision; increasing the total ensemble without first resolving numerical sensitivity would not settle that issue.
+
+\section{Robustness and interpretation}
+Figure~\ref{fig:robustness} tests transfer of the R/S comparison without constructing a new multidimensional atlas. Multiplying both matched couplings by a common factor between 0.5 and 1.5 retains leading-intensity matching at each point. On one common 256-state scramble, R retention increases from 40.6\% to 87.1\%, whereas S increases from 7.0\% to 29.7\%; R exceeds S at all five sampled points. This is an exploratory parameter check, with no replicate-based interval from a single scramble and no interpolation of unsampled stability boundaries.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=.96\textwidth]{figures/fig5_robustness.pdf}
+\caption{Limited robustness at 1000 RF. (a) New R/S calculations on the same 256-state scramble at five common multipliers of the matched couplings; each marker is a distinct calculated regime. No sampling interval is assigned to this single-scramble check. (b) Reused matched phase controls on 256 common states in four independent 64-state scrambles, with 95\% scramble-$t$ intervals. Neither panel is a long-time robustness atlas.}
+\label{fig:robustness}
+\end{figure*}
+
+Independent earlier phase controls use four 64-state scrambles at $0^\circ,90^\circ,180^\circ,270^\circ$ and the same physical launch domain. R survival ranges from 85.5\% to 87.1\%, S from 20.7\% to 27.7\%, and D from 59.8\% to 70.7\% at 1000 RF. The R/S ordering survives those tests, while the phase dependence of D reinforces the need to specify the injection protocol. These are short-horizon checks; they do not certify the entire long-time tail at every phase or coupling.
+
+The results suggest a practical distinction between field design and the choice of a scalar trap-strength measure. Matching the central leading term leaves outer spatial interference and instantaneous micromotion unconstrained. Here the eighth harmonic supplies additional averaged radial confinement in R but angular valleys in S, and the full RF ensemble responds strongly to that distinction. At the same time, the residual leading-only difference warns against predicting capture solely from a contour plot of $\Psi$. Finite starting energy, launch phase and the absorbing aperture all enter the measured acceptance.
+
+This work does not establish performance of a three-dimensional device or a mass spectrometer. Axial--radial coupling, collisions, electrode tolerances, phase imbalance and voltage limitations may change the comparison. A natural experimental test would implement both R and S in the same rod assembly, preserve the specified leading-intensity relation, and compare first-loss measurements on a controlled injection distribution. Such a test is motivated by the calculation but has not been performed here.
+
+\section{Conclusions}
+In a fixed twelve-electrode cross section, a specific higher spatial harmonic changes rotating and standing octupole confinement in opposite directions. Addition and deletion of $n=8$ on a common ensemble connect a large retention change to the sign structure of the RF quadratures. Their fourth--eighth harmonic interference cancels in the two-mode rotating pseudopotential and creates four standing-field valleys; further modes and explicit RF dynamics remain relevant.
+
+Continuous-event calculations extend the matched ensemble comparison to $10^5$ RF periods and separate late conditional losses from initial acceptance. The voltage control prevents interpreting the rotating--dodecapole comparison as a universal ranking. The supported conclusion is long-time finite-horizon confinement under stated field, launch and numerical protocols; neither an infinite-time retained fraction nor a general chaos mechanism is inferred.
+
+\section*{Data and code availability}
+Individual initial-condition IDs, first-exit records, numerical controls, field coefficients and figure scripts are available in the accompanying repository, branch \href{https://github.com/snejokzboxik/three-phase-12-electrode-trap/tree/codex/long-time-confinement-manuscript}{codex/long-time-confinement-manuscript}. The SM identifies reused and newly calculated datasets and the limits of each validation. All figures are generated from numerical data.
+
+\onecolumn
+\begin{multicols}{2}
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+\end{multicols}
+\end{document}

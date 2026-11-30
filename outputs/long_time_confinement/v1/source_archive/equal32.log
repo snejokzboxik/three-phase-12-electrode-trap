@@ -1,0 +1,4 @@
+equal_simd_s32_n2048_N1000 R=1776 S=288 D=1772 elapsed=0.98
+equal_simd_s32_n2048_N3000 R=1775 S=264 D=1770 elapsed=2.84
+equal_simd_s32_n2048_N10000 R=1771 S=254 D=1764 elapsed=8.42
+equal_simd_s32_n2048_N30000 R=1767 S=247 D=1757 elapsed=23.13

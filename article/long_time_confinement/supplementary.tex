@@ -1,0 +1,99 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,graphicx,booktabs,longtable,microtype}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\input{numbers.tex}
+\title{Supplementary Material\\Long-time confinement and spatial-harmonic effects\\in a twelve-electrode radio-frequency trap}
+\author{}\date{}
+\begin{document}\maketitle
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+
+\section{Dataset lineage and reproducibility}
+The new manuscript uses the same transverse geometry and physical launch domain as the earlier project calculations. Historical sources are preserved. The new numerical records are under \texttt{outputs/long\_time\_confinement/v1}; analysis tables are in its \texttt{analysis/} subdirectory. All paths in this document are relative to the repository root. Its \texttt{RESULTS\_REPORT\_RU.md} gives run commands, dependency versions and the final source revision.
+
+The imported \texttt{12\_electrode\_retention\_2048.zip} has SHA-256
+\begin{center}\small\texttt{a276471c5acdbdb7b8b7de3e18905f7b083c342858924ce2dfc33e89c3b5c726}.\end{center}
+All 41 entries in its \texttt{SHA256SUMS.txt} agree with extracted bytes; ZIP CRC checks also pass. The import contains 42 files, including the manifest itself. Binary and CSV initial states agree exactly with each other. Comparing the original Sobol generator with the imported states establishes identical replicate/sample ordering, with maximum dimensionless coordinate differences of $1.11\times10^{-16}$ in position and $3.47\times10^{-18}$ in velocity. The new runs use the imported doubles directly, so the remaining arithmetic-rounding difference is not an unacknowledged permutation of states.
+
+The archive includes only symmetry-allowed coefficients. Comparing its hard-coded arrays with the complete JSON reconstruction gives maximum omitted/residual coefficient differences of $9.33\times10^{-11}$, $9.32\times10^{-11}$ and $1.75\times10^{-10}$ for R cosine, R sine and D sine, respectively. These small field differences do not guarantee identical long-time trajectories. The new primary production uses all complex coefficients through order 48. Precise matched S/D voltages differ from the archive's rounded literals only at the last displayed digits.
+
+The archive uses fourth-order Yoshida drift--kick composition with fixed steps and an endpoint aperture test. Its 32/64-step comparison reaches 30000 RF only for the matched protocol. Survivor states are available for continuation, but an escaped SIMD state is zeroed; it is not a measured exit location. New first-exit angle figures instead use continuous-event final states. Duplicate R records under two voltage labels are not independent replicates.
+
+Reused primary acceptance, phase and FEM controls are under \path{outputs/article_control_study/v6}. Earlier V6/V7 angular sections and V10 native-P4 mechanism tests are supporting history, not independent global acceptance ensembles. V11 zero-velocity XY maps are not substituted for the four-dimensional launch measure. The present Supplementary contains only evidence relevant to the R/S/D confinement question.
+
+\section{Integration, continuation and independent controls}
+The dimensionless state is $(\rho_x,\rho_y,d\rho_x/d\tau,d\rho_y/d\tau)$ with $\tau=\Omega t$. DOP853 uses relative tolerance $2\times10^{-10}$ and absolute tolerance $2\times10^{-12}$, maximum step $1/16$ RF and full complex N48 coefficients. The numerical tableau and compiled source are preserved in the repository. The primary runner records the DLL, field, source and initial-state hashes in its frozen configuration. Python, NumPy and SciPy versions are 3.14.3, 2.4.3 and 1.18.1. The C++ backend uses double precision without fast-math. A platform-specific DLL is reproducible from its retained source and numerical tableau; it is not a portable scientific-data dependency.
+
+The dense interpolant on every accepted step is checked for an aperture crossing. Endpoint retention alone is insufficient when the trajectory briefly exits and re-enters. Unresolved dense events produce an explicit numerical-error outcome. A solver trial stage outside the aperture samples the field at its radial projection onto the audited disk; the event still uses the unprojected interpolated trajectory. Event and step controls, rather than this extension, determine the first physical crossing. Tests include an analytically known driven trajectory that exits and re-enters within one RF period, free-flight exit time, independent SciPy comparisons, and fractional-clock restart after 100000 RF periods. The focused automated test run passed 9 tests.
+
+Segments end at $1000,3000,10000,30000,100000$ RF. Each checkpoint retains the absolute clock and state. Once escaped, a trajectory is never integrated again or returned to the injection measure. Production CSV records include scheme, ID, scramble, status, first-exit time or censoring horizon, and final state. Numerical errors, if any, are counted separately; the final aggregate cannot silently include incomplete trajectories. The maximum radius stored from sparse trajectory samples is not interpreted as a continuous-time maximum.
+
+\subsection{Prespecified long-time subsets}
+Before inspecting new production outcomes, we selected, within each scheme and scramble, the lowest archived survivor ID and the lowest two IDs with archived exits after 1000 RF (fewer if unavailable). Removing duplicates yields 64 scheme/ID pairs. This enriched subset is designed to expose sensitivity, not estimate population survival. The identical selection is used for h50 with a maximum step $1/64$ RF and h35 with $1/16$ RF, each through $10^5$ RF. Exact IDs, full horizon comparisons and configs are supplied electronically.
+
+\input{tables/validation.tex}
+
+These comparisons separate numerical changes from sampling variation. A difference on a deliberately selected boundary trajectory cannot be converted into a binomial confidence bound on the full ensemble. Nor does a small aggregate difference certify the time or fate of every trajectory. Conversely, a changed individual outcome is not, by itself, evidence of asymptotic chaos.
+
+\subsection{Native-P4 checks and a negative validation result}
+Native P4 integrates directly in the retained FEM solution, with audited element transitions. Four additional cases use the lowest archive-late R/S IDs, 2027 and 318, on h35 and h50. The horizon is 1000 RF, with DOP853 tolerances $2\times10^{-9}$ relative, $(2\times10^{-13},2\times10^{-13},2\times10^{-11},2\times10^{-11})$ absolute in SI position/velocity, and maximum step $1/50$ RF. Sampling respects the standing-quadrature projection for S and the correct field tiling.
+
+\begin{table}[h]\centering
+\caption{New native-P4 checks of archive-late starts. Times are RF periods. ``Retained'' means censoring at 1000 RF.}
+\begin{tabular}{llrr}\toprule
+Scheme / ID & Representation & First exit & Horizon\\\midrule
+R / 2027 & h50 N48, cap16 &371.1946&1000\\
+R / 2027 & native h50 P4 & retained &1000\\
+R / 2027 & native h35 P4 &236.1923&1000\\
+S / 318 & h50 N48, cap16 &450.5547&1000\\
+S / 318 & native h50 P4 &450.5606&1000\\
+S / 318 & native h35 P4 &467.6174&1000\\\bottomrule
+\end{tabular}\end{table}
+
+The R discrepancy is a negative result: the exact fate of this boundary start is not converged across field representations, despite small reconstruction errors in field sampling. S retains its early-exit classification while its clock is mesh-sensitive. The long-time production table must therefore be interpreted as the survival observable of the specified N48 model, not a fully converged measurement of rare losses in the exact FEM or an experimental trap.
+
+Earlier independent controls on the first two physical starts for R/S/D and both meshes gave agreement in 12/12 binary outcomes at 1000 RF, but those six physical cases did not cover this boundary population. V10 additionally reproduced an early S exit at 185.4932 RF on h50 P4 and 185.4913 RF on h35 P4 for $r_0=1$ mm, $E_\perp=2$ eV and azimuth $22.5^\circ$, while its paired R trajectory remained retained. These checks support selected early mechanisms, not a native-P4 long-time ensemble certificate.
+
+\section{Coefficient conventions and ensemble interventions}
+Let $P=c_4z^4+c_8z^8$ and $C=ic_4z^4-ic_8z^8$. Their derivatives are $ae^{3i\theta}+be^{7i\theta}$ and $i(ae^{3i\theta}-be^{7i\theta})$, where $a=4c_4\rho^3$, $b=8c_8\rho^7$. Squared magnitudes are $a^2+b^2\pm2ab\cos4\theta$. In R they add, cancelling the cross term; in S only the first is present, with twice the voltage-squared prefactor in the matched protocol. This yields the two equations in the main text without assuming rigid rotation of the full N48 potential. Agreement with the actual complex coefficients is checked in \texttt{analysis/analytic\_check.json}.
+
+The S valley potential is $K(a-b)^2$. Its first radial maximum inside the aperture satisfies $b/a=3/7$, since $a\propto\rho^3$ and $b\propto\rho^7$. Thus
+\[
+ \rho_{\rm barrier}=\left(\frac{3c_4}{14c_8}\right)^{1/4},\qquad
+ r_{\rm barrier}=7.1844\ {\rm mm},\quad \Psi_{\rm barrier}=0.9584\ {\rm eV}.
+\]
+The equal leading pseudopotentials do not eliminate differences in instantaneous micromotion; even leading-only R/S retain different fractions for the same laboratory-frame starts. We therefore use the potential barrier as a mechanism diagnostic, not as an exact RF capture criterion.
+
+All four R/S interventions use the first four complete 256-state scrambles, the same $n=4$ coefficients and physical starting states, with unchanged $\kappa$. Neither voltage nor the remaining field is renormalized after deleting a harmonic. The standalone D leading-only control in the historical study has a slightly different local matching from full D; it is not used as a clean same-amplitude n8 intervention. No arbitrary harmonic interpolation is claimed to be an electrode-realizable circuit.
+
+The short-horizon phase controls are reused at $0,90,180,270^\circ$ on four 64-state scrambles. The new coupling check uses a single complete 256-state scramble and five multipliers applied to both R and S couplings. No sampling interval is assigned to that single-scramble diagnostic. These controls do not establish transfer of the rare tail across phase, mass, frequency or geometry.
+
+\section{Uncertainty and descriptive tail models}
+For $K$ independent scrambles, let $p_k(N)$ denote retained fraction at horizon $N$. The primary fraction is $\bar p=K^{-1}\sum p_k$ with standard error $s_p/\sqrt K$. Two-sided intervals use $t_{K-1,0.975}$; paired differences use the per-scramble difference, rather than subtracting two independent intervals. The main production has $K=8$ and the ablation $K=4$. These finite-replicate intervals describe randomized-quasi-Monte-Carlo sampling, conditional on the specified field/integration model.
+
+For conditional late loss, write $L_k$ for losses between 1000 and $10^5$ RF and $A_k$ for the number retained at 1000 RF. The pooled estimate is $\sum L_k/\sum A_k$. Its delete-one-scramble estimates are $(\sum L_k-L_j)/(\sum A_k-A_j)$; the jackknife standard error uses the factor $(K-1)/K$ times their squared deviations from their mean. Reported intervals are restricted to the probability range, a display convention rather than proof of coverage for rare events. Individual exit records retain right censoring; no unobserved post-horizon escape time is imputed.
+
+We fit four descriptive curves:
+\begin{align*}
+ S(N)&=A\exp[-kN/1000],\\
+ S(N)&=A(N/1000)^{-\alpha},\\
+ S(N)&=S_\infty+A\exp[-kN/1000],\\
+ S(N)&=S_\infty+A(N/1000)^{-\alpha}.
+\end{align*}
+Amplitudes and plateaus are nonnegative; decay rates and exponents are strictly positive (numerical lower bound $10^{-12}$). A fitted plateau is bounded above by the last observed fraction. Fits use either all five horizons or the four horizons beginning at 3000 RF. The same fits are repeated after deleting each scramble. These are constrained least-squares curve descriptions, not a likelihood for independent horizons and not a validated asymptotic extrapolation. Bound-constrained solutions and their sensitivity are retained. A zero-plateau exponential or very small power exponent can mimic a flat finite-time segment; residual ranking does not establish the true limit.
+
+\input{tables/tail_fits.tex}
+
+The electronic table includes both archive protocols, all windows and all four models, with optimizer termination flags and evaluation counts. Fits that reach the evaluation limit are candidate curves rather than established least-squares optima; they remain visible in the electronic data. Delete-one parameter ranges are sensitivity summaries, \emph{not confidence intervals}. Correlation between horizons is preserved by resampling/deleting whole scrambles; no ordinary-regression CI or information-criterion claim is made from five points. A fully specified individual-time survival likelihood would require assumptions about the escape process that are not established here, so none is introduced merely to produce an asymptotic number.
+
+\section{Budget, omitted extensions and scope}
+The initial pilot measured approximately 0.04--0.05 s per 1000 RF for predetermined surviving starts at cap16, compared with about 0.17 s at cap64. The full matched 2048-state calculation and targeted controls were preferred to increasing the ensemble to 8192--16384 before resolving rare-event numerical sensitivity. Checkpointing makes the production resumable. The final wall times and exact job counts are recorded in each completed-run JSON and in the results report.
+
+No million-period extension, global chaos classification or new FEM geometry atlas was required for the stated finite-horizon conclusions. Unrelated historical studies remain separately available in the repository and do not form part of this Supplementary.
+
+\end{document}

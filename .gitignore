@@ -282,3 +282,10 @@ outputs/three_phase_12_electrode/*
 /output/pdf/*.log
 /output/pdf/*.out
 /output/pdf/*Notes.bib
+
+# Focused manuscript: raw checkpoints are shared in a checked ZIP and CSVs.
+/outputs/long_time_confinement/v1/*/trajectories/
+/outputs/long_time_confinement/v1/native_P4_archive_disagreements/checkpoints/
+/tmp/long_time_*/
+/output/long_time_review/**/page_*.png
+/output/long_time_review/**/contact_sheet.png

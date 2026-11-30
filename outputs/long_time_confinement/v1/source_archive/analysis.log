@@ -1,0 +1,56 @@
+normalization  steps      N scheme  retained  fraction
+        equal     32   1000      D      1772  0.865234
+        equal     32   1000      R      1776  0.867188
+        equal     32   1000      S       288  0.140625
+        equal     32   3000      D      1770  0.864258
+        equal     32   3000      R      1775  0.866699
+        equal     32   3000      S       264  0.128906
+        equal     32  10000      D      1764  0.861328
+        equal     32  10000      R      1771  0.864746
+        equal     32  10000      S       254  0.124023
+        equal     32  30000      D      1757  0.857910
+        equal     32  30000      R      1767  0.862793
+        equal     32  30000      S       247  0.120605
+        equal     32 100000      D      1747  0.853027
+        equal     32 100000      R      1766  0.862305
+        equal     32 100000      S       243  0.118652
+      matched     32   1000      D      1239  0.604980
+      matched     32   1000      R      1776  0.867188
+      matched     32   1000      S       468  0.228516
+      matched     32   3000      D      1212  0.591797
+      matched     32   3000      R      1775  0.866699
+      matched     32   3000      S       444  0.216797
+      matched     32  10000      D      1196  0.583984
+      matched     32  10000      R      1771  0.864746
+      matched     32  10000      S       434  0.211914
+      matched     32  30000      D      1184  0.578125
+      matched     32  30000      R      1767  0.862793
+      matched     32  30000      S       429  0.209473
+      matched     32 100000      D      1171  0.571777
+      matched     32 100000      R      1766  0.862305
+      matched     32 100000      S       424  0.207031
+      matched     64   1000      D      1236  0.603516
+      matched     64   1000      R      1776  0.867188
+      matched     64   1000      S       472  0.230469
+      matched     64   3000      D      1219  0.595215
+      matched     64   3000      R      1772  0.865234
+      matched     64   3000      S       451  0.220215
+      matched     64  10000      D      1199  0.585449
+      matched     64  10000      R      1770  0.864258
+      matched     64  10000      S       438  0.213867
+      matched     64  30000      D      1184  0.578125
+      matched     64  30000      R      1769  0.863770
+      matched     64  30000      S       431  0.210449
+normalization     N scheme  retained32  retained64  disagreement  only32  only64  delta_pp
+      matched  1000      D        1239        1236            25      14      11 -0.146484
+      matched  1000      R        1776        1776             4       2       2  0.000000
+      matched  1000      S         468         472            14       5       9  0.195312
+      matched 10000      D        1196        1199            15       6       9  0.146484
+      matched 10000      R        1771        1770             3       2       1 -0.048828
+      matched 10000      S         434         438             6       1       5  0.195312
+      matched  3000      D        1212        1219            25       9      16  0.341797
+      matched  3000      R        1775        1772             3       3       0 -0.146484
+      matched  3000      S         444         451            11       2       9  0.341797
+      matched 30000      D        1184        1184            14       7       7  0.000000
+      matched 30000      R        1767        1769             2       0       2  0.097656
+      matched 30000      S         429         431             6       2       4  0.097656

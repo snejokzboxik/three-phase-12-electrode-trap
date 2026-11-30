@@ -1,0 +1,286 @@
+{
+  "archive_sha256": "a276471c5acdbdb7b8b7de3e18905f7b083c342858924ce2dfc33e89c3b5c726",
+  "verified_members": 41,
+  "archive_files": 42,
+  "starts_shape": [
+    2048,
+    4
+  ],
+  "binary_csv_exact": true,
+  "original_sobol_coordinate_order": [
+    "x/R",
+    "y/R",
+    "vx/(R*Omega)",
+    "vy/(R*Omega)"
+  ],
+  "original_generator_max_coordinate_difference": [
+    1.1102230246251565e-16,
+    1.1102230246251565e-16,
+    3.469446951953614e-18,
+    3.469446951953614e-18
+  ],
+  "same_order": true,
+  "bitwise_equal_to_original": false,
+  "reconstructed_coefficient_comparison": {
+    "R_cos": {
+      "max_coefficient_difference": 9.332135064710201e-11,
+      "difference_L1": 2.5660842470870656e-10
+    },
+    "R_sin": {
+      "max_coefficient_difference": 9.320194616080357e-11,
+      "difference_L1": 2.6495684024330144e-10
+    },
+    "D_sin": {
+      "max_coefficient_difference": 1.748529376843777e-10,
+      "difference_L1": 2.9423687004342763e-10
+    }
+  },
+  "counts": [
+    {
+      "normalization": "equal",
+      "horizon_RF": 1000,
+      "scheme": "R",
+      "retained": 1776,
+      "total": 2048,
+      "unresolved": 0
+    },
+    {
+      "normalization": "equal",
+      "horizon_RF": 1000,
+      "scheme": "S",
+      "retained": 288,
+      "total": 2048,
+      "unresolved": 0
+    },
+    {
+      "normalization": "equal",
+      "horizon_RF": 1000,
+      "scheme": "D",
+      "retained": 1772,
+      "total": 2048,
+      "unresolved": 0
+    },
+    {
+      "normalization": "equal",
+      "horizon_RF": 3000,
+      "scheme": "R",
+      "retained": 1775,
+      "total": 2048,
+      "unresolved": 0
+    },
+    {
+      "normalization": "equal",
+      "horizon_RF": 3000,
+      "scheme": "S",
+      "retained": 264,
+      "total": 2048,
+      "unresolved": 0
+    },
+    {
+      "normalization": "equal",
+      "horizon_RF": 3000,
+      "scheme": "D",
+      "retained": 1770,
+      "total": 2048,
+      "unresolved": 0
+    },
+    {
+      "normalization": "equal",
+      "horizon_RF": 10000,
+      "scheme": "R",
+      "retained": 1771,
+      "total": 2048,
+      "unresolved": 0
+    },
+    {
+      "normalization": "equal",
+      "horizon_RF": 10000,
+      "scheme": "S",
+      "retained": 254,
+      "total": 2048,
+      "unresolved": 0
+    },
+    {
+      "normalization": "equal",
+      "horizon_RF": 10000,
+      "scheme": "D",
+      "retained": 1764,
+      "total": 2048,
+      "unresolved": 0
+    },
+    {
+      "normalization": "equal",
+      "horizon_RF": 30000,
+      "scheme": "R",
+      "retained": 1767,
+      "total": 2048,
+      "unresolved": 0
+    },
+    {
+      "normalization": "equal",
+      "horizon_RF": 30000,
+      "scheme": "S",
+      "retained": 247,
+      "total": 2048,
+      "unresolved": 0
+    },
+    {
+      "normalization": "equal",
+      "horizon_RF": 30000,
+      "scheme": "D",
+      "retained": 1757,
+      "total": 2048,
+      "unresolved": 0
+    },
+    {
+      "normalization": "equal",
+      "horizon_RF": 100000,
+      "scheme": "R",
+      "retained": 1766,
+      "total": 2048,
+      "unresolved": 0
+    },
+    {
+      "normalization": "equal",
+      "horizon_RF": 100000,
+      "scheme": "S",
+      "retained": 243,
+      "total": 2048,
+      "unresolved": 0
+    },
+    {
+      "normalization": "equal",
+      "horizon_RF": 100000,
+      "scheme": "D",
+      "retained": 1747,
+      "total": 2048,
+      "unresolved": 0
+    },
+    {
+      "normalization": "matched",
+      "horizon_RF": 1000,
+      "scheme": "R",
+      "retained": 1776,
+      "total": 2048,
+      "unresolved": 0
+    },
+    {
+      "normalization": "matched",
+      "horizon_RF": 1000,
+      "scheme": "S",
+      "retained": 468,
+      "total": 2048,
+      "unresolved": 0
+    },
+    {
+      "normalization": "matched",
+      "horizon_RF": 1000,
+      "scheme": "D",
+      "retained": 1239,
+      "total": 2048,
+      "unresolved": 0
+    },
+    {
+      "normalization": "matched",
+      "horizon_RF": 3000,
+      "scheme": "R",
+      "retained": 1775,
+      "total": 2048,
+      "unresolved": 0
+    },
+    {
+      "normalization": "matched",
+      "horizon_RF": 3000,
+      "scheme": "S",
+      "retained": 444,
+      "total": 2048,
+      "unresolved": 0
+    },
+    {
+      "normalization": "matched",
+      "horizon_RF": 3000,
+      "scheme": "D",
+      "retained": 1212,
+      "total": 2048,
+      "unresolved": 0
+    },
+    {
+      "normalization": "matched",
+      "horizon_RF": 10000,
+      "scheme": "R",
+      "retained": 1771,
+      "total": 2048,
+      "unresolved": 0
+    },
+    {
+      "normalization": "matched",
+      "horizon_RF": 10000,
+      "scheme": "S",
+      "retained": 434,
+      "total": 2048,
+      "unresolved": 0
+    },
+    {
+      "normalization": "matched",
+      "horizon_RF": 10000,
+      "scheme": "D",
+      "retained": 1196,
+      "total": 2048,
+      "unresolved": 0
+    },
+    {
+      "normalization": "matched",
+      "horizon_RF": 30000,
+      "scheme": "R",
+      "retained": 1767,
+      "total": 2048,
+      "unresolved": 0
+    },
+    {
+      "normalization": "matched",
+      "horizon_RF": 30000,
+      "scheme": "S",
+      "retained": 429,
+      "total": 2048,
+      "unresolved": 0
+    },
+    {
+      "normalization": "matched",
+      "horizon_RF": 30000,
+      "scheme": "D",
+      "retained": 1184,
+      "total": 2048,
+      "unresolved": 0
+    },
+    {
+      "normalization": "matched",
+      "horizon_RF": 100000,
+      "scheme": "R",
+      "retained": 1766,
+      "total": 2048,
+      "unresolved": 0
+    },
+    {
+      "normalization": "matched",
+      "horizon_RF": 100000,
+      "scheme": "S",
+      "retained": 424,
+      "total": 2048,
+      "unresolved": 0
+    },
+    {
+      "normalization": "matched",
+      "horizon_RF": 100000,
+      "scheme": "D",
+      "retained": 1171,
+      "total": 2048,
+      "unresolved": 0
+    }
+  ],
+  "dependencies": {
+    "python": "3.14.3",
+    "numpy": "2.4.3",
+    "scipy": "1.18.1"
+  },
+  "original_generator_sha256": "e5f3d043724c97f3b992e172b223c06db06b00ac56b2ffbd56814935a9f1b18a"
+}

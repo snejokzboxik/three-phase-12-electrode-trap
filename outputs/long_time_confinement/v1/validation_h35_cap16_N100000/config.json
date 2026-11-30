@@ -1,0 +1,33 @@
+{
+  "study": "validation",
+  "horizon_RF": 100000.0,
+  "max_step_RF": 0.0625,
+  "rtol": 2e-10,
+  "atol": 2e-12,
+  "mesh": 35,
+  "njobs": 64,
+  "start_sha256": "9f59ceb2b8b841ddebff84f4d28dd12067ee53179785ab22bf0e3b1f5e8f5ca3",
+  "models": {
+    "R": {
+      "coupling": 0.009546882869371316,
+      "voltage_V": 250.0,
+      "field_sha256": "749a3c2d7370bb1486541b6408597a1f0951cb6f4b17e8f5a107d35bdfbc214e"
+    },
+    "S": {
+      "coupling": 0.013501331232252285,
+      "voltage_V": 353.5533905932738,
+      "field_sha256": "713a394faf48617bb33fbe1aa9b0b384bbd9f283c72b76854cf26f3fccc9adb3"
+    },
+    "D": {
+      "coupling": 0.02885618776430554,
+      "voltage_V": 755.6442285702251,
+      "field_sha256": "dd2bcf1feee29842adf2dd960b7a9e157d9a417a0cbb16529a186be5449b88c4"
+    }
+  },
+  "python": "3.14.3",
+  "numpy": "2.4.3",
+  "scipy": "1.18.1",
+  "dll_sha256": "68420354279d0e83e4cbda1dd750bae04ef982994038a16c1ef331820a3d7b81",
+  "source_sha256": "2484b8a3d60d6622f70fab9b1974385a5030af36f1292c15f502eab6b8fb0088",
+  "workers": 2
+}

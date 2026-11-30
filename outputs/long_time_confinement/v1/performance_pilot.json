@@ -1,0 +1,74 @@
+[
+  {
+    "scheme": "R",
+    "id": 1,
+    "role": "survivor",
+    "horizon_RF": 1000,
+    "status": "retained",
+    "reached_RF": 999.9999999999999,
+    "escape_RF": null,
+    "seconds": 0.1682239000001573,
+    "steps": 64001,
+    "hidden_exit": false
+  },
+  {
+    "scheme": "R",
+    "id": 2027,
+    "role": "late",
+    "horizon_RF": 1000,
+    "status": "escaped",
+    "reached_RF": 371.1948617526561,
+    "escape_RF": 371.1948617526561,
+    "seconds": 0.06215440000050876,
+    "steps": 23769,
+    "hidden_exit": false
+  },
+  {
+    "scheme": "S",
+    "id": 14,
+    "role": "survivor",
+    "horizon_RF": 1000,
+    "status": "retained",
+    "reached_RF": 999.9999999999999,
+    "escape_RF": null,
+    "seconds": 0.1663287000010314,
+    "steps": 64001,
+    "hidden_exit": false
+  },
+  {
+    "scheme": "S",
+    "id": 318,
+    "role": "late",
+    "horizon_RF": 1000,
+    "status": "escaped",
+    "reached_RF": 450.554674892447,
+    "escape_RF": 450.554674892447,
+    "seconds": 0.07459600000038336,
+    "steps": 28840,
+    "hidden_exit": false
+  },
+  {
+    "scheme": "D",
+    "id": 1,
+    "role": "survivor",
+    "horizon_RF": 1000,
+    "status": "retained",
+    "reached_RF": 999.9999999999999,
+    "escape_RF": null,
+    "seconds": 0.1722313000009308,
+    "steps": 64001,
+    "hidden_exit": false
+  },
+  {
+    "scheme": "D",
+    "id": 1465,
+    "role": "late",
+    "horizon_RF": 1000,
+    "status": "retained",
+    "reached_RF": 999.9999999999999,
+    "escape_RF": null,
+    "seconds": 0.1674180999998498,
+    "steps": 64001,
+    "hidden_exit": false
+  }
+]

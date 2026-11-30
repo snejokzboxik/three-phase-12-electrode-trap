@@ -4,3 +4,6 @@
 * -text
 # A preserved CRLF line ending is not trailing source whitespace.
 * whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+# Imported archive bytes are authenticated by SHA256SUMS; preserve even
+# cosmetic source whitespace instead of modifying the original evidence.
+outputs/long_time_confinement/v1/source_archive/** -whitespace

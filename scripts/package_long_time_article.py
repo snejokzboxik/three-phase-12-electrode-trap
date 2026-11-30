@@ -22,6 +22,8 @@ def main():
     datadir=PACKAGE/'data';datadir.mkdir(exist_ok=True)
     for name in ['survival.csv','paired_contrasts.csv','late_losses.csv','ablation.csv','ablation_paired.csv','within_scheme_interventions.csv','ablation_exit_angles.csv','archive_vs_DOP853.csv','long_validation.csv','tail_fits.csv','coupling.csv','analytic_check.json']:
         shutil.copy2(ROOT/'outputs/long_time_confinement/v1/analysis'/name,datadir/name)
+    for name in ['control_audit.json','R_curve_comparison.csv','D_voltage_endpoints.csv']:
+        shutil.copy2(ROOT/'outputs/long_time_confinement/v1/review_controls'/name,datadir/name)
     for path in [PACKAGE/'main.tex',PACKAGE/'supplementary.tex']:
         text=path.read_text(encoding='utf-8')
         for pattern,extension in [(r'\\input\{([^}]+)\}','.tex'),(r'\\includegraphics(?:\[[^]]*\])?\{([^}]+)\}',''),(r'\\bibliography\{([^}]+)\}','.bib')]:

@@ -113,6 +113,7 @@ def raw_archive():
     # Core results, configs, code and numerical tables; no circular self hash.
     include=[p for p in BASE.rglob('*') if p.is_file() and 'trajectories' not in p.parts and 'checkpoints' not in p.parts and p.name not in ['MANIFEST_SHA256.json','run.lock'] and p.suffix not in ['.tmp']]
     include += [p for p in (ROOT/'scripts').glob('*long_time*.py')]
+    include += [ROOT/'scripts/review_confinement_controls.py']
     include += [ROOT/'src/three_phase_trap/native/dop853_n48.cpp',ROOT/'outputs/article_control_study/v6/build/dop853_table.h']
     values={p.relative_to(ROOT).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in include}
     (BASE/'MANIFEST_SHA256.json').write_text(json.dumps(values,indent=2,sort_keys=True)+'\n')

@@ -22,9 +22,34 @@ All 41 entries in its \texttt{SHA256SUMS.txt} agree with extracted bytes; ZIP CR
 
 The archive includes only symmetry-allowed coefficients. Comparing its hard-coded arrays with the complete JSON reconstruction gives maximum omitted/residual coefficient differences of $9.33\times10^{-11}$, $9.32\times10^{-11}$ and $1.75\times10^{-10}$ for R cosine, R sine and D sine, respectively. These small field differences do not guarantee identical long-time trajectories. The new primary production uses all complex coefficients through order 48. Precise matched S/D voltages differ from the archive's rounded literals only at the last displayed digits.
 
-The archive uses fourth-order Yoshida drift--kick composition with fixed steps and an endpoint aperture test. Its 32/64-step comparison reaches 30000 RF only for the matched protocol. Survivor states are available for continuation, but an escaped SIMD state is zeroed; it is not a measured exit location. New first-exit angle figures instead use continuous-event final states. Duplicate R records under two voltage labels are not independent replicates.
+The archive uses fourth-order Yoshida drift--kick composition with fixed steps and an endpoint aperture test. Its 32/64-step comparison reaches 30000 RF only for the matched protocol. Survivor states are available for continuation, but an escaped SIMD state is zeroed; it is not a measured exit location. New first-exit angle figures instead use continuous-event final states. R records under the equal/matched labels within this archive are identical and not independent replicates. The new DOP853 R records are a separate integration on the same initial conditions.
 
 Reused primary acceptance, phase and FEM controls are under \path{outputs/article_control_study/v6}. Earlier V6/V7 angular sections and V10 native-P4 mechanism tests are supporting history, not independent global acceptance ensembles. V11 zero-velocity XY maps are not substituted for the four-dimensional launch measure. The present Supplementary contains only evidence relevant to the R/S/D confinement question.
+
+\subsection{Curve provenance and the dodecapole voltage reference}
+The Fig.~4(a) R curve is checked against the new \path{individual_outcomes/matched_h50_cap16_N100000.csv}; panel (b) is checked against the original \path{source_archive/equal_simd_s32_n2048_N*.csv}. The audit script \path{scripts/review_confinement_controls.py} checks every horizon, records source-file SHA-256 values and compares survivor IDs. Its outputs are in \path{outputs/long_time_confinement/v1/review_controls/}.
+
+\begin{table}[htbp]\centering
+\caption{R curve-source audit. Counts refer to the same 2048 physical starts; ``different'' counts IDs with discordant binary outcomes.}
+\begin{tabular}{rrrrr}\toprule
+$N$ (RF)&DOP853&Equal archive&Shared survivors&Different\\\midrule
+1000&1775&1776&1774&3\\
+3000&1773&1775&1773&2\\
+10000&1772&1771&1771&1\\
+30000&1770&1767&1767&3\\
+100000&1766&1766&1764&4\\\bottomrule
+\end{tabular}\end{table}
+
+At $10^5$ RF, IDs 1097 and 1882 survive only in DOP853, while 313 and 1610 survive only in Yoshida-32. Equal final counts therefore do not imply identical trajectories. The conditional late losses are $(1775-1766)/1775=9/1775$ and $(1776-1766)/1776=10/1776$, exactly as plotted. By contrast, the archive equal/matched R rows are identical at every recorded horizon. These statements concern two different comparisons.
+
+For D, the comparison 1747 versus 1171 survivors at 250 versus 755.6575063 V uses the same Yoshida-32 method, 2048 starts and $10^5$ horizon. The paired voltage difference is $-28.125$ pp (95\% scramble-$t$ interval $[-29.799,-26.451]$ pp). The value 1170 in the new DOP853 table is a different numerical evaluation and is not mixed into this voltage contrast.
+
+At zero RF voltage the exact dimensionless ballistic exit time is
+\[
+N_{\rm exit}=\frac{-\boldsymbol\rho_0\cdot\mathbf v_0+
+\sqrt{(\boldsymbol\rho_0\cdot\mathbf v_0)^2+|\mathbf v_0|^2(1-|\boldsymbol\rho_0|^2)}}{2\pi|\mathbf v_0|^2},
+\]
+where $\mathbf v_0=d\boldsymbol\rho/d\tau$ and the aperture radius is one. All sampled velocities are nonzero. The maximum is 474.66244 RF, so zero-drive survival is 0/2048 at $10^5$ RF. The three empirical voltage endpoints are thus 0, 1747 and 1171 survivors at 0, 250 and 755.6575063 V. This establishes nonmonotonicity for this sampled response across those endpoints, without locating a positive-voltage optimum or identifying the physical cause of the high-voltage decline. The archive's numerical qualifications still apply.
 
 \section{Integration, continuation and independent controls}
 The dimensionless state is $(\rho_x,\rho_y,d\rho_x/d\tau,d\rho_y/d\tau)$ with $\tau=\Omega t$. DOP853 uses relative tolerance $2\times10^{-10}$ and absolute tolerance $2\times10^{-12}$, maximum step $1/16$ RF and full complex N48 coefficients. The numerical tableau and compiled source are preserved in the repository. The primary runner records the DLL, field, source and initial-state hashes in its frozen configuration. Python, NumPy and SciPy versions are 3.14.3, 2.4.3 and 1.18.1. The C++ backend uses double precision without fast-math. A platform-specific DLL is reproducible from its retained source and numerical tableau; it is not a portable scientific-data dependency.
@@ -90,10 +115,5 @@ Amplitudes and plateaus are nonnegative; decay rates and exponents are strictly 
 \input{tables/tail_fits.tex}
 
 The electronic table includes both archive protocols, all windows and all four models, with optimizer termination flags and evaluation counts. Fits that reach the evaluation limit are candidate curves rather than established least-squares optima; they remain visible in the electronic data. Delete-one parameter ranges are sensitivity summaries, \emph{not confidence intervals}. Correlation between horizons is preserved by resampling/deleting whole scrambles; no ordinary-regression CI or information-criterion claim is made from five points. A fully specified individual-time survival likelihood would require assumptions about the escape process that are not established here, so none is introduced merely to produce an asymptotic number.
-
-\section{Budget, omitted extensions and scope}
-The initial pilot measured approximately 0.04--0.05 s per 1000 RF for predetermined surviving starts at cap16, compared with about 0.17 s at cap64. The full matched 2048-state calculation and targeted controls were preferred to increasing the ensemble to 8192--16384 before resolving rare-event numerical sensitivity. Checkpointing makes the production resumable. The final wall times and exact job counts are recorded in each completed-run JSON and in the results report.
-
-No million-period extension, global chaos classification or new FEM geometry atlas was required for the stated finite-horizon conclusions. Unrelated historical studies remain separately available in the repository and do not form part of this Supplementary.
 
 \end{document}

@@ -68,14 +68,20 @@ def fig3():
     aa[2].set(xlabel='First-exit angle (degrees)',ylabel='Fraction of S exits / bin',xticks=[0,90,180,270,360]);aa[2].legend(frameon=False);label(aa[2],'c');save(fig,'fig3_ensemble_ablation')
 
 def fig4():
+    from review_confinement_controls import audit
+    provenance=audit(verbose=False)
     rr=read('survival.csv');late=read('late_losses.csv');fig,aa=plt.subplots(1,3,figsize=(7.15,2.5),layout='constrained')
-    for ax,ds,title in [(aa[0],'DOP853_matched','Matched intensity'),(aa[1],'archive_equal','Equal 250 V (archive)')]:
+    for ax,ds,title in [(aa[0],'DOP853_matched','R/S matched; D local'),(aa[1],'archive_equal','Equal 250 V (archive)')]:
         for s in 'RSD':
             g=[r for r in rr if r['dataset']==ds and r['scheme']==s];N=np.array([int(r['N_RF']) for r in g]);y=np.array([float(r['mean']) for r in g])*100;lo=np.array([float(r['ci_low']) for r in g])*100;hi=np.array([float(r['ci_high']) for r in g])*100
+            if s=='R':
+                key='DOP853_R_retained' if ds=='DOP853_matched' else 'equal_archive_R_retained'
+                assert [int(r['retained']) for r in g]==[r[key] for r in provenance['R_curve_comparison']]
             ax.errorbar(N,y,yerr=[y-lo,hi-y],fmt='o',ms=3,color=COL[s],label=s,capsize=2)
             # Lines are only guides across measured nested horizons.
             ax.plot(N,y,ls=':' if ds.startswith('archive') else '-',lw=.7,color=COL[s])
         ax.set(xscale='log',xlabel='Horizon N (RF periods)',ylabel='Survival S(N) (%)',ylim=(0,100));ax.set_title(title,fontsize=9,pad=14);ax.legend(frameon=False,ncol=3,loc='lower left');ax.grid(alpha=.15)
+        ax.text(.5,.71,'D: 755.66 V' if ds=='DOP853_matched' else 'D: 250 V',transform=ax.transAxes,color=COL['D'],ha='center',fontsize=8)
     label(aa[0],'a');label(aa[1],'b')
     for j,ds in enumerate(['DOP853_matched','archive_equal']):
         g=[next(r for r in late if r['dataset']==ds and r['scheme']==s) for s in 'RSD'];y=np.array([float(r['conditional_loss']) for r in g])*100;lo=np.array([float(r['ci_low']) for r in g])*100;hi=np.array([float(r['ci_high']) for r in g])*100

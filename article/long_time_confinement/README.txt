@@ -54,6 +54,11 @@ missing frozen binary after a clone. Numeric-data/figure/LaTeX reproduction
 does not require reintegrating any trajectory.
 
 Scientific limitations to retain when editing:
+- D at 755.66 V is a local-intensity reference, not an optimized dodecapole.
+- The archive D voltage contrast uses 1747 vs 1171 survivors (one backend).
+- Figure 4a R is new DOP853; Figure 4b R is equal-voltage Yoshida-32.
+  Both end at 1766, but four final fates differ; late losses are 9/1775 vs 10/1776.
+  See scripts/review_confinement_controls.py and the review_controls/ outputs.
 - Long-time primary estimates describe the specified complete N48 field model.
 - Rare boundary outcomes can change between N48 and native P4 and between meshes.
 - Equal-250-V survival remains a qualified Yoshida-32 archival control.

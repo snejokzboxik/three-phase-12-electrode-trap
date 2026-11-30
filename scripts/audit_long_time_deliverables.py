@@ -28,7 +28,12 @@ def main():
     assert all(not r['preview'] and not r['overfull_boxes'] and not r['undefined_references'] for r in build)
     package=json.loads((ROOT/'output/article/long_time_confinement_package_audit.json').read_text())
     assert package['isolated_compile_passed']
-    result=dict(passed=True,survival_cells_independently_counted=checked,primary_individual_records=len(rows),bibliography_DOIs_checked=len(cited),reference_registry_records=len(known),source_manifest_files=len(files),raw_checkpoint_files=raw_files,main_pages=build[0]['pages'],supplementary_pages=build[1]['pages'],portable_package_compile=True)
+    from review_confinement_controls import audit
+    controls=audit(verbose=False)
+    assert controls['R_curve_comparison'][-1]['discordant']==4
+    assert controls['R_late_losses']['DOP853']==dict(at_1000=1775,lost=9)
+    assert controls['R_late_losses']['archive']==dict(at_1000=1776,lost=10)
+    result=dict(passed=True,survival_cells_independently_counted=checked,primary_individual_records=len(rows),bibliography_DOIs_checked=len(cited),reference_registry_records=len(known),source_manifest_files=len(files),raw_checkpoint_files=raw_files,main_pages=build[0]['pages'],supplementary_pages=build[1]['pages'],portable_package_compile=True,R_curve_provenance_checked=True,R_final_fate_disagreements=4,D_voltage_endpoints_checked=True)
     (ROOT/'output/long_time_review/final_audit.json').write_text(json.dumps(result,indent=2)+'\n');print(json.dumps(result),flush=True)
 
 if __name__=='__main__':main()

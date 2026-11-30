@@ -1,0 +1,121 @@
+{
+  "R_source_sha256": {
+    "outputs/long_time_confinement/v1/individual_outcomes/matched_h50_cap16_N100000.csv": "4371842cc991131f36707e5df358d62a5a954c0875f00c9cdb23a72b141195d4",
+    "outputs/long_time_confinement/v1/source_archive/equal_simd_s32_n2048_N1000.csv": "a373e881cf782569cd94e0647d3892cd1c8b6d97e95bbc6def927ed216264d84",
+    "outputs/long_time_confinement/v1/source_archive/matched_simd_s32_n2048_N1000.csv": "c7a6ef1c51b07cb9c6e253b85f87579ea1cc01eb0d5b326d44228ed27baa48de",
+    "outputs/long_time_confinement/v1/source_archive/equal_simd_s32_n2048_N3000.csv": "fcc5d0803fb0105e9f1119b8b8c252d3a55d4aeb41b71683bddf37785121506b",
+    "outputs/long_time_confinement/v1/source_archive/matched_simd_s32_n2048_N3000.csv": "cf2641d71eaaa8f8e59cb534a85a9ddc105d212b1ce4bdae6a50d653a4ea8c4b",
+    "outputs/long_time_confinement/v1/source_archive/equal_simd_s32_n2048_N10000.csv": "9e21d8cb38d9ccd06f2bf6e4fc982db866100e9915ea90b6de1b0765212ee5a9",
+    "outputs/long_time_confinement/v1/source_archive/matched_simd_s32_n2048_N10000.csv": "07b1b7ea1553926581fa42eabe66b1d934e7ac86c48a90f36a6610f7698be6f9",
+    "outputs/long_time_confinement/v1/source_archive/equal_simd_s32_n2048_N30000.csv": "f8c5b027cd9113ac20f0ab5447dbc5511127b0690c7217f117683b1beb91f898",
+    "outputs/long_time_confinement/v1/source_archive/matched_simd_s32_n2048_N30000.csv": "71cd15538e12ce35a30534a85af402e0ebe432ff5855ffdc8d2c8afd57ffbcb5",
+    "outputs/long_time_confinement/v1/source_archive/equal_simd_s32_n2048_N100000.csv": "2097b0a956fdd103f26331c88308bebcecfdd6576191bc3e248537799a146398",
+    "outputs/long_time_confinement/v1/source_archive/matched_simd_s32_n2048_N100000.csv": "63e5fdd484e57d21ff6c50232391e59fcc18e141a67667c18eee4241f0d04244"
+  },
+  "R_curve_comparison": [
+    {
+      "N_RF": 1000,
+      "DOP853_R_retained": 1775,
+      "equal_archive_R_retained": 1776,
+      "common_survivors": 1774,
+      "DOP853_only_ids": [
+        500
+      ],
+      "archive_only_ids": [
+        1404,
+        2027
+      ],
+      "discordant": 3
+    },
+    {
+      "N_RF": 3000,
+      "DOP853_R_retained": 1773,
+      "equal_archive_R_retained": 1775,
+      "common_survivors": 1773,
+      "DOP853_only_ids": [],
+      "archive_only_ids": [
+        108,
+        1404
+      ],
+      "discordant": 2
+    },
+    {
+      "N_RF": 10000,
+      "DOP853_R_retained": 1772,
+      "equal_archive_R_retained": 1771,
+      "common_survivors": 1771,
+      "DOP853_only_ids": [
+        1097
+      ],
+      "archive_only_ids": [],
+      "discordant": 1
+    },
+    {
+      "N_RF": 30000,
+      "DOP853_R_retained": 1770,
+      "equal_archive_R_retained": 1767,
+      "common_survivors": 1767,
+      "DOP853_only_ids": [
+        1097,
+        1249,
+        1882
+      ],
+      "archive_only_ids": [],
+      "discordant": 3
+    },
+    {
+      "N_RF": 100000,
+      "DOP853_R_retained": 1766,
+      "equal_archive_R_retained": 1766,
+      "common_survivors": 1764,
+      "DOP853_only_ids": [
+        1097,
+        1882
+      ],
+      "archive_only_ids": [
+        313,
+        1610
+      ],
+      "discordant": 4
+    }
+  ],
+  "archive_equal_and_matched_R_records_identical": true,
+  "fig4a_R_source": "DOP853_matched in analysis/survival.csv, checked against individual_outcomes/matched_h50_cap16_N100000.csv",
+  "fig4b_R_source": "archive_equal in analysis/survival.csv, checked against equal_simd_s32_n2048_N*.csv",
+  "final_R_count_agreement_is_not_identity": true,
+  "R_late_losses": {
+    "DOP853": {
+      "at_1000": 1775,
+      "lost": 9
+    },
+    "archive": {
+      "at_1000": 1776,
+      "lost": 10
+    }
+  },
+  "D_archive_755_minus_250": {
+    "difference_pp": -28.125,
+    "ci95_pp": [
+      -29.799314630042545,
+      -26.450685369957455
+    ],
+    "replicate_differences": [
+      -0.31640625,
+      -0.296875,
+      -0.27734375,
+      -0.29296875,
+      -0.26171875,
+      -0.265625,
+      -0.2578125,
+      -0.28125
+    ]
+  },
+  "D_zero_drive": {
+    "method": "exact ballistic, same 2048 imported instantaneous starts",
+    "retained_at_100000": 0,
+    "max_exit_RF": 474.66244045496103,
+    "max_aperture_equation_error": 6.661338147750939e-16,
+    "starts_sha256": "7e1594324e7500367accffe77cfcae97f6d120d2c3b83c3fe3df7e359fda084e"
+  },
+  "D_claim_scope": "Nonmonotone empirical response on 0,250,755.6575063 V endpoints at 100000 RF. No positive-voltage optimum, resonant mechanism, or universal overdrive threshold established."
+}

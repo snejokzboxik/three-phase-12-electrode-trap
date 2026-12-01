@@ -1,0 +1,21 @@
+{
+  "counts": {
+    "scan": 310272,
+    "fixed_step_controls": 49152,
+    "dop_controls": 18432,
+    "dop_ablation_extra": 6144,
+    "cutoff": 16384,
+    "new_scrambles": 6144,
+    "total": 406528
+  },
+  "all_numerical_errors": 0,
+  "map_min_delta_pp": 8.984375,
+  "map_max_delta_pp": 65.91796875,
+  "pointwise_lower_positive": 80,
+  "map_cells": 80,
+  "max_dop_temporal_delta_pp": 0.5859375,
+  "max_dop_spatial_delta_pp": 0.5859375,
+  "max_cutoff_delta_pp": 0.1953125,
+  "min_M3_agreement": 0.9677734375,
+  "max_M3_agreement": 0.9970703125
+}

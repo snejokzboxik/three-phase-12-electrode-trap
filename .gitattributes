@@ -7,3 +7,6 @@
 # Imported archive bytes are authenticated by SHA256SUMS; preserve even
 # cosmetic source whitespace instead of modifying the original evidence.
 outputs/long_time_confinement/v1/source_archive/** -whitespace
+outputs/geometry_mechanism/geometry_mechanism_v2/** -whitespace
+outputs/geometry_mechanism/geometry_v3/** -whitespace
+outputs/geometry_mechanism/TZ_12_electrode_geometry_mechanism_v2.md -whitespace

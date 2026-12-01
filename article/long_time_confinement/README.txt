@@ -1,5 +1,14 @@
 Focused manuscript: long-time confinement in one twelve-electrode RF geometry
 
+Additional calculations integrated on 2026-12-01:
+  docs/GEOMETRY_MECHANISM_RESULTS_RU.md (results, scope and limitations)
+  outputs/geometry_mechanism/README_RU.md (V2/V3 data, code and figures)
+These supplied archives extend the micromotion/geometry mechanism and add
+parameter maps and equal-voltage controls at 1000 RF. They are separate from
+the long-time production ensemble below. The LaTeX/PDF/Overleaf packages have
+not been revised to incorporate them. Verify the import from repository root:
+  python -X utf8 -B scripts/verify_geometry_mechanism_data.py
+
 The old PaperOrchestra manuscript and its unrelated studies are preserved.
 This package was prepared directly with Codex; no PaperOrchestra model/API
 generation was used for the revision. The existing Python venv is used only

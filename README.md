@@ -1,5 +1,12 @@
 # Three-phase 12-electrode trap
 
+**Дополнительные расчёты геометрии и механизма удержания, V2–V3 (01.12.2026):**
+[что выполнено, результаты и ограничения](docs/GEOMETRY_MECHANISM_RESULTS_RU.md) ·
+[данные, код, рисунки и проверка целостности](outputs/geometry_mechanism/README_RU.md).
+Включены M2/M3, скан 17 радиусов электродов, DOP853-контроли, карта параметров
+и равнопиковое сравнение R/S/D; новые серии V3 содержат 406 528 исходов при 1000 RF.
+Материалы дополняют [статью о длительном удержании](article/long_time_confinement/README.txt).
+
 **Рабочая рукопись:** [текст и сборка](paper_orchestra/manuscript/README_RU.md) · [отчёт научной и визуальной проверки](docs/ARTICLE_MANUSCRIPT_REVIEW_RU.md).
 
 **Статья и управление:** [рабочий план исследования](docs/ARTICLE_RESEARCH_PLAN_RU.md) ·

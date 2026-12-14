@@ -1,0 +1,585 @@
+\documentclass[aps,pra,reprint,amsmath,amssymb,longbibliography]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx,booktabs,bm,microtype}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\newcommand{\Rea}{\operatorname{Re}}
+\newcommand{\RF}{\mathrm{RF}}
+\newtheorem{proposition}{Proposition}
+\input{numbers.tex}
+\begin{document}
+\title{Counter-rotating multipoles: averaged aperture acceptance and its radio-frequency limits}
+\author{}
+\date{5 December 2026}
+\begin{abstract}
+Two spatial multipoles driven with opposite rotations produce a central
+potential in the leading high-frequency approximation. We derive an explicit
+aperture criterion that retains angular momentum, and integrate it over a
+prescribed distribution of oscillation-centre positions and velocities.
+Adding a higher opposite mode enlarges the blocked set at fixed leading
+amplitude and centre state, with saturation of the associated probability.
+Full radio-frequency trajectories for six pairs of spatial orders test the
+relation between this result and finite-time survival. The relation has
+limits: stronger coupling can reverse a gain predicted by the averaged
+measure. A twelve-electrode octupole provides a concrete realization.
+Independent common-start replication gives an increase of \RNew\ percentage
+points, with a pointwise 95\% interval [\RNewLow,\RNewHigh], when the eighth
+harmonic is added to the rotating fourth-order field, whereas the standing
+field changes by \SNew\ points. Four-radius finite-element checks support
+the geometric harmonic trend. Domain-limited micromotion reconstruction
+and sensitive individual native-field trajectories restrict interpretation.
+The result is an explicit averaged-model acceptance calculation and a
+quantitative account of its RF applicability, rather than a universal
+stabilization principle.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+An oscillating electric field can confine a charged particle even though its
+instantaneous electrostatic potential has no local minimum. The effective
+potential of a radio-frequency (RF) trap and the conditions for using it are
+well established \cite{Paul1990,Wester2009}. In a multipole field, the effective
+potential becomes flatter near the centre as spatial order increases. This
+feature is useful for controlling ion motion, but it does not by itself
+specify the phase-space population that avoids an aperture. In particular,
+kinetic energy associated with angular motion contributes to the radial
+barrier as well as to the initial energy.
+
+The voltage pattern matters independently of the number of electrodes.
+Different assignments to the same rods can produce different leading orders
+and different higher harmonics \cite{Boerboom1995,Konenkov2010,Bugrov2023}.
+Rotation introduces another distinction. Hasegawa and Bollinger studied
+rotating RF traps and identified counter-rotating higher multipoles in
+finite-electrode realizations \cite{Hasegawa2005}. Park \emph{et al.}
+demonstrated rotating RF confinement experimentally and analyzed the reduced
+angular nonuniformity and enhanced weak-direction depth relative to a
+standing drive \cite{Park2026}. Neither the existence of rotation nor the
+cancellation of interference between temporal quadratures is a new effect
+introduced here.
+
+We ask a narrower question: for two pure opposite spatial rotations, what
+oscillation-centre states are energetically blocked from reaching a given
+aperture, and what fraction of a specified distribution do these states
+occupy? The answer requires a launch measure, not just a potential depth.
+It also requires separating a theorem about the autonomous averaged
+Hamiltonian from finite-horizon first exits in the original RF equations.
+Phase-space studies of RF traps already illustrate why these descriptions
+need not agree in all regimes \cite{Roberdel2018}.
+
+Our analytical contribution is an explicit specialization of standard
+averaging and central-force mechanics: a boundary criterion for arbitrary
+orders $n>p\geq2$, a nesting statement at fixed centre state, and an angularly
+integrated acceptance measure for independent uniform-area disks. We do not
+claim publication priority for a new general principle. We then compare this
+measure with full RF trajectories for six order pairs and identify departures
+at larger coupling. A twelve-rod realization connects the ideal model to
+independent finite-element (FEM) fields and a replicated harmonic intervention.
+The ideal centre protocol and the laboratory-state device protocol answer
+different questions; both are stated explicitly below.
+
+\section{Opposite spatial rotations and averaged barriers}
+\subsection{The quadrature identity}
+Let $z=(x+iy)/R$, $\rho=|z|$, and $\tau=\Omega t$, where $R$ is the absorbing
+aperture radius. On the charge-free aperture disk, a monochromatic harmonic
+potential can be written
+\begin{equation}
+ \Phi=U\Rea\{e^{-i\tau}F(z)+e^{i\tau}G(z)\},
+ \label{eq:FG}
+\end{equation}
+with holomorphic polynomials or convergent series $F,G$. For the real temporal
+quadratures used in the field solver,
+\begin{align}
+ \Phi/U&=\Rea\{C(z)\cos\tau+P(z)\sin\tau\},\nonumber\\
+ F&=(C+iP)/2,\quad G=(C-iP)/2.
+\end{align}
+An unimportant spatial constant can be assigned to either family. The complex
+RF amplitude is $\widetilde\Phi=U(F+\overline G)$. Since derivatives are with
+respect to dimensionless $z$,
+\begin{align}
+ |\nabla\widetilde\Phi|^2
+ &=\frac{U^2}{R^2}\left(|F'+\overline{G'}|^2+
+                            |F'-\overline{G'}|^2\right)\nonumber\\
+ &=\frac{2U^2}{R^2}\left(|F'|^2+|G'|^2\right).
+\end{align}
+The leading high-frequency energy is therefore
+\begin{align}
+ \Psi&=\frac{q^2}{4m\Omega^2}|\nabla\widetilde\Phi|^2\nonumber\\
+ &=\frac{q^2U^2}{2m\Omega^2R^2}(|F'|^2+|G'|^2)\nonumber\\
+ &=\frac{q^2U^2}{4m\Omega^2R^2}(|C'|^2+|P'|^2).
+ \label{eq:average}
+\end{align}
+This expression has units of energy. It is the usual leading RF average
+\cite{Wester2009,Roberdel2018}; its energy is not an exact invariant of RF
+motion. The charge sign drops out of $\Psi$.
+
+Interference cancels \emph{between} $F$ and $G$, but remains within each
+family. Adding a term to an initially empty family increases $\Psi$
+pointwise. Adding a term to an occupied family need not do so because
+$2\Rea(G'^*\delta G')+|\delta G'|^2$ can be negative. Thus an arbitrary
+addition of higher harmonics is not covered by the monotonicity below.
+For a general noncentral full spectrum, even a pointwise change of potential
+must be interpreted relative to the chosen reference energy and launch.
+
+\subsection{Two pure orders}
+Take potential amplitudes $A_p>0$, $A_n\geq0$ and phases $\phi_p,\phi_n$:
+\begin{align}
+ \Phi_{\rm ctr}={}&A_p\rho^p\cos(p\theta-\tau+\phi_p)\nonumber\\
+ &+A_n\rho^n\cos(n\theta+\tau+\phi_n).
+\end{align}
+Define $a=p-1$, $b=n-1$ and
+\begin{equation}
+ g=\frac{|q|pA_p}{m\Omega^2R^2},\quad
+ \beta=\frac{nA_n}{pA_p},\quad E_*=\frac{m\Omega^2R^2g^2}{2}.
+\end{equation}
+The averaged potential is central and independent of these phases:
+\begin{equation}
+ W_{\rm ctr}(\rho)=\Psi/E_*=\rho^{2a}+\beta^2\rho^{2b}.
+ \label{eq:central}
+\end{equation}
+The centre-to-aperture depth rises from $E_*$ to $E_*(1+\beta^2)$.
+The additional radial force is inward at every nonzero radius. This is a
+fixed-leading-amplitude statement with an increased amplitude budget, not a
+comparison at equal RF power or equal permitted electrode voltage.
+
+For a standing comparison, the two spatial terms share one temporal phase
+and their amplitudes are multiplied by $\sqrt2$ to match the separate
+leading averaged intensity. With spatial phase difference $\delta$,
+\begin{equation}
+ W_S=\rho^{2a}+\beta^2\rho^{2b}
+       +2\beta\rho^{a+b}\cos[(n-p)\theta+\delta].
+ \label{eq:standing}
+\end{equation}
+Its weak directions can lower the global escape barrier. Define the minimax
+from the origin to the aperture by
+\begin{equation}
+ B=\inf_{\gamma:0\to\partial D_R}\max_s
+       [\Psi(\gamma(s))-\Psi(0)].
+\end{equation}
+For Eq.~\eqref{eq:standing}, every path crosses each radius, while a fixed
+valley angle realizes the angular minimum at all radii. Hence
+\begin{equation}
+ B_S/E_*=\max_{0\leq\rho\leq1}(\rho^a-\beta\rho^b)^2
+ =\max\{(1-\beta)^2,W_b\},\label{eq:barrier}
+\end{equation}
+where the interior candidate is included only if $\beta>a/b$:
+\begin{equation}
+ \rho_b=\left(\frac{a}{b\beta}\right)^{1/(b-a)},\quad
+ W_b=\left(1-\frac ab\right)^2
+       \left(\frac{a}{b\beta}\right)^{2a/(b-a)}.
+\end{equation}
+An internal zero is a minimum, not the global barrier. The standing barrier
+is below the pure-leading value for $0<\beta<2$, equals it at $\beta=2$,
+and exceeds it for $\beta>2$. Thus rotation is not asserted to beat every
+standing field at every amplitude ratio. A fixed ray need not achieve the
+minimax of an arbitrary full FEM spectrum.
+
+\begin{figure*}[t]
+\includegraphics[width=\textwidth]{figures/fig1_theory.pdf}
+\caption{Analytical quantities in the averaged model. (a) Central potentials
+for opposite orders $(4,8)$. (b) Counter-rotating and standing global minimax
+barriers, including the standing endpoint-controlled branch above the
+interior maximum. (c) The prescribed centre-state blocked fraction at
+$\eta=1$, $\rho_i=0.9375$ for six pairs. Saturation is part of the prediction.
+These are not full RF survival probabilities.}
+\label{fig:theory}
+\end{figure*}
+
+\section{Aperture criterion and a specified launch measure}
+\subsection{Reachability in the averaged central dynamics}
+Let $r=|\mathbf X|$ be the oscillation-centre radius, with initial $r_0<R$.
+For Eq.~\eqref{eq:central}, energy $H$ and angular momentum $L$ are conserved:
+\begin{equation}
+ H=\frac m2\dot r^2+V_L(r),\qquad
+ V_L(r)=\frac{L^2}{2mr^2}+\Psi(r).
+ \label{eq:radial}
+\end{equation}
+\begin{proposition}
+For the two pure opposite orders above, an initially interior centre stays
+strictly inside the aperture for all times if $H<V_L(R)$. If $H>V_L(R)$,
+it crosses outward in finite future time. At $H=V_L(R)$, an initially interior
+trajectory reaches a regular outer turning point at $R$ in finite time,
+touching but not crossing outward.
+\end{proposition}
+\textit{Proof.} $V_L''(r)>0$ for $r>0$. For $L\ne0$, its centrifugal
+term diverges at the origin and the increasing polynomial diverges at
+infinity, giving one minimum and a connected allowed radial interval.
+If the boundary energy is exceeded, $R$ lies in that interval with positive
+outward speed. An inward launch first turns and returns. Simple turning
+points give integrable inverse-square-root singularities in the travel-time
+integral, so the passage takes finite time. For $L=0$, the increasing
+$\Psi$ gives the same conclusion; an inward trajectory passes the origin
+regularly in Cartesian coordinates. Equality makes $R$ a simple outer
+turning point with zero radial speed. An interior circular orbit lies at
+the minimum of $V_L$ and is in the strict blocked case. $\square$
+
+The useful initial-state form is
+\begin{equation}
+ \frac m2\left[v_{r,0}^2+(1-\rho_0^2)v_{\theta,0}^2\right]
+                  <\Psi(R)-\Psi(r_0).
+ \label{eq:criterion}
+\end{equation}
+In particular, discarding angular momentum would impose a different,
+unnecessarily restrictive energy test. Let
+$\mathbf u=\dot{\mathbf X}/(\Omega Rg)$ and
+\begin{equation}
+ D(\rho)=1-\rho^{2a}+\beta^2(1-\rho^{2b}).
+\end{equation}
+The dimensionless margin, including the origin without division, is
+\begin{align}
+ \mu&=\frac{V_L(R)-H}{E_*}\nonumber\\
+ &=D(|\boldsymbol\rho_0|)-|\mathbf u_0|^2
+       +(\rho_{x,0}u_{y,0}-\rho_{y,0}u_{x,0})^2.
+ \label{eq:margin}
+\end{align}
+Positive margin is strictly blocked in this averaged model. Negative margin
+means accessible, not necessarily already lost at a finite observation time.
+Our numerical classification retains $|\mu|\leq10^{-10}$ as a boundary band.
+
+At a fixed leading amplitude and the same centre state, adding an opposite
+higher pure mode increases the physical margin by
+\begin{equation}
+ \Delta[V_L(R)-H]=E_*\beta^2(1-\rho_0^{2b})>0
+ \quad(\beta>0,\ \rho_0<1).
+\end{equation}
+The blocked sets are therefore nested. Strict probability gain additionally
+requires positive measure in the added region. The same laboratory state
+does not generally represent the same centre state in two different RF
+fields, so this statement does not transfer directly to a fixed-lab ensemble.
+
+\subsection{Uniform-area disks and saturation}
+Choose positions independently uniform in area for $\rho\leq\rho_i<1$ and
+centre velocities independently uniform in area for $|\mathbf u|^2\leq\eta$.
+Here $\eta=E_{\max}/E_*$ is a launch-energy ratio, not the adiabaticity
+parameter sometimes denoted by the same symbol \cite{Wester2009}.
+For velocity direction $\alpha$ relative to the radius,
+\begin{equation}
+ P_{\rm av}=\frac{2}{\rho_i^2}\int_0^{\rho_i}\rho\,d\rho\,
+ \frac1{2\pi}\int_0^{2\pi}
+ \min\left(1,\frac{D(\rho)}{\eta(1-\rho^2\sin^2\alpha)}\right)d\alpha.
+ \label{eq:measure}
+\end{equation}
+Squared speed is uniform on $[0,\eta]$, which gives the clipped fraction
+inside this integral. The angular integral has an explicit piecewise
+primitive, reducing the calculation to a one-dimensional radial quadrature
+(Supplemental Material). The equality surface has zero measure here.
+
+For this specified measure, $P_{\rm av}$ is nondecreasing in $\beta$ and
+strictly increases until it saturates. Saturation occurs precisely when
+\begin{equation}
+ \eta\leq D(\rho_i),\qquad
+ \beta_{\rm sat}=\sqrt{\max\left(0,
+           \frac{\eta-1+\rho_i^{2a}}{1-\rho_i^{2b}}\right)}.
+\end{equation}
+At fixed $\eta$, the probability is independent of $g$, although the physical
+launch-energy scale changes as $g^2$. At $\eta=0.25$ and $\rho_i=0.9375$,
+the pure leading orders $p=4,6$ already saturate. Such cases test the
+averaging approximation and laboratory event, not strict gain in the
+analytical measure. Figure~\ref{fig:theory} separates potentials, barriers
+and probabilities because these are distinct quantities.
+
+\section{Full RF verification and its limits}
+\subsection{A common-centre design}
+The RF integrations solve the time-dependent force, not the averaged
+equations. We use $(p,n)=(2,3),(2,4),(3,6),(4,8),(4,12),(6,12)$,
+$\beta=0,0.25,0.65892,1$, $g/g_{\rm ref}=0.5,1$ and
+$\eta=0.25,1$, with $g_{\rm ref}=0.0206724218672$ and
+$\rho_i=7.5/8$. The primary horizon is 1000 RF periods, where one period is
+$2\pi$ in $\tau$. Four independent scrambled Sobol replicates contain 256
+states each \cite{Owen1997}; the same centre IDs are shared across compared
+fields. Pure leading cases with identical physics are reused across pairs,
+giving 90\,112 unique primary RF trajectories rather than counting a
+fictitious higher order at $\beta=0$.
+
+To launch a specified centre state in the RF field, write
+$\Phi/U=f(\boldsymbol\rho,\tau)$ and $\kappa=qU/(m\Omega^2R^2)$ for the
+positive test charge. The leading micromotion map is
+\begin{align}
+ \boldsymbol\rho_{\rm lab}&=\boldsymbol\rho+\boldsymbol\xi,
+ &\boldsymbol\xi&=\kappa\nabla f,\nonumber\\
+ \boldsymbol v_{\rm lab,\tau}
+ &=(I+D\boldsymbol\xi)\boldsymbol v_{\rm centre,\tau}
+       +\partial_\tau\boldsymbol\xi.
+ \label{eq:launch}
+\end{align}
+The spatial Jacobian in the velocity is retained. Inversion checks
+regularity and residuals; it does not silently replace an unresolved centre
+state with a laboratory state. Initial laboratory points on or outside the
+aperture remain in the full denominator with a separate initial-exit status.
+
+We use adaptive DOP853 \cite{Hairer1993}, relative/absolute tolerances
+$2\times10^{-10}$/$2\times10^{-12}$, and maximum step $1/16$ RF period.
+A dense first-outward-crossing search uses the unprojected particle radius;
+it can detect a crossing followed by reentry within one accepted step.
+First exits are absorbing. Numerical failures are unresolved, not physical
+losses. The force evaluator uses a bounded extension for trial stages
+outside the disk; the diagnostic event itself is not projected.
+
+\begin{figure*}[t]
+\includegraphics[width=\textwidth]{figures/fig2_general_rf.pdf}
+\caption{Gain relative to the corresponding pure leading mode for six
+counter-rotating pairs at $\eta=1$. Symbols show full RF survival after
+1000 periods for two couplings; horizontal offsets only separate symbols.
+Error bars are pointwise 95\% Student-$t$ intervals across four paired
+scramble differences. The dashed curve is the continuous averaged blocked
+measure, not a fitted RF prediction. Both launch distributions and
+micromotion change with the stated protocol. Full matrices, the saturated
+$\eta=0.25$ panel, and strong-coupling cases are supplied as data.}
+\label{fig:rf}
+\end{figure*}
+
+\subsection{Agreement does not imply a universal RF theorem}
+Figure~\ref{fig:rf} shows useful correspondence for many weak-coupling
+conditions, with order-dependent finite-RF departures. The discrete
+averaged classification agrees with the independently integrated centre
+dynamics on all tested IDs; no blocked centre exits were found. This is a
+check of the derived model. RF losses from analytically blocked states are
+a separate observable, and are not violations of its energy theorem.
+
+Across the 81 reported paired contrasts, including supplemental regimes,
+44 have positive effects at the declared sampling/control resolution,
+three have negative effects, 33 have sampling intervals including zero,
+and one positive sampling interval remains below the declared numerical
+resolution. These are pointwise classifications, not a multiple-testing
+claim or a fraction of independent physical populations. Reused baseline
+states and related contrasts must not be pooled as independent evidence.
+
+The negative cases are scientifically material. At $g/g_{\rm ref}=2$,
+$\eta=1$, adding $\beta=1$ to $(4,12)$ changes full RF retention by
+$-24.90$ percentage points, with pointwise interval
+$[-25.21,-24.59]$, while the sampled blocked measure rises by 6.54 points.
+The corresponding paired net cap-control scale is 0.293 points. The
+$(4,8)$ case at $\beta=1$ and $(4,12)$ at $\beta=0.65892$ also have negative
+effects at this coupling. These results rule out extending blocked-set
+monotonicity to unconditional finite-time RF survival. The stronger
+$g/g_{\rm ref}=4$ exploration is diagnostic rather than part of the
+primary weak-coupling grid.
+
+Numerical resolution is distinct from sampling uncertainty. Mandatory and
+supplemental temporal controls compare identical IDs with smaller steps;
+the supplemental panel has a maximum net shift of 0.293 points, despite
+individual status differences. Phase controls are indexed by absolute RF
+phase, and fixed-laboratory controls are reported separately. The
+averaged centre event and a forward reconstructed laboratory event, called
+M3 here, are not interchangeable. Even where their net fractions are
+close to RF, neither gives an exact RF invariant or a guaranteed fate for
+every initial state.
+
+\section{A twelve-electrode realization}
+\subsection{Geometry, drives and normalization}
+Twelve circular electrodes have centres on a 10 mm circle, baseline radius
+1.5 mm and a grounded outer boundary at 25 mm. The absorbing aperture is
+$R=8$ mm, inside the nearest rod surface at 8.5 mm. We consider transverse
+two-dimensional, collisionless single-particle motion, with no axial
+field, damping, space charge or electrode imperfections. The illustrative
+particle has $q=+e$, $m=100000$ u and $\Omega=2\pi\times100$ kHz.
+
+For drive R, repeated electrode classes ABC have voltages
+$U_R\sin\tau$, $U_R\sin(\tau-2\pi/3)$ and
+$U_R\sin(\tau+2\pi/3)$. Drive S keeps only the sine quadrature, with
+repeated weights $(1,-1/2,-1/2)U_S\sin\tau$.
+Both have leading order four. A separate alternating-sign drive D has
+leading order six and is retained only as a supplementary hardware
+control. ``Rotating'' denotes R's drive and leading component; the full
+reconstructed field need not rotate rigidly.
+
+Fourth-order FEM solutions are reconstructed on the charge-free disk as
+full complex $C(z),P(z)$ through order 48 (N48). Figure~\ref{fig:device}
+shows all orders, including small residual components rather than
+projecting them away. At the baseline geometry,
+$|c_4|=0.54133957$, $|c_8|=0.17834938$ in the sine quadrature, so the
+two-mode field ratio at the aperture is $\beta=2|c_8/c_4|=0.65891870$.
+The idealized scan uses the rounded design value 0.65892.
+
+\begin{figure*}[t]
+\includegraphics[width=\textwidth]{figures/fig3_device_spectrum.pdf}
+\caption{Device and complete harmonic reconstruction. (a) Baseline rods,
+R phase classes and dashed absorbing aperture; the 25 mm ground boundary
+is outside the view. S retains the repeated sine weights
+$(1,-1/2,-1/2)$; D alternates signs. (b) All field-amplitude orders 1--48
+at the aperture, $n\sqrt{|c_n|^2+|s_n|^2}$, normalized to each drive's
+leading order. Values below $10^{-16}$ are plotted at the floor; every
+coefficient remains in the trajectory model.}
+\label{fig:device}
+\end{figure*}
+
+The main R/S comparison fixes $U_R=250$ V and $U_S=250\sqrt2$ V, matching
+their leading pseudopotential intensity without equating their full
+potentials. Unlike the ideal centre scan, device positions and velocities
+are instantaneous laboratory states: independent uniform-area disks
+$r_0\leq7.5$ mm and $E_\perp\leq5$ eV, at phase zero. At other rod radii,
+the voltage is adjusted using the coarse-mesh leading coefficient to
+preserve the same leading strength; it is then held fixed in mesh controls.
+This does not compare an equal-voltage or optimized engineering budget.
+
+\subsection{Field and trajectory checks}
+The labelled mesh scales h50 and h35 use the same physical aperture and
+rod definitions. At four independently solved radii, maximum h50/h35
+changes are 0.0361\% for the leading coefficient, 0.0406\% for order eight
+and 0.0737\% for the full minimax barrier. Order-96 reconstruction changes
+the barrier by at most 0.0101\%. A full-domain P4 solution checks the
+cyclic-sector construction independently. Population RF mesh and
+cutoff/step controls have maximum net shifts of 0.293 and 0.098 percentage
+points, respectively, on the declared cohorts.
+
+These small population shifts are not proof of convergence of each
+trajectory. Native P4 diagnostics include an archived R2027 case whose
+retained/escaped status changes across tightened profiles. At h35, a
+one-ULP velocity roundtrip also changes an N48 diagnostic fate. The exact
+archived starts, physical-unit roundtrip variants and all native profiles
+are retained separately. The diagnostic IDs were selected to stress the
+model, not to estimate population disagreement. We consequently qualify
+the measured effects as results for the frozen numerical fields and
+protocols, without inferring chaos or a unique exact exit time from these
+sensitive examples.
+
+\section{Independent harmonic-intervention replication}
+For each drive we compare the leading-only field n4, the two-mode field
+n4+n8, the full N48 field and full N48 with only n8 removed (no8).
+Masks act on the complex coefficients of the actual field. Full/no8 retain
+all other residual components, and the voltage is fixed within a drive.
+These two interventions distinguish adding n8 to a pure leading field
+from removing it in an already populated spectrum.
+
+The fixed design contains 16 scrambles of 256 shared lab states per field.
+Four original scrambles are reused only after exact identity checks; the
+other twelve use independent prespecified seeds. Thus 4096 starts per
+field include 3072 independent new states, and 24\,576 new primary RF
+integrations cover eight fields. The primary replication inference uses
+the twelve new scrambles, not the combined set selected after looking at
+the exploratory result. A pointwise paired interval is computed from the
+12 scramble differences, with 11 degrees of freedom.
+
+\begin{figure*}[t]
+\includegraphics[width=\textwidth]{figures/fig4_replication.pdf}
+\caption{Independent n8 interventions at 1000 RF periods. Original four
+scrambles, independent twelve and pooled sixteen are displayed separately.
+Each interval uses paired scramble differences for the labelled cohort;
+the pooled result is descriptive and includes the exploratory starts.
+Full/no8 masks only n8 in the actual complex spectrum. Numerical field
+sensitivity is reported separately from these sampling intervals.}
+\label{fig:replication}
+\end{figure*}
+
+The new R two-minus-n4 effect is \RNew\ points
+[\RNewLow,\RNewHigh], with 195 rescued and 28 lost paired IDs.
+R full-minus-no8 is \RFullNew\ points
+[\RFullNewLow,\RFullNewHigh]. Both support a positive n8 contribution
+for the tested rotating field. For S the effects are \SNew\ points
+[\SNewLow,\SNewHigh] and \SFullNew\ points
+[\SFullNewLow,\SFullNewHigh], respectively. The sign difference agrees
+with the contrasting averaged fields but is measured directly in RF
+from a lab-state ensemble, not deduced from the centre-state theorem.
+
+The original R two-minus-n4 estimate was 7.42 points; the independent
+estimate is smaller while retaining its positive sign. Pooling all 16
+gives 5.93 points, with interval [5.10,6.77]. Figure~\ref{fig:replication}
+keeps these distinct to avoid presenting reuse as a new independent
+replication. On the declared control scrambles, maximum field-specific
+net shifts are below half a percentage point; the main positive R effects
+remain large compared with their separate empirical control scales.
+
+Full and two-mode are not declared equivalent. For the new R cohort,
+full-minus-two is \RResidual\ points
+[\RResidualLow,\RResidualHigh], a small negative difference in the
+production N48 model. Its precision does not establish an exact
+native-field difference for every trajectory. S gives \SResidual\ points
+[\SResidualLow,\SResidualHigh]; an interval containing zero is not an
+equivalence test. Even a small net difference can conceal rescued and
+lost individual IDs. These distinctions matter when assigning a
+mechanism to one higher harmonic in a real spectrum.
+
+\begin{figure*}[t]
+\includegraphics[width=\textwidth]{figures/fig5_geometry.pdf}
+\caption{Geometric validation. (a) Seventeen-radius MFS trend and four
+independent P4 FEM radii, with mesh labels distinguished. The thirteen
+other radii remain MFS only. (b) Full-field h35 minimax barriers and MFS
+barriers evaluated on the same polar connectivity grid. (c) Full-complex
+FEM RF retention at h35 for 1024 common lab starts per drive; pointwise
+four-scramble intervals. All comparisons use matched leading intensity,
+with mesh-control voltages fixed. There is no optimization claim between
+the solved radii.}
+\label{fig:geometry}
+\end{figure*}
+
+\section{Geometric dependence and interpretation}
+Independent P4 calculations at rod radii 0.3, 0.6, 1.5 and 1.9 mm test the
+relation between geometry, harmonic content and RF response. As radius
+increases, $2|c_8/c_4|$ increases, the full R minimax rises and the full S
+minimax falls at matched leading strength. The h35 R/S retained counts
+are 824/373, 829/350, 887/236 and 897/164 out of 1024, respectively.
+The paired R--S intervals remain positive at all four radii.
+
+The older method of fundamental solutions (MFS) supplies a 17-radius
+exploratory trend. Figure~\ref{fig:geometry} distinguishes those points
+from the four new FEM checks and compares barriers using the same
+connectivity definition. Agreement of this trend supports a geometric
+mechanism; it does not convert the remaining MFS radii into FEM results
+or identify an optimum rod radius. The physical voltages required to
+match leading intensity also change with geometry.
+
+The common mechanism is removal of interference between opposite pure
+families, which makes the two-mode average central and increases its
+radial barrier at fixed leading amplitude. The acceptance result adds the
+initial angular-momentum budget and a specific launch distribution.
+The RF calculations establish where this picture is useful and where
+micromotion, laboratory launch and finite-frequency effects change its
+consequences. The replicated device intervention supports one practical
+realization of the mechanism without extending the exact central theorem
+to the entire FEM spectrum.
+
+Three limits should be distinguished when using this framework. First,
+reducing $g$ at fixed $\eta$ reduces the physical launch-energy ceiling
+as $g^2$; it does not hold a laboratory energy distribution fixed.
+Second, the finite RF horizon corresponds to a slow-time interval
+$2\pi g N_{\RF}$. Taking $g$ toward zero while keeping the number of RF
+periods fixed therefore also shortens the observed averaged motion.
+The theorem describes eventual radial accessibility in the autonomous
+model, whereas a survival measurement asks whether a particular exit
+has occurred within this observation interval. A small-coupling limit
+alone does not remove that difference. Third, refining a spatial field
+representation is independent of either time scale. Coefficient and
+barrier convergence provide useful field checks, while a sensitive
+long-lived trajectory can still change its first-exit history.
+
+These distinctions also explain the uncertainty convention. Scramble
+intervals describe variation of the sampled measure for a fixed numerical
+field and protocol. Mesh, cutoff, time-step and launch-representation
+controls probe changes to that protocol. Their empirical net shifts are
+reported alongside the intervals, rather than interpreted as additional
+independent sampling observations. Resolving a large population effect
+does not require declaring all individual trajectories identical across
+these controls, but a small residual effect warrants the stronger
+qualification used for full-minus-two and for the D comparison.
+
+Several limits remain explicit. Reconstruction of the averaged centre
+into a lab event can leave the audited disk of the field; such cases have
+unknown bounds rather than assigned physical losses. A long historical
+N48 cohort has finite-time survival through $10^5$ RF, but no extrapolation
+to permanent trapping is made. At a common 250 V ceiling, the R--D
+difference is unresolved; equal leading intensity and equal hardware
+voltage are different controls. These observations delimit the claims
+without establishing a universal performance ranking.
+
+\section{Conclusion}
+For two pure opposite multipoles, standard RF averaging yields a central
+potential whose aperture-blocked states can be characterized exactly in
+the averaged Hamiltonian. Retaining angular momentum gives an explicit
+criterion and a one-dimensional quadrature for a specified uniform-area
+centre measure. The resulting nesting and saturation statements concern
+that model and protocol. Six-pair RF tests, including negative strong-
+coupling results, show why they cannot be promoted to unconditional RF
+survival monotonicity. Independent n8 replication and four-radius FEM
+checks connect the mechanism to a twelve-electrode octupole. The
+combination supplies a quantitative acceptance framework with stated
+finite-frequency, field-domain and individual-trajectory limitations.
+
+\paragraph{Data and reproducibility.}
+The accompanying source package contains the main and supplemental texts,
+generated numbers and provenance, PDF/SVG/PNG figures, complete analyzed
+case tables and claim audit. The repository scripts reproduce these
+artifacts from frozen B--G manifests and independently recheck the
+replication contrasts against individual outcomes. No experimental data
+or journal submission is represented by this numerical study.
+
+\bibliographystyle{apsrev4-2}
+\bibliography{references}
+\end{document}

@@ -1,0 +1,11 @@
+final_summary all 170 [('V10slow_err', np.float64(2.285), np.float64(43.164), 150), ('O3_hybrid_err', np.float64(1.535), np.float64(17.969), 156), ('O4_hybrid_err', np.float64(1.533), np.float64(16.992), 153)]
+final_summary V10 historical 130 [('V10slow_err', np.float64(1.925), np.float64(21.484), 116), ('O3_hybrid_err', np.float64(1.696), np.float64(17.969), 118), ('O4_hybrid_err', np.float64(1.677), np.float64(16.992), 115)]
+final_summary history 106 [('V10slow_err', np.float64(1.922), np.float64(21.484), 94), ('O3_hybrid_err', np.float64(1.679), np.float64(17.969), 96), ('O4_hybrid_err', np.float64(1.739), np.float64(16.992), 92)]
+final_summary mixed 24 [('V10slow_err', np.float64(1.937), np.float64(5.078), 22), ('O3_hybrid_err', np.float64(1.774), np.float64(6.445), 22), ('O4_hybrid_err', np.float64(1.4), np.float64(6.25), 23)]
+final_summary new 40 [('V10slow_err', np.float64(3.457), np.float64(43.164), 34), ('O3_hybrid_err', np.float64(1.011), np.float64(7.422), 38), ('O4_hybrid_err', np.float64(1.064), np.float64(9.375), 38)]
+focus_summary all 8 [('V10slow_err', np.float64(13.458), np.float64(43.604), 3), ('O3_hybrid_err', np.float64(6.58), np.float64(16.992), 4), ('O4_hybrid_err', np.float64(6.702), np.float64(16.309), 4)]
+focus_summary V10 historical 5 [('V10slow_err', np.float64(10.635), np.float64(22.363), 2), ('O3_hybrid_err', np.float64(8.408), np.float64(16.992), 2), ('O4_hybrid_err', np.float64(8.369), np.float64(16.309), 2)]
+focus_summary history 5 [('V10slow_err', np.float64(10.635), np.float64(22.363), 2), ('O3_hybrid_err', np.float64(8.408), np.float64(16.992), 2), ('O4_hybrid_err', np.float64(8.369), np.float64(16.309), 2)]
+focus_summary new 3 [('V10slow_err', np.float64(18.164), np.float64(43.604), 1), ('O3_hybrid_err', np.float64(3.532), np.float64(8.057), 2), ('O4_hybrid_err', np.float64(3.923), np.float64(9.229), 2)]
+linear max differences {'fate128_256': 0.0, 'fateRF_linear256': 0.0}
+linear all records 8192

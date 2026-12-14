@@ -1,0 +1,15 @@
+{
+  "extension_required": false,
+  "largest_energy_error": 1.147659078881702e-08,
+  "legacy_sources": {
+    "outputs/geometry_mechanism/geometry_mechanism_v2/average.py": "c4b65e44625fb5d5ddd77bd69e88304499c15e4ea7720ab22030827e7c923c00",
+    "outputs/geometry_mechanism/geometry_v3/M2_M3_vs_DOP853.csv": "2a5061805bd1a8af197bc7ed1604d66900ac9b85231f9051d6a622d542e42758"
+  },
+  "new_control": 3072,
+  "reason": "Legacy mode=2/3 ties position and velocity flags; projected real-mode fields, Verlet/Hermite sampled reconstruction and extended centre-domain policy differ from full-complex dense G protocol.",
+  "requested_labels": 32,
+  "requested_outcomes": 32768,
+  "reusable_legacy_production_combinations": 0,
+  "role": "Diagnostic launch/event decomposition only; partial combinations are not independent physical launch protocols. Domain unknowns remain in all bounds.",
+  "unique_new_primary": 12288
+}

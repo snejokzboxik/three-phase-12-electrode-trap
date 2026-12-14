@@ -1,0 +1,18 @@
+{
+  "degree": 4,
+  "full_boundary": "all twelve electrodes H_j=exp(-2*pi*i*j/3), grounded outer; independent full-domain real stiffness LU solves",
+  "full_dofs": 130309,
+  "full_residual_max": 1.9764547391352912e-14,
+  "full_triangles": 16152,
+  "gradient_max_abs_unit_V_m": 1.0598077398345955e-10,
+  "gradient_relative_rms": 1.8134713458564107e-13,
+  "mesh_sha256": "d715739ac710a119bc626b93992918dfd3f1eb3d3d54c6b3327f04dc178ec373",
+  "mesh_um": 400,
+  "points": 965,
+  "potential_max_abs_unit_V": 1.2534020906702032e-13,
+  "potential_relative_rms": 1.467024493141668e-13,
+  "scope": "same coarse P4 Galerkin space; validates sector reduction and boundary law, not h35 accuracy",
+  "sector_dofs": 11064,
+  "source_sha256": "6c4686eb4776a5f03e40cb0b2ff733dd7af51397df22feaf07bb5d803282a68f",
+  "status": "PASS"
+}

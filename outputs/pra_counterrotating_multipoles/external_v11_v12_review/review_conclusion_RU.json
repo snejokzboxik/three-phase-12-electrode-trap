@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-06",
+  "verdict_RU": "V12 содержит точную общую вращающуюся постановку для заданного класса двумерных монохроматических RF-полей. Готовая универсальная редуцированная модель удержания не получена.",
+  "V11_RU": "Высшие порядки и линейная ветвь улучшают среднюю точность, но оставляют крупные ошибки и неопределённые обратные карты.",
+  "V12_main": {
+    "group": "all",
+    "cases": 170,
+    "points": 87040,
+    "MAE_pp": 0.3400735294117647,
+    "max_error_pp": 3.515625,
+    "mean_retained_agreement_pct": 98.15946691176471,
+    "numeric_errors": 0,
+    "exact_retention_cases": 60,
+    "exact_individual_cases": 50
+  },
+  "independent_checks": {
+    "short_rotating_states": 15,
+    "short_integrations": 30,
+    "full_horizon_integrations": 112,
+    "refined_integrations": 16,
+    "refinement_cap_changes": 1,
+    "normal_form_cases": 3
+  },
+  "limits_RU": [
+    "Точные уравнения являются обратимой заменой координат исходной RF-задачи; это не решение задачи удержания в замкнутом виде.",
+    "Расчёт unified.cpp интегрирует полную динамику, включая нелинейные kicks; успешные доли не получены интегрированием H_eff.",
+    "Алгебра первого homological equation и H2 подтверждена отдельно для (2,7), (2,8), (2,9), но не устанавливает малость остатка.",
+    "Полное H_eff, канонические старты и реконструкция апертуры согласованного порядка не реализованы.",
+    "Архивный RF128 остаётся конечным численным сравнением; точные индивидуальные исходы всех траекторий не сертифицированы.",
+    "170 режимов и прежние focus-старты не являются слепой проверкой всех полей, энергий, горизонтов и физических эффектов.",
+    "Численная точность V12 относительно RF не доказывает ускорение или литературный приоритет."
+  ],
+  "reproduction": [
+    "C:/Python314/python.exe -X utf8 -B scripts/audit_external_v11_v12.py",
+    "C:/Python314/python.exe -X utf8 -B scripts/audit_external_v11_v12.py --numerical",
+    "C:/Python314/python.exe -X utf8 -B scripts/audit_external_v11_v12.py --normal-form",
+    "C:/Python314/python.exe -X utf8 -B scripts/audit_external_v11_v12.py --refine"
+  ],
+  "GitHub": "No commit or push; previous campaigns and manuscripts unchanged"
+}

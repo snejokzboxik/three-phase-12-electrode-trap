@@ -1,0 +1,16 @@
+{
+  "asset_paths": [
+    "outputs/pra_counterrotating_multipoles/v5/geometry_fem/fields/r0p3/h50/mesh/trap.msh",
+    "outputs/pra_counterrotating_multipoles/v5/geometry_fem/fields/r0p3/h50/sector_solution.npz"
+  ],
+  "asset_sha256": [
+    "3fbb2eb8a7836f3e23ab800d44a59dee7fce0219141a9a54cb10972e8daa102f",
+    "35c783e8353355a0cfc32b03a889056366583eadf52bfdb5330466f80f9f8670"
+  ],
+  "baseline_reused": false,
+  "reconstruction_sha256": {
+    "N48": "9e24ba7929f5012fa33bd30e4eb31622711e393c1dfdaee60352d440edeecc2b",
+    "N96": "d2a2312fddf824c16453c694a8a6411bcc5775d1777e06383fa51ee17c83d9e9"
+  },
+  "status": "PASS"
+}

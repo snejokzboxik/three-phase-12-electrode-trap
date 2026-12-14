@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "cases": 130,
+  "normalized_holdout_rows": 66560,
+  "radial_prediction_mismatches": 0,
+  "radial_cases": 80,
+  "CI_recomputed_cases": 130,
+  "within_2pp": 99,
+  "within_5pp": 115,
+  "metrics": {
+    "category": "all",
+    "cases": 130,
+    "MAE_bare_pp": 20.10967548076923,
+    "MAE_micro_pp": 10.596454326923077,
+    "MAE_hybrid_pp": 1.9110576923076923,
+    "max_abs_error_pp": 21.09375,
+    "mean_individual_agreement_pct": 94.51021634615384
+  },
+  "V5_case_records": 428,
+  "V10_case_records": 130,
+  "pooling": "Not performed: different fields/parameters, start populations, integration and event rules. Combined registry is an index, not a pooled estimator."
+}

@@ -1,0 +1,54 @@
+{
+  "jobs": [
+    {
+      "job_id": "570a06d2a78641d7bfdbbeebae841fbeb166ae7a4324676c712b83e1d3ee4c2f",
+      "parent_job_id": "5f2c7962ce19e6094b05a5b55f5966ad369f3a8dcaf4a0f916bcf931d00dda17",
+      "parent_tight_job_id": "d2b131291ffffa9a4798fc610f2f2d193bfbb16d9c1319375297af1b6ab83036",
+      "physical": {
+        "field_sha256": "336882933c476bc7ecd2fd97bdc060991ddda5b6d685a3c0889e5ee36b493872",
+        "horizon_RF": 1000,
+        "id": 2027,
+        "initial_state_SI": [
+          0.002006703388381855,
+          0.006988761307084624,
+          82.84062862229733,
+          32.67937340224214
+        ],
+        "mesh_sha256": "8ea670e6bf5bada2c86756bc98718063fe38cbfd1692c872c4a4e77f59b1a284",
+        "mesh_um": 50,
+        "phase_rad": 0.0,
+        "replicate": 7,
+        "rod_radius_mm": 1.5,
+        "scheme": "R",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-16,
+            2e-16,
+            2e-14,
+            2e-14
+          ],
+          "rtol": 2e-12,
+          "steps": 200
+        },
+        "voltage_V": 250.0
+      },
+      "reuse": null,
+      "selection": "previously_disputed",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/matched_h50_cap16_N100000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    }
+  ],
+  "profile": {
+    "atol": [
+      2e-16,
+      2e-16,
+      2e-14,
+      2e-14
+    ],
+    "rtol": 2e-12,
+    "steps": 200
+  },
+  "source_sha256": "7b99299be3e93ef18a444c0931acb9e42fabd80ee2b0db39aca8af0b96ef3625",
+  "trigger": "every observed base/tight native status change, one further profile; not a population selection"
+}

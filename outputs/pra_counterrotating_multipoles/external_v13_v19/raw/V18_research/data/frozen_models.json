@@ -1,0 +1,38 @@
+{
+  "V10": {
+    "correct": false,
+    "variant": "constant",
+    "theta": 0.244,
+    "lam": 0.0
+  },
+  "retuned_constant": {
+    "correct": false,
+    "variant": "constant",
+    "theta": 0.25,
+    "lam": 0.0
+  },
+  "best": {
+    "correct": true,
+    "variant": "muinc",
+    "theta": 0.27,
+    "lam": 0.5
+  },
+  "dynamic_only": {
+    "correct": false,
+    "variant": "muinc",
+    "theta": 0.28,
+    "lam": 0.5
+  },
+  "primitive_only": {
+    "correct": true,
+    "variant": "constant",
+    "theta": 0.244,
+    "lam": 0.0
+  },
+  "fixed_excursion": {
+    "correct": false,
+    "variant": "bothinc",
+    "theta": 0.244,
+    "lam": 1.0
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "status": "PASS_DATA_AUDIT_WITH_SCIENTIFIC_LIMITS",
+  "archives": [
+    {
+      "file": "V11_high_order_multipole_precision.zip",
+      "sha256": "fbbcb1bbd6690ae3bf5bf177bbd9eac40695111ca37a43732fc3c6e36d3b99d8",
+      "files": 727,
+      "inner_hashes": 726,
+      "CRC": "PASS",
+      "expanded_bytes": 13076380
+    },
+    {
+      "file": "V12_unified_rotating_frame_pilot.zip",
+      "sha256": "dc46a24cac7996cf07043cd5de017a2ca21d8f87fcd684527d9db746b3fbdccd",
+      "files": 502,
+      "inner_hashes": 501,
+      "CRC": "PASS",
+      "expanded_bytes": 6542827
+    }
+  ],
+  "main": {
+    "group": "all",
+    "cases": 170,
+    "points": 87040,
+    "MAE_pp": 0.3400735294117647,
+    "max_error_pp": 3.515625,
+    "mean_retained_agreement_pct": 98.15946691176471,
+    "numeric_errors": 0,
+    "exact_retention_cases": 60,
+    "exact_individual_cases": 50
+  },
+  "focus_16": {
+    "method": "unified",
+    "steps": 16,
+    "cases": 8,
+    "points": 16384,
+    "MAE_pp": 0.091552734375,
+    "max_error_pp": 0.244140625,
+    "mean_retained_agreement_pct": 97.955322265625,
+    "numeric_errors": 0,
+    "exact_retention_cases": 3,
+    "exact_individual_cases": 1
+  },
+  "v11_inverse_failures": {
+    "3": 871,
+    "4": 2190
+  },
+  "verified_V11_reference_cases": 170,
+  "starts_and_protocols_identical": true,
+  "reference_RF_source_identical": true,
+  "new_V12_RF_rows": 267264,
+  "scope": "All raw main/focus V12 outputs; V11 primary raw O3/O4/hybrid reconstruction; archived scripts not executed",
+  "conclusions": [
+    "V12 full rotating equations are an exact coordinate transformation within the specified 2D RF model",
+    "Implemented unified.cpp is a full RF integrator, not the reduced H_eff",
+    "No H_eff retention outcomes or second-order canonical initial/aperture reconstruction supplied",
+    "Finite-cohort agreement does not certify all regimes, all particles or infinite time"
+  ]
+}

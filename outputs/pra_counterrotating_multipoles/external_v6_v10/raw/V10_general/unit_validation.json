@@ -1,0 +1,27 @@
+{
+  "cross_term_relative_max": 3.8003917164785323e-16,
+  "micro_envelope_absolute_max": 1.3877787807814457e-17,
+  "gradient_envelope_absolute_max": 5.551115123125783e-17,
+  "exact_rotating_quadrupole": [
+    {
+      "id": 64,
+      "label": "rotating 2; s=0.75",
+      "g": 0.015504316399801963,
+      "exact_sampled_survivors": 286,
+      "rf_survivors": 286,
+      "fate_disagreements": 0,
+      "max_real_eigenvalue": 3.039235529911366e-15,
+      "expected_frequency_error": 2.220446049250313e-15
+    },
+    {
+      "id": 66,
+      "label": "rotating 2; s=2",
+      "g": 0.04134484373280523,
+      "exact_sampled_survivors": 267,
+      "rf_survivors": 267,
+      "fate_disagreements": 0,
+      "max_real_eigenvalue": 4.163336342344337e-16,
+      "expected_frequency_error": 2.220446049250313e-16
+    }
+  ]
+}

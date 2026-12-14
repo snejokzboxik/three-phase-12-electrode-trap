@@ -1,0 +1,100 @@
+{
+  "D_control_parent_config_sha256": "73673d6339b657d3191ff7694c8d150b2da1a9a95118cd17d499ef75a83db635",
+  "D_control_source_sha256": "1366d958cd8ebce67ad24a25cdded571ab73733336e1ff901ba3836a60287253",
+  "atol": 2e-12,
+  "event": "unchanged production Bernstein dense outward first exit",
+  "field": {
+    "aperture_rho": 1.0,
+    "cosine_imag": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.25,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.054909999999999994
+    ],
+    "cosine_real": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.0
+    ],
+    "coupling": 0.020672421867225108,
+    "phase_rad": 0.0,
+    "sine_imag": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "sine_real": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.25,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.054909999999999994
+    ]
+  },
+  "field_sha256": "f580a0f02fed416ed0eadd14acf77de00618239536716159c85a0b62bd62d854",
+  "frozen_case_id": "39d2c270114a55eac2a63a1124cdffe8992dedbfd078c324789f4f43722d29fa",
+  "horizon_RF": 1000.0,
+  "launch_protocol": "fixed_centre",
+  "max_step_RF": 0.015625,
+  "mode": {
+    "beta": 0.65892,
+    "eta": 0.25,
+    "g": 0.020672421867225108,
+    "n": 12,
+    "p": 4,
+    "phase_rad": 0.0
+  },
+  "points": 256,
+  "rtol": 2e-10,
+  "schema_version": 1,
+  "segment_endpoints_RF": [
+    250.0,
+    500.0,
+    750.0,
+    1000.0
+  ],
+  "source_sha256": {
+    "scripts/pra_counterrotating_multipoles/run_synthetic.py": "c3dfc3d99a13af5a1dd44a01bc43caa7c84af2b988fbe37ec13a472ff64f6b23"
+  },
+  "start_RF": 0.0,
+  "starts_sha256": "e7e36d6c85c586abf7fcd547ba9f4a7f5ef4cead71c5d550aabf4cbd208708d0",
+  "time_unit": "RF_periods",
+  "velocity_unit": "R*Omega"
+}

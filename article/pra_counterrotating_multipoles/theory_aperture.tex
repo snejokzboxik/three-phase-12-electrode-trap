@@ -1,0 +1,82 @@
+% Extracted from frozen B derivation; source SHA256 1905684be9d2894520406cd8a7349922e67a9112b9059bf37de5397174eaea99
+
+Use the slow centre state $(\mathbf X,\dot{\mathbf X})$, not the instantaneous
+laboratory state. In a central field \eqref{eq:W},
+\begin{equation}
+ H=\frac m2\dot r^2+V_L(r),\qquad
+ V_L(r)=\frac{L^2}{2mr^2}+\Psi(r),\qquad L=mr^2\dot\theta.
+\end{equation}
+Both $H$ and $L$ are conserved. For $r>0$,
+\begin{equation}
+ V_L''(r)=\frac{3L^2}{mr^4}+\frac{E_*}{R^2}
+ \left[2a(2a-1)\rho^{2a-2}+2b(2b-1)\beta^2\rho^{2b-2}\right]>0.
+ \label{eq:convex}
+\end{equation}
+
+\begin{theorem}[Strict aperture criterion]
+Let $r_0<R$ and let the leading averaged two-mode dynamics above apply.
+The centre remains strictly inside $r<R$ for all times if $H<V_L(R)$.
+If $H>V_L(R)$ it crosses the aperture outward in finite future time.
+If $H=V_L(R)$, an initially interior trajectory reaches a regular outer
+turning point at R in finite future time: it touches but does not cross outward.
+Consequently strict avoidance of boundary contact is equivalent to $H<V_L(R)$.
+\end{theorem}
+\begin{vproof}
+The first assertion follows from nonnegative radial kinetic energy.
+For $L\ne0$, $V_L\to\infty$ at $0$ and at infinity, and strict convexity gives
+a single minimum and two simple turning points at any energy above that minimum.
+When $H>V_L(R)$, the allowed radial interval contains R and the initial state.
+There is no intervening forbidden interval. An inward launch first reaches its
+inner turning point and then travels outward; an initially stationary radial
+turn at $r_0<R$ with $H>V_L(R)$ has $V_L'(r_0)<0$ and accelerates outward.
+The travel time is a finite sum of integrals
+\begin{equation}
+ \Delta t=\sqrt{m/2}\int\frac{dr}{\sqrt{H-V_L(r)}}.
+\end{equation}
+The integrand is regular away from turning points and has only integrable
+inverse-square-root singularities at simple turns. At R the outward speed
+is strictly positive.
+
+For $L=0$, $\Psi$ increases strictly for $r>0$. An inward positive-energy
+trajectory passes the origin with finite nonzero Cartesian speed and then
+travels outward along the same line. The apparent radial-coordinate cusp
+there is not a singularity of the Cartesian dynamics. At $r_0=0$ use this
+Cartesian formulation with L=0. The zero-position, zero-velocity state is
+an equilibrium with $H=0<\Psi(R)$.
+
+For equality, an interior allowed point implies $V_L'(R)>0$: otherwise strict
+convexity would put $V_L(r_0)>V_L(R)$. Hence R is a simple outer root and is
+reached in finite time with zero radial speed and inward radial acceleration.
+A stationary circular orbit strictly inside R has energy at the minimum of
+$V_L$ and therefore lies in the strict blocked case. An equilibrium at R is
+incompatible with an initially interior state at the same minimum energy.
+\end{vproof}
+
+For $r_0>0$ the strict condition is equivalently
+\begin{equation}
+ \frac m2\left[v_{r,0}^2+(1-\rho_0^2)v_{\theta,0}^2\right]
+       <\Psi(R)-\Psi(r_0).\label{eq:criterion}
+\end{equation}
+Let $\mathbf u=\dot{\mathbf X}/(\Omega Rg)$ and define
+\begin{align}
+ D(\rho)&=1-\rho^{2a}+\beta^2(1-\rho^{2b}),\nonumber\\
+ \mu&=\frac{V_L(R)-H}{E_*}
+ =D(\rho_0)-u_r^2-(1-\rho_0^2)u_\theta^2\label{eq:margin}\\
+ &=D(|\boldsymbol\rho_0|)-|\mathbf u_0|^2
+             +(\rho_{x,0}u_{y,0}-\rho_{y,0}u_{x,0})^2.\nonumber
+\end{align}
+The last expression includes the origin without division. In code,
+$|\mu|\leq10^{-10}$ is a boundary band, not a binary RF status. Outside the band,
+negative margin means accessible in the averaged model, not already escaped at
+a finite observation horizon.
+
+Adding a higher opposite mode to a pure leading mode while keeping $A_p$ and
+the same centre state increases $V_L(R)-H$ by
+\begin{equation}
+ \Delta M=E_*\beta^2(1-\rho_0^{2b})>0\quad(\rho_0<1,\ \beta>0).
+\end{equation}
+Thus the strict blocked sets are nested. A probability strictly increases only
+if the initial measure gives positive weight to the added region. The same
+laboratory state corresponds to different centre states in different fields,
+so this result does not transfer directly to fixed laboratory launches.
+

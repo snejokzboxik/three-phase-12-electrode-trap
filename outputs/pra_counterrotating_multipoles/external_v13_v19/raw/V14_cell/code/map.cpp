@@ -1,0 +1,23 @@
+#include <array>
+#include <vector>
+#include <complex>
+#include <cmath>
+#include <fstream>
+#include <iostream>
+#include <iomanip>
+#include <string>
+#include <algorithm>
+#include <omp.h>
+using Z=std::complex<double>;using X=std::array<double,4>;struct Term{int k;Z a,b;};struct Job{int id;double g,e,phase;std::vector<Term> t;};struct Mat{double a[4][4];};struct Node{Mat f,inv;std::vector<Z> coeff;};struct Seg{std::vector<Node> nodes;Mat end;};struct R{int status;double exit;long long calls;double residual;};
+inline X mult(const Mat&m,const X&x){X y;for(int i=0;i<4;i++)y[i]=m.a[i][0]*x[0]+m.a[i][1]*x[1]+m.a[i][2]*x[2]+m.a[i][3]*x[3];return y;}
+inline Z power(Z a,int k){Z z=1;while(k){if(k&1)z*=a;k>>=1;if(k)a*=a;}return z;}
+inline X fun(const X&y,const Node&n,const std::vector<int>&ks){X x=mult(n.f,y);Z z(x[0],x[1]),a=0;for(size_t i=0;i<ks.size();i++)a+=n.coeff[i]*power(z,ks[i]-1);return {-n.inv.a[0][2]*a.real()+n.inv.a[0][3]*a.imag(),-n.inv.a[1][2]*a.real()+n.inv.a[1][3]*a.imag(),-n.inv.a[2][2]*a.real()+n.inv.a[2][3]*a.imag(),-n.inv.a[3][2]*a.real()+n.inv.a[3][3]*a.imag()};}
+inline double norm(double x,double y){return x*x+y*y;}
+bool hit(double x,double y,double bx,double by,double cx,double cy,double ex,double ey,int d,double l,double r,double&t){if(norm(x,y)>=1){t=l;return true;}if(norm(bx,by)<1&&norm(cx,cy)<1&&norm(ex,ey)<1)return false;if(!d){if(norm(ex,ey)>=1){t=r;return true;}return false;}double a=(x+bx)/2,b=(y+by)/2,c=(bx+cx)/2,f=(by+cy)/2,g=(cx+ex)/2,h=(cy+ey)/2,i=(a+c)/2,j=(b+f)/2,k=(c+g)/2,m=(f+h)/2,n=(i+k)/2,o=(j+m)/2,mid=(l+r)/2;return hit(x,y,a,b,i,j,n,o,d-1,l,mid,t)||hit(n,o,k,m,g,h,ex,ey,d-1,mid,r,t);}
+int main(int argc,char**argv){int S=atoi(argv[1]),m=atoi(argv[2]),periods=atoi(argv[3]);std::string data=argv[4],dest=argv[7];double h=2*M_PI/m;std::ifstream st(argv[5]),jf(argv[6]);X x;std::vector<X> starts;while(st>>x[0]>>x[1]>>x[2]>>x[3])starts.push_back(x);Job j;int nn;std::vector<Job> jobs;while(jf>>j.id>>j.g>>j.e>>j.phase>>nn){j.t.clear();for(int i=0;i<nn;i++){int k;double a,b,c,d;jf>>k>>a>>b>>c>>d;j.t.push_back({k,Z(a,b),Z(c,d)});}jobs.push_back(j);}
+for(auto J:jobs){std::vector<int> ks;for(auto t:J.t)if(t.k!=2)ks.push_back(t.k);std::ifstream in(data+"/map_"+std::to_string(J.id)+"_"+std::to_string(S)+"_"+std::to_string(m)+".txt");double A[8][8],w[8],c[8];for(int i=0;i<S;i++)for(int k=0;k<S;k++)in>>A[i][k];for(int i=0;i<S;i++)in>>w[i];for(int i=0;i<S;i++)in>>c[i];std::vector<Seg> segs(m);for(auto& t:segs){for(int i=0;i<S;i++){Node n;for(auto& r:n.f.a)for(double& v:r)in>>v;for(auto& r:n.inv.a)for(double& v:r)in>>v;for(int k:ks){double a,b;in>>a>>b;n.coeff.push_back(Z(a,b));}t.nodes.push_back(n);}for(auto& r:t.end.a)for(double& v:r)in>>v;}if(!in){std::cerr<<"matrix read fail\n";return 3;}
+std::vector<R> out(starts.size());double t0=omp_get_wtime();
+#pragma omp parallel for schedule(dynamic,8) num_threads(4)
+for(size_t id=0;id<starts.size();id++){auto s=starts[id];Z z(s[0],s[1]),v=J.g*sqrt(J.e)*Z(s[2],s[3]),ep=std::polar(1.,J.phase),d=0,dd=0,dt=0;for(auto q:J.t){Z a=q.a*conj(ep),b=q.b*ep;d+=(a+b)*power(z,q.k-1);dd+=double(q.k-1)*(a+b)*power(z,q.k-2);dt+=Z(0,1)*(b-a)*power(z,q.k-1);}Z lab=z+conj(d),vel=v+conj(dd*v+dt);X x{lab.real(),lab.imag(),vel.real(),vel.imag()};R res{1,double(periods),0,0};if(abs(lab)>=1){out[id]={2,0,0,0};continue;}for(int it=0;it<periods*m;it++){auto& t=segs[it%m];X F[8],newF[8],Y[8];for(int i=0;i<S;i++)F[i]=fun(x,t.nodes[i],ks);res.calls+=S;bool ok=false;double err=0;for(int iter=0;iter<24;iter++){err=0;for(int i=0;i<S;i++){Y[i]=x;for(int j=0;j<S;j++)for(int k=0;k<4;k++)Y[i][k]+=h*A[i][j]*F[j][k];newF[i]=fun(Y[i],t.nodes[i],ks);for(int k=0;k<4;k++){double a=std::abs(newF[i][k]-F[i][k]);if(!std::isfinite(a))a=1e300;err=std::max(err,a);}}res.calls+=S;for(int i=0;i<S;i++)F[i]=newF[i];if(err<1e-11){ok=true;break;}if(err>1e6)break;}if(!ok){res.status=3;res.exit=double(it)/m;res.residual=err;break;}res.residual=std::max(res.residual,err);X y=x;for(int i=0;i<S;i++)for(int k=0;k<4;k++)y[k]+=h*w[i]*F[i][k];X nx=mult(t.end,y);double hit_t;if(hit(x[0],x[1],x[0]+h*x[2]/3,x[1]+h*x[3]/3,nx[0]-h*nx[2]/3,nx[1]-h*nx[3]/3,nx[0],nx[1],18,0,1,hit_t)){res.status=0;res.exit=(it+hit_t)/m;break;}bool crossed=false;for(int i=0;i<S;i++){auto a=mult(t.nodes[i].f,Y[i]);if(norm(a[0],a[1])>=1){res.status=0;res.exit=(it+c[i])/m;crossed=true;break;}}if(crossed)break;x=nx;}out[id]=res;}
+std::ofstream o(dest+"/"+std::to_string(J.id)+".csv");o<<std::setprecision(17)<<"id,status,exit_rf,force_calls,collocation_residual\n";int ct[4]={};for(size_t i=0;i<out.size();i++){auto a=out[i];ct[a.status]++;o<<i<<","<<a.status<<","<<a.exit<<","<<a.calls<<","<<a.residual<<"\n";}std::cout<<J.id<<" "<<ct[0]<<" "<<ct[1]<<" "<<ct[2]<<" "<<ct[3]<<" "<<omp_get_wtime()-t0<<std::endl;}
+}

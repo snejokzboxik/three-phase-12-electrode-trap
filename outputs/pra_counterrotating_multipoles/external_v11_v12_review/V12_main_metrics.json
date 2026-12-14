@@ -1,0 +1,46 @@
+[
+  {
+    "group": "all",
+    "cases": 170,
+    "points": 87040,
+    "MAE_pp": 0.3400735294117647,
+    "max_error_pp": 3.515625,
+    "mean_retained_agreement_pct": 98.15946691176471,
+    "numeric_errors": 0,
+    "exact_retention_cases": 60,
+    "exact_individual_cases": 50
+  },
+  {
+    "group": "history",
+    "cases": 106,
+    "points": 54272,
+    "MAE_pp": 0.2542747641509434,
+    "max_error_pp": 1.3671875,
+    "mean_retained_agreement_pct": 98.66966391509433,
+    "numeric_errors": 0,
+    "exact_retention_cases": 43,
+    "exact_individual_cases": 37
+  },
+  {
+    "group": "mixed",
+    "cases": 24,
+    "points": 12288,
+    "MAE_pp": 0.830078125,
+    "max_error_pp": 3.515625,
+    "mean_retained_agreement_pct": 95.86588541666667,
+    "numeric_errors": 0,
+    "exact_retention_cases": 1,
+    "exact_individual_cases": 0
+  },
+  {
+    "group": "new",
+    "cases": 40,
+    "points": 20480,
+    "MAE_pp": 0.2734375,
+    "max_error_pp": 1.3671875,
+    "mean_retained_agreement_pct": 98.18359375,
+    "numeric_errors": 0,
+    "exact_retention_cases": 16,
+    "exact_individual_cases": 13
+  }
+]

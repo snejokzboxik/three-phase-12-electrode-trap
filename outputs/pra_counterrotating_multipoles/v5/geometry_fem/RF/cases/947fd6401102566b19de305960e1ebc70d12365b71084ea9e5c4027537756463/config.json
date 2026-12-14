@@ -1,0 +1,25 @@
+{
+  "atol": 2e-12,
+  "backend_sha256": "68420354279d0e83e4cbda1dd750bae04ef982994038a16c1ef331820a3d7b81",
+  "coupling": 0.016872518080126814,
+  "field_sha256": "0b8e34bc6b3318bdce7a32703b1cdef275ce270d2785aff2fcc8d66737eb85cf",
+  "field_source_sha256": "380f4baedb3055ed48e71ea658c675d63d7f378528e613e190ba7b82550bab7f",
+  "frozen_case_id": "947fd6401102566b19de305960e1ebc70d12365b71084ea9e5c4027537756463",
+  "horizon_RF": 1000.0,
+  "launch_protocol": "fixed_lab",
+  "max_step_RF": 0.0625,
+  "mesh_um": 35,
+  "order": 48,
+  "rod_radius_mm": 0.6,
+  "rtol": 2e-10,
+  "scheme": "R",
+  "segment_endpoints_RF": [
+    1000.0
+  ],
+  "source_sha256": "54255f732adf4d1df3551283c7d437a14fa1756511bbfc267b4b38f138dd2d44",
+  "start_RF": 0.0,
+  "starts_sha256": "9873311d2fcb80ec949e69b9e12e8aa1113c45fdb2987fadff0ed8c8aaf3f276",
+  "time_unit": "RF_periods",
+  "velocity_unit": "R*Omega",
+  "voltage_V": 441.83316981550826
+}

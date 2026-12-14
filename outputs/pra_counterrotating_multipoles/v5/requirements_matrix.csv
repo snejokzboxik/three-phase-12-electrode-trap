@@ -1,0 +1,15 @@
+v5_section,requirement,artifact,stage,acceptance,status
+0,"baseline, hashes, versions and source import",provenance.json;input_inventory.csv,A,frozen input hashes and original manifests,PASS
+1.1-1.4,"derivation, minimax and energetic inclusion",theory/general_derivation.tex,B,identities plus degenerate-case proofs,PLANNED
+1.5,acceptance quadrature and discrete measure,theory/acceptance_integral.py,B,quadrature doubling <=1e-5,PLANNED
+2.1,"six-pair core and pilot, no duplicate pure fields",design.csv;canonical_cases.json;pilot.csv,A/C/D,90112 core and 5632 pilot outcomes,DESIGN_FROZEN
+2.2,centre and lab launch kept distinct,starts/;configs/protocol.json,A/C,actual state inversion and Jacobian,DESIGN_FROZEN
+2.3-2.4,"RF/M3 events, controls and status handling",design.csv;configs/protocol.json,C/D,"cap64, hidden crossings, phase, bounds",DESIGN_FROZEN
+3.1,four FEM geometries; matched voltage uses h50,design.csv;native_diagnostic_ids.csv,A/E,"mesh, cutoff, native and minimax controls",DESIGN_FROZEN
+3.2,independent paired replication,seeds.csv;starts/ablation_lab.csv;reuse_decisions.csv,A/F,fixed 16 replicas for every field,DESIGN_FROZEN
+4.1,M3 factorial diagnostics,design.csv;configs/protocol.json,A/G,reuse endpoints only after identity/event check,DESIGN_FROZEN
+4.2,selected production map nodes,map_nodes.csv;design.csv,A/G,node selection frozen before new RF,DESIGN_FROZEN
+4.3,raw-event survival curves,existing_series.json,G,five horizons; late-loss denominators,PLANNED_REUSE
+5,"statistics, reuse and restart policy",configs/reuse_policy.json;configs/protocol.json,A/C-H,replica inference; unknown separate,DESIGN_FROZEN
+6,targeted literature novelty check,NOVELTY_MATRIX.md,B,verified primary formulas and sections,PLANNED
+7-9,"figures, manuscript and portable delivery",article/pra_counterrotating_multipoles/,H,number traceability; PDF visual QC; clean build,PLANNED

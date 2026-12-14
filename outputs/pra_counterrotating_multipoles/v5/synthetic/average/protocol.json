@@ -1,0 +1,32 @@
+{
+  "build": {
+    "command": [
+      "C:/msys64/ucrt64/bin/g++.exe",
+      "-std=c++17",
+      "-O3",
+      "-ffp-contract=off",
+      "-shared",
+      "-static",
+      "-static-libgcc",
+      "-static-libstdc++",
+      "-I",
+      "outputs\\article_control_study\\v6\\build",
+      "src\\three_phase_trap\\native\\synthetic_average.cpp",
+      "-o",
+      "outputs\\pra_counterrotating_multipoles\\v5\\synthetic\\average\\build\\synthetic_average.dll"
+    ],
+    "compiler": "g++.exe (Rev13, Built by MSYS2 project) 15.2.0",
+    "dll_sha256": "147b252b252736d9b696254e00d431e1c9a552909907f321faece651f1601ab0",
+    "fast_math": false,
+    "fp_contraction": false,
+    "header_sha256": "99481737a6a201e4cb748f914271874cff9e4608186d741d8e90b28a2f4850d8",
+    "source_sha256": "4c533a3f3871f888c4380ef7277cad4ba64b6ee8849fe7e4871681d57a7ffc9d",
+    "tableau_origin": "SciPy DOP853 numerical coefficients, BSD-3-Clause; frozen RF build header"
+  },
+  "event": "dense centre Bernstein convex hull, Lipschitz and radial-derivative bounds, fast phase retained; unresolved explicit",
+  "map_scope": "formal forward leading reconstruction; invertibility beyond initial launch is not assumed; deformation bounds saved",
+  "model": "dX/dsigma=u; du/dsigma=-[(p-1)r^(2p-4)+(n-1)beta^2*r^(2n-4)]X",
+  "reconstruction": "X+g*grad f(X,sigma/g+phase); prescribed polynomial valid globally",
+  "source_sha256": "4c533a3f3871f888c4380ef7277cad4ba64b6ee8849fe7e4871681d57a7ffc9d",
+  "wrapper_sha256": "31b5de9fd97939d7e2c204600fbef65e5e45ed372d5da00e98a8fb6b3a7cd23d"
+}

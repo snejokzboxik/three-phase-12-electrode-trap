@@ -1,0 +1,38 @@
+{
+  "status": "PASS_WITH_PROTOCOL_LIMITS",
+  "checks": {
+    "import_integrity": true,
+    "V10_summary": true,
+    "analytic_bridge": true,
+    "diagnostic_RF_no_errors": true,
+    "V5_transfer_labels": true,
+    "tests": true,
+    "full_V10_counts": true
+  },
+  "import_files": 3504,
+  "V10_cases": 130,
+  "V10_primary_holdout_outcomes": 66560,
+  "normalized_V10_status_codes": {
+    "0": "escaped",
+    "1": "retained",
+    "2": "initial_exit",
+    "3": "numerical_error"
+  },
+  "V5_transfer_conditions": 102,
+  "V5_transfer_outcomes": 104448,
+  "new_diagnostic_RF": 240,
+  "new_mass_RF": 0,
+  "new_FEM": 0,
+  "primary_V5_and_manuscript": "Preserved byte-for-byte; no old outcomes, accepted claims or PDFs silently replaced",
+  "GitHub": "No commit or push performed",
+  "interpretation": "Data-level and model-interface integration completed. Protocols remain separate. Merged benchmark is descriptive; chi remains empirical; V5 M3 unknowns are not relabelled.",
+  "limitations": [
+    "V10 uses different gref rounding, coupling/energy panels and eight-scramble centre cohorts",
+    "FEM cases use V3 symmetry-projected coefficients; not full-complex N48 or new native P4 validation",
+    "V10 Yoshida and fixed-step DOP853 share an approximate Hermite event; local adaptive check covers only selected IDs",
+    "V5 transfer is retrospective; not a new prospective holdout or chi refit",
+    "Small gains of one surrogate over another can be below numerical resolution",
+    "Source/code inventory is not a count of statistically independent trajectories; copies and controls are retained",
+    "No universal RF stabilization, global optimum, permanent trapping or literature priority is established"
+  ]
+}

@@ -1,0 +1,63 @@
+% Extracted from frozen B derivation; source SHA256 1905684be9d2894520406cd8a7349922e67a9112b9059bf37de5397174eaea99
+
+Assume independent positions uniform in area for $\rho\leq\rho_i<1$ and centre
+velocities uniform in area for $|\mathbf u|^2\leq\eta$, where
+$\eta=E_{\max}/E_*>0$. The symbol $\eta$ here denotes the launch-energy ratio,
+not the adiabaticity parameter bearing the same symbol in Ref.~\cite{Wester2009}.
+For speed direction $\alpha$ relative to the radius,
+\begin{equation}
+ u_r^2+(1-\rho^2)u_\theta^2=|\mathbf u|^2(1-\rho^2\sin^2\alpha).
+\end{equation}
+Because $|\mathbf u|^2$ is uniform on $[0,\eta]$, the continuous blocked fraction is
+\begin{equation}
+ P_{\rm av}=\frac{2}{\rho_i^2}\int_0^{\rho_i}\rho\,d\rho\,
+ \frac1{2\pi}\int_0^{2\pi}
+ \min\left(1,\frac{D(\rho)}{\eta(1-\rho^2\sin^2\alpha)}\right)d\alpha.
+ \label{eq:double}
+\end{equation}
+The equality surface has zero measure and does not change this probability.
+With $s=\rho^2$, $s_i=\rho_i^2$, $k=D(\sqrt s)/\eta$, define the angular average A:
+\begin{equation}
+ A(s,k)=\begin{cases}
+ 1,&k\geq1,\\
+ k/\sqrt{1-s},&0\leq k\leq1-s,\\
+ 1-\dfrac{2\alpha_0}{\pi}
+ +\dfrac{2k}{\pi\sqrt{1-s}}\arctan(\sqrt{1-s}\tan\alpha_0),&1-s<k<1,
+ \end{cases}\label{eq:A}
+\end{equation}
+where $\alpha_0=\arcsin\sqrt{(1-k)/s}$. At $s=0$, $A(0,k)=\min(1,k)$.
+The primitive used here is
+$\int d\alpha/(1-s\sin^2\alpha)=
+\arctan(\sqrt{1-s}\tan\alpha)/\sqrt{1-s}$ on $[0,\pi/2)$.
+For numerical stability the middle-branch expression is evaluated with atan2
+forms, avoiding a subtraction of nearly equal angles.
+\begin{equation}
+ P_{\rm av}=\frac1{s_i}\int_0^{s_i} A\left(s,
+        \frac{1-s^a+\beta^2(1-s^b)}\eta\right)ds.\label{eq:single}
+\end{equation}
+All branch transitions are located before quadrature. $D(\sqrt s)$ decreases,
+whereas $D(\sqrt s)/(1-s)=\sum_{j=0}^{a-1}s^j+
+\beta^2\sum_{j=0}^{b-1}s^j$ is nondecreasing. Each transition equation therefore
+has at most one nontrivial root (apart from the constant pure-quadrupole case).
+
+At fixed $\eta,\rho_i$, $P_{\rm av}$ is nondecreasing in $\beta$ and strictly
+increases with $\beta$ whenever the previous measure is not already saturated.
+It is nonincreasing in $\eta$, tends to 1 as $\eta\to0$, and tends to 0 as
+$\eta\to\infty$ at fixed finite $\beta$. Saturation occurs precisely when
+\begin{equation}
+ \eta\leq D(\rho_i),\qquad
+ \beta_{\rm sat}=\sqrt{\max\left(0,
+ \frac{\eta-1+\rho_i^{2a}}{1-\rho_i^{2b}}\right)}.
+\end{equation}
+Necessity follows because failure at the outer radial velocity direction then
+holds on a set of positive measure nearby. The $\eta=0$ case is the limit 1.
+At $\rho_i\to0$, the limit is $\min[1,(1+\beta^2)/\eta]$.
+For the independent pure-quadrupole check ($p=2,\beta=0,\eta\geq1$),
+\begin{equation}
+ P_{\rm av}=\frac{2\{1-(1-s_i)^{3/2}\}}{3s_i\eta}.
+\end{equation}
+For $\rho_i=7.5/8$, $\eta=0.25$ already saturates the pure leading modes p=4
+and p=6. Such points test averaging or micromotion, not a strict increase of
+the analytic blocked measure. At fixed $\eta$ the continuous fraction is
+independent of g, although the physical launch energy scales as $g^2$.
+

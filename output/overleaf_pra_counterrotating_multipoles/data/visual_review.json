@@ -1,0 +1,71 @@
+{
+  "status": "PASS",
+  "reviewer": "assistant visual inspection of rendered pages",
+  "documents": {
+    "main": {
+      "PDF_sha256": "7e41256aacc1ece12ed3ce5e6c2be2f405f92e6223bb4d6b742aaa424aea7236",
+      "pages_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "render_sha256": {
+        "output/pra_counterrotating_review/main/page-1.png": "6e5a88309f3878c290ed33dafe650a47fb0701db30a816296ef32a1c536569f7",
+        "output/pra_counterrotating_review/main/page-2.png": "77fed7353f34cfcbe7ad34b69b1d59eed71b03d7f1af2ae26a5d2fb1b6a1f8b6",
+        "output/pra_counterrotating_review/main/page-3.png": "0c37707baef98f3c9355947239c683bed6d8132cea541d03632fa91090c1940d",
+        "output/pra_counterrotating_review/main/page-4.png": "b8d4f4b015b3ce5eff9e7fe43f9c467b5cf8909415bf325922d82f7c21c1fff9",
+        "output/pra_counterrotating_review/main/page-5.png": "dbed1b0c546c35e7157f8bb152cc04c27b8d60109122136c75591fb84cc9e13f",
+        "output/pra_counterrotating_review/main/page-6.png": "ab9056328a2cdffe89ea05485a8801ce6cadc84d0bc7bc36a4ec2b47472f2e57",
+        "output/pra_counterrotating_review/main/page-7.png": "e3271447ae906092236a2adc2aadfe68b8ae10e2d7f07514b223f942971283d3",
+        "output/pra_counterrotating_review/main/page-8.png": "ced4f8e680da0dcb1a572e2ff9a1efc5e201a1bccd47964c19c06b50ba3f1a06"
+      }
+    },
+    "supplementary": {
+      "PDF_sha256": "fe67414c0f46efc702aeba785e73da843f8954650e624cb4f8377e6576e117e5",
+      "pages_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "render_sha256": {
+        "output/pra_counterrotating_review/supplementary/page-01.png": "669c00eb6b18fe83f537a483834682eb9df50ee933c8b29f56637112b82c43cb",
+        "output/pra_counterrotating_review/supplementary/page-02.png": "7eb206c62dc110d81943be057514f3e45d0afe8e63bf6d7bb416237da5e71ba8",
+        "output/pra_counterrotating_review/supplementary/page-03.png": "4f212fe964fa6cc3c0e4da54fb7399b72b485788eae6468a2e01e01e3eb6255d",
+        "output/pra_counterrotating_review/supplementary/page-04.png": "240372eae807a12807e1c6d16a7e9fd2440856337500feda7d2b0c4f76ab3aa3",
+        "output/pra_counterrotating_review/supplementary/page-05.png": "8fb34bb1039a65cc0c34704a4d17f724dc1235ad111bbb2ec933f4a190308665",
+        "output/pra_counterrotating_review/supplementary/page-06.png": "45a0e5ee9a9c8d2dacbae5ad677abed5e077c21f5c9d6bb8dd19a806e7e0f883",
+        "output/pra_counterrotating_review/supplementary/page-07.png": "1aa9b490d5c96415a13368ae345519665a2cea11a6ff17e593c33ad23c80d5b6",
+        "output/pra_counterrotating_review/supplementary/page-08.png": "a70610f05f1826d9652b419a87c12e8de51e37dabd7b1af910dae25cf9ee2dab",
+        "output/pra_counterrotating_review/supplementary/page-09.png": "05a5c873c404403bf6559fd6312de83ce4bcf6ee0a4d40f629281c331944bc47",
+        "output/pra_counterrotating_review/supplementary/page-10.png": "7823bc89e15bb673bf76760f3927928ed35a4b8433293f567fce3effeb19a430",
+        "output/pra_counterrotating_review/supplementary/page-11.png": "ad6b7d3ac428d7ba5210f306476a65ab335442dbe37a047e855b19675d0f330b",
+        "output/pra_counterrotating_review/supplementary/page-12.png": "a93af7c6732e1d8bbe0aa503431682ffb40dd8bea9371558fe3b135e22819bd3"
+      }
+    }
+  },
+  "figure_color_review": "all seven figures inspected in final page renders",
+  "figure_grayscale_review": [
+    "fig1_theory",
+    "fig2_general_rf",
+    "fig3_device_spectrum",
+    "fig4_replication",
+    "fig5_geometry",
+    "figS1_survival",
+    "figS2_M3"
+  ],
+  "findings": "No clipping, overlapping text, missing glyphs or unreadable labels. All 32 M3 rows fit together. Source intervals retain stated qualifications."
+}

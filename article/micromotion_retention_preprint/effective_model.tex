@@ -1,0 +1,61 @@
+\section{Micromotion-aware effective model}
+\label{sec:effective-model}
+
+\subsection{Leading micromotion and averaged dynamics}
+
+At leading order, we write the laboratory position as
+$z(\tau)\simeq Z(\tau)+\xi(Z(\tau),\vartheta)$, where $Z$ is the slow
+oscillation centre and $\vartheta=\tau+\phi_0$ is the RF phase. To obtain
+the fast displacement $\xi$, we hold $Z$ fixed over one RF period and
+evaluate the force in Eq.~\eqref{eq:full-rf-motion} at $Z$. With
+$d(Z,\vartheta)=f(Z)e^{-i\vartheta}+h(Z)e^{i\vartheta}$, the fast equation
+and its zero-mean periodic solution are
+\begin{align}
+ \partial_\vartheta^2\xi(Z,\vartheta)&=-\overline{d(Z,\vartheta)},
+ \label{eq:leading-fast-equation}\\
+ \xi(Z,\vartheta)&=\overline{d(Z,\vartheta)}.
+ \label{eq:leading-micromotion}
+\end{align}
+Both harmonics in $d$ have unit dimensionless angular frequency, so two
+phase derivatives reverse the sign. The periodicity and zero phase mean
+fix the two integration constants.
+
+At fixed slow variables, the RF force evaluated at $Z$ averages to zero.
+The first nonzero contribution comes from the term linear in $\xi$ in the
+spatial Taylor expansion of Eq.~\eqref{eq:full-rf-motion}. Let $d_Z$ denote
+the complex spatial derivative of $d$, and let $\langle\cdot\rangle_\vartheta$
+denote the average over one RF period. Using Eq.~\eqref{eq:leading-micromotion}
+gives the leading slow equation
+\begin{align}
+ \ddot Z &=-\left\langle\overline{d_Z\xi}\right\rangle_\vartheta
+           =-\left\langle\overline{d_Z}\,d\right\rangle_\vartheta
+           \notag\\
+         &=-\overline{f'(Z)}\,f(Z)-\overline{h'(Z)}\,h(Z).
+ \label{eq:leading-slow-force}
+\end{align}
+The cross terms between the two families oscillate at twice the drive
+frequency and average to zero. Equation~\eqref{eq:leading-slow-force} is
+the negative complex gradient of the dimensionless pseudopotential
+\begin{equation}
+ U(Z)=\tfrac12\bigl(|f(Z)|^2+|h(Z)|^2\bigr).
+ \label{eq:leading-pseudopotential}
+\end{equation}
+Spatial harmonics within each family are summed before taking the squared
+modulus, so their interference remains in $U$.
+
+For the ensemble in Eq.~\eqref{eq:rf-launch-law}, the leading displacement
+$\xi$ in Eq.~\eqref{eq:leading-micromotion} determines how the prescribed
+centre state $(Z_0,V_0)$ is converted to the laboratory state. The velocity
+follows by differentiating $Z+\xi(Z,\vartheta)$ along the centre motion,
+with $V=\dot Z$ and $\dot\vartheta=1$. At launch this gives
+\begin{align}
+ z_0 &= Z_0+\xi(Z_0,\phi_0),\notag\\
+ \dot z_0 &= V_0+D_Z\xi(Z_0,\phi_0)[V_0]
+                 +\partial_\vartheta\xi(Z_0,\phi_0).
+ \label{eq:centre-to-lab-launch}
+\end{align}
+Here $D_Z\xi[V]=\overline{d_Z V}$ is the directional derivative with
+respect to the two real components of $Z$. The phase derivative
+$\partial_\vartheta\xi$ is taken at fixed $Z$. The pair $(z_0,\dot z_0)$
+in Eq.~\eqref{eq:centre-to-lab-launch} sets the physical initial condition
+for the full RF trajectory.

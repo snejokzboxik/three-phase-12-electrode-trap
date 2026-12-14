@@ -1,0 +1,36 @@
+{
+  "comparisons": [
+    {
+      "blocked": 950,
+      "blocked_exit_increase_pp": 10.0,
+      "cap64_retention_shift_g2_pp": 0.0,
+      "exits_g1": 52,
+      "exits_g2": 147,
+      "n": 4,
+      "p": 2,
+      "unresolved": 0
+    },
+    {
+      "blocked": 1012,
+      "blocked_exit_increase_pp": 14.82213438735178,
+      "cap64_retention_shift_g2_pp": -0.09765625,
+      "exits_g1": 48,
+      "exits_g2": 198,
+      "n": 8,
+      "p": 4,
+      "unresolved": 0
+    },
+    {
+      "blocked": 1018,
+      "blocked_exit_increase_pp": 28.290766208251473,
+      "cap64_retention_shift_g2_pp": 0.09765625,
+      "exits_g1": 58,
+      "exits_g2": 346,
+      "n": 12,
+      "p": 4,
+      "unresolved": 0
+    }
+  ],
+  "criterion": "no >1 pp blocked-exit degradation g1->g2 beyond g2 cap16/cap64 sensitivity; otherwise stop at g2",
+  "run": false
+}

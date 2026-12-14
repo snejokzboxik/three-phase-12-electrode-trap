@@ -1,0 +1,16 @@
+{
+  "asset_paths": [
+    "outputs/meshes/gmsh_50um/trap.msh",
+    "outputs/abc_validation/direct_fem_validation/v2/h50_P4/sector_solution.npz"
+  ],
+  "asset_sha256": [
+    "8ea670e6bf5bada2c86756bc98718063fe38cbfd1692c872c4a4e77f59b1a284",
+    "336882933c476bc7ecd2fd97bdc060991ddda5b6d685a3c0889e5ee36b493872"
+  ],
+  "baseline_reused": true,
+  "reconstruction_sha256": {
+    "N48": "a12b953c5fa5375ae09bf964c33e35fefcf5319141559f5f27df612d7a04c4d1",
+    "N96": "8b8a8f7b5278a6364fc1a3b9839bc04afc31d04565586f7e7183060f0f945c13"
+  },
+  "status": "PASS"
+}

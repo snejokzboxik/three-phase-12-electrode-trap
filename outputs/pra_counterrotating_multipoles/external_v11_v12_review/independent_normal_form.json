@@ -1,0 +1,46 @@
+{
+  "status": "PASS_FIRST_EQUATION_AND_H2_ONLY",
+  "method": "Real Cartesian monomial operator; archived code instead uses eigenmode multinomials",
+  "cases": [
+    {
+      "case": 3,
+      "n": 7,
+      "polynomial_dimension": 120,
+      "states": 2048,
+      "min_detuning": 0.7216541525546645,
+      "coefficient_residual": 9.096057172999542e-13,
+      "homological_residual": 2.4444064400178855e-14,
+      "homological_relative_L2_residual": 2.2244903937057838e-12,
+      "potential_expansion_residual": 5.898697549827395e-18,
+      "H2_difference_vs_archived": 4.991666802123262e-16,
+      "H2_relative_L2_difference": 1.7780778542475776e-13
+    },
+    {
+      "case": 5,
+      "n": 9,
+      "polynomial_dimension": 220,
+      "states": 2048,
+      "min_detuning": 0.6421267675702831,
+      "coefficient_residual": 2.329443027495599e-10,
+      "homological_residual": 1.4160638592746506e-11,
+      "homological_relative_L2_residual": 1.8623166120434482e-09,
+      "potential_expansion_residual": 6.1331736667334966e-18,
+      "H2_difference_vs_archived": 3.061288202099721e-14,
+      "H2_relative_L2_difference": 1.575403075120984e-11
+    },
+    {
+      "case": 131,
+      "n": 8,
+      "polynomial_dimension": 165,
+      "states": 2048,
+      "min_detuning": 0.5909308240208571,
+      "coefficient_residual": 2.1827872842550278e-11,
+      "homological_residual": 3.16803948868555e-13,
+      "homological_relative_L2_residual": 3.672305211391272e-11,
+      "potential_expansion_residual": 6.254634441385502e-18,
+      "H2_difference_vs_archived": 3.3842286611962535e-15,
+      "H2_relative_L2_difference": 1.0211337002022404e-12
+    }
+  ],
+  "limitation": "No proof of small generators, second-order reconstruction, long-time remainder or H_eff retention accuracy"
+}

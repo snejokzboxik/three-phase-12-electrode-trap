@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "RF_records": {
+    "rf64": 27136,
+    "rf128": 27136,
+    "holdout128": 54272,
+    "holdout_dop32": 7680,
+    "mixed_external/rf64": 12288,
+    "mixed_external/rf128": 12288
+  },
+  "RF_total": 140800,
+  "numerical_error_status": 0,
+  "slow_records": {
+    "slow16": 6656,
+    "slow32": 6656,
+    "holdout_slow32": 13312,
+    "mixed_external/slow16": 12288,
+    "mixed_external/slow32": 12288
+  },
+  "slow_total": 51200,
+  "configurations": 130,
+  "final_holdout_cases": 130,
+  "MAE_pp": 1.9110576923076923,
+  "worst_abs_error_pp": 21.09375,
+  "within_2pp": 99,
+  "within_5pp": 115,
+  "note": "Audit checks completeness and internal arithmetic, not physical accuracy or scientific priority."
+}

@@ -1,0 +1,168 @@
+{
+  "FEM_validated_radii_mm": [
+    0.3,
+    0.6,
+    1.5,
+    1.9
+  ],
+  "N48_diagnostic_unit_sensitive_profiles": 1,
+  "RF_audit": {
+    "CI_scope": "pointwise paired Student t over four independent scramble differences; no IID Bernoulli errors",
+    "RF_outcomes": 16384,
+    "RF_primary_reused": 2048,
+    "max_cutoff_step_net_pp": 0.09765625,
+    "max_mesh_net_pp": 0.29296875,
+    "new_RF_controls": 8192,
+    "new_RF_primary": 14336,
+    "source_sha256": "a1a6491f538ed54f8004899d2e757ad4f9e55742148b18126b49ea9e37d9c137",
+    "status": "PASS_WITH_LIMITS",
+    "unresolved": 0
+  },
+  "additional_native_refinement": {
+    "interpretation": "Original coarse native fate is not converged; later profiles diagnose sensitivity without proving a unique exact exit time",
+    "max_tightened_exit_difference_RF": 0.0,
+    "profiles": 1,
+    "status": "COMPLETE_WITH_PROFILE_SENSITIVITY",
+    "tightened_status_disagreements": 1,
+    "unresolved_numerical_errors": 0
+  },
+  "canonical_archive_reference_audit": {
+    "SI_roundtrip_additional_references": 2,
+    "canonical_native_N48_status_disagreements": 2,
+    "exact_archive_additional_references": 2,
+    "max_unit_roundtrip_initial_error": 8.673617379884035e-19,
+    "scope": "R2027/h35 N48 fate changes with a one-ULP velocity roundtrip. Canonical archived numbers are used; ensemble 0..1023 is unchanged. No chaos or unique individual-fate claim.",
+    "source_sha256": "c4e884cc4f3109f48c9605da494f14bc4db158ca3d591b0104f7b35b62b7d232",
+    "status": "COMPLETE_WITH_INDIVIDUAL_LIMITS",
+    "unit_roundtrip_sensitive_diagnostic_profiles": 1
+  },
+  "checks": {
+    "RF_population_controls": true,
+    "archive_method_comparison": true,
+    "canonical_archived_reference": true,
+    "field_mesh_cutoff_minimax": true,
+    "figure_QC": true,
+    "four_radius_trend": true,
+    "full_P4_sector_equivalence": true,
+    "native_fate_refinement_completed": true,
+    "native_prespecified_complete": true,
+    "parent_integrity": true,
+    "positive_paired_gaps": true,
+    "tests": true
+  },
+  "distinct_native_archival_indices": 22,
+  "environment": {
+    "RF_workers": 4,
+    "field_solver_BLAS_threads": 1,
+    "native_workers": 4,
+    "packages": {
+      "gmsh": "4.15.2",
+      "meshio": "5.3.5",
+      "numpy": "2.4.3",
+      "scikit-fem": "12.0.2",
+      "scipy": "1.18.1"
+    },
+    "python": "3.14.3"
+  },
+  "field_audit": {
+    "barrier_target": 0.03,
+    "coefficient_target": 0.01,
+    "max_barrier_cutoff_relative": 0.00010067119508017086,
+    "max_barrier_mesh_relative": 0.0007368243654570783,
+    "max_c4_mesh_relative": 0.0003602942772715778,
+    "max_c8_mesh_relative": 0.00040512407605031164,
+    "max_connectivity_refinement_relative": 9.605436767823328e-05,
+    "source_sha256": "c1963b7ac58a59bb27ae8fa145431aaa2f48193dd5a3cfc4aca6bbb3fdcb2f9d",
+    "status": "PASS"
+  },
+  "figure_QC": {
+    "checks": [
+      "readable labels and legends",
+      "four FEM radii separately marked",
+      "17 archival MFS radii remain distinguished",
+      "confidence intervals visible",
+      "no cropping"
+    ],
+    "inspected": [
+      "fields_and_barriers.png",
+      "RF_geometry.png"
+    ],
+    "status": "PASS"
+  },
+  "geometry_gap_contrasts": [
+    {
+      "CI95_high_pp": 35.07521696323802,
+      "CI95_low_pp": 20.00290803676198,
+      "contrast": "R-S gap at r1.9 minus gap at r0.3",
+      "delta_pp": 27.5390625,
+      "mesh_um": 50
+    },
+    {
+      "CI95_high_pp": 35.24421004277026,
+      "CI95_low_pp": 19.833914957229737,
+      "contrast": "R-S gap at r1.9 minus gap at r0.3",
+      "delta_pp": 27.5390625,
+      "mesh_um": 35
+    }
+  ],
+  "independent_full_P4_control": {
+    "degree": 4,
+    "full_boundary": "all twelve electrodes H_j=exp(-2*pi*i*j/3), grounded outer; independent full-domain real stiffness LU solves",
+    "full_dofs": 130309,
+    "full_residual_max": 1.9764547391352912e-14,
+    "full_triangles": 16152,
+    "gradient_max_abs_unit_V_m": 1.0598077398345955e-10,
+    "gradient_relative_rms": 1.8134713458564107e-13,
+    "mesh_sha256": "d715739ac710a119bc626b93992918dfd3f1eb3d3d54c6b3327f04dc178ec373",
+    "mesh_um": 400,
+    "points": 965,
+    "potential_max_abs_unit_V": 1.2534020906702032e-13,
+    "potential_relative_rms": 1.467024493141668e-13,
+    "scope": "same coarse P4 Galerkin space; validates sector reduction and boundary law, not h35 accuracy",
+    "sector_dofs": 11064,
+    "source_sha256": "6c4686eb4776a5f03e40cb0b2ff733dd7af51397df22feaf07bb5d803282a68f",
+    "status": "PASS"
+  },
+  "interpretation": "four-radius FEM field/barrier trend and full-complex N48 RF population validation; native-P4 diagnosis does not certify every long trajectory",
+  "native_SI_reference_audit": {
+    "additional_N48_references": 2,
+    "all_native_horizons_RF": 1000,
+    "interpretation": "26 outcome-enriched IDs; no population fraction; individual long-time fate/exit can depend on field and mesh; primary claim limited to full-complex N48",
+    "max_same_mesh_tight_exit_difference_RF": 3.2949509432000923e-07,
+    "native_mesh_discordant_IDs": 1,
+    "native_mesh_status_disagreements": 2,
+    "native_outcomes": 52,
+    "native_vs_N48_status_disagreements": 1,
+    "new_native": 48,
+    "reused_native": 4,
+    "selected_IDs": 26,
+    "source_sha256": "e17968b5ca6df0e0bac736eb3db5775f3f8a2edecaa8ce9f64cbfc068afde647",
+    "status": "COMPLETE_WITH_NATIVE_LIMITS",
+    "tight_profiles": 4,
+    "tight_status_disagreements": 1,
+    "unresolved": 0
+  },
+  "native_primary_profile_sensitive_cases": 1,
+  "native_sensitive_case": "R2027, r1.5/h50: cap50 retained; cap100 tight escaped at 605.54846 RF; cap200 tighter retained. Fate unresolved; preserve all profiles; no uniquely converged first-exit claim.",
+  "native_unresolved_fates": 1,
+  "new_RF_integrations": 22532,
+  "new_main_P4_solves": 6,
+  "new_native_profiles": 53,
+  "other_thirteen_radii": "MFS only; not reclassified as FEM",
+  "reused_RF_integrations": 2048,
+  "reused_main_P4_solutions": 2,
+  "reused_native_profiles": 4,
+  "selected_native_scheme_IDs": 26,
+  "source_sha256": "6608a06155929910c8c1fb5cd2c1c38c3abd9c6139371a2497b6f291f4b96dcb",
+  "spatial_scope": "P4 solution on affine polygonal geometry; h50/h35 measured separately; full-domain h400 control validates cyclic constraints only",
+  "stage": "E",
+  "statistical_scope": "pointwise paired Student-t over four independent scramble differences, no familywise or IID Bernoulli claim",
+  "status": "PASS_WITH_NATIVE_LIMITS",
+  "tests": {
+    "observed_pytest_summary": "123 passed in 8.34s",
+    "scope": "A-E plus native P4, full N96 force, dense events and FEM element ownership",
+    "status": "PASS",
+    "tests_passed": 123
+  },
+  "unknown_policy": "numerical_error distinct from escaped and retained; profile-sensitive native fate reported separately from integration-error counts"
+}

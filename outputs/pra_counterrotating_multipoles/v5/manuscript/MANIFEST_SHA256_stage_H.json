@@ -1,0 +1,750 @@
+{
+  ".gitignore": {
+    "bytes": 20920,
+    "sha256": "d9eba85bbb5364fc44f63c20eb84ac382ed53ac13db4a89597f061fd0a6abb62"
+  },
+  "article/pra_counterrotating_multipoles/data/ablation_effects.csv": {
+    "bytes": 18232,
+    "sha256": "cbf3776109615f77b6c685f904a4d97e1f512e2e1e5b2d09c171763fdb3c9d90"
+  },
+  "article/pra_counterrotating_multipoles/data/ablation_fields.csv": {
+    "bytes": 2950,
+    "sha256": "b9eae0a989c4cd4790b608457cd148a6c8183eb649a44b5e21c8f8682e2561a6"
+  },
+  "article/pra_counterrotating_multipoles/data/ablation_individual.csv": {
+    "bytes": 13032176,
+    "sha256": "cbed35b073b9a4deb8da90400a0e9377d6954b5e56eaa29e39f0de38a70d20a3"
+  },
+  "article/pra_counterrotating_multipoles/data/acceptance.csv": {
+    "bytes": 31915,
+    "sha256": "89e5af666e6e01b74e913269fe4bcaab6d95deb5d2ae3838136e9a63e72d692a"
+  },
+  "article/pra_counterrotating_multipoles/data/barriers.csv": {
+    "bytes": 493464,
+    "sha256": "90003354fb82158a89c2dda6a531cbd7a456da94d8d7f6e7858797593e499e10"
+  },
+  "article/pra_counterrotating_multipoles/data/field.json": {
+    "bytes": 75804,
+    "sha256": "4cf16b10205ee1435556c4314f72ea5fe52ad7fb3b56f743d5844ad9f8e3120d"
+  },
+  "article/pra_counterrotating_multipoles/data/G_audit.json": {
+    "bytes": 2804,
+    "sha256": "31910dabb391ac605c5ea1b6959596153fb5abd4c2e72f6ba2884267494c4591"
+  },
+  "article/pra_counterrotating_multipoles/data/geometry_audit.json": {
+    "bytes": 6821,
+    "sha256": "28683c95758fbe13ec1aec93d213088214b8e1da8a045d3445d64f091fc2b4fe"
+  },
+  "article/pra_counterrotating_multipoles/data/geometry_barriers.csv": {
+    "bytes": 885,
+    "sha256": "1ce6524212d0361dcf7b1a0bde626bf3d49ecd6b541b8f8275e6a8dd6429fd5e"
+  },
+  "article/pra_counterrotating_multipoles/data/geometry_coefficients.csv": {
+    "bytes": 1983,
+    "sha256": "08f4b5885c359728ffc95e856cca8ad1a408dd1a18dadca430e79e17824e844c"
+  },
+  "article/pra_counterrotating_multipoles/data/geometry_MFS.csv": {
+    "bytes": 2916,
+    "sha256": "af2ff0faf2cc0cb6881bde35a40564f5455513f8e626e03b4e28cf5c35546ce5"
+  },
+  "article/pra_counterrotating_multipoles/data/geometry_pairs.csv": {
+    "bytes": 877,
+    "sha256": "2c25c404ecc083f0de2f23653aca4d5ce4648081604c360c747946fa51bd8521"
+  },
+  "article/pra_counterrotating_multipoles/data/geometry_replicates.csv": {
+    "bytes": 6995,
+    "sha256": "c95a98d84376b9675bdfb0663c848a2a6d48e6f97478e4c41683db4756c4ec48"
+  },
+  "article/pra_counterrotating_multipoles/data/hardware.csv": {
+    "bytes": 170,
+    "sha256": "8a63daf9522dce6172ee3d121e7939a3d535deba65d2e417c461a69703f4583e"
+  },
+  "article/pra_counterrotating_multipoles/data/hardware_pairs.csv": {
+    "bytes": 833,
+    "sha256": "8b6b9b916a934d58b24a449e7cc278271dc6b0f45e4a0cfad2ed7d20807decb7"
+  },
+  "article/pra_counterrotating_multipoles/data/late_loss.csv": {
+    "bytes": 373,
+    "sha256": "4a358ec76892a89e4ae01bfd910caf80c8419519ebfffbb7ee7bc057e98b2241"
+  },
+  "article/pra_counterrotating_multipoles/data/M3.csv": {
+    "bytes": 8342,
+    "sha256": "e00404098971dae15a6cbfd4ed3d97e9ec1686e282a19cfc5154cc96cb6101d4"
+  },
+  "article/pra_counterrotating_multipoles/data/M3_control.csv": {
+    "bytes": 911,
+    "sha256": "30ed052e6919d45dfe0c4565b880b633ab76c1133c1bf4ad2b66ba2228081f5b"
+  },
+  "article/pra_counterrotating_multipoles/data/map.csv": {
+    "bytes": 4447,
+    "sha256": "8e4f25734b83eec03902545e55612e2e1eb3184e731ca32920db62118f27bac1"
+  },
+  "article/pra_counterrotating_multipoles/data/MFS_17.csv": {
+    "bytes": 5268,
+    "sha256": "ced74ff1d70d022b3fe7ea894efa568f12fc808240326b35625736f93f99a870"
+  },
+  "article/pra_counterrotating_multipoles/data/numbers_provenance.json": {
+    "bytes": 6604,
+    "sha256": "763c46e69a8afb68388d6994a1e304d1d4aaf68250df4d652345f4e90d4b7c28"
+  },
+  "article/pra_counterrotating_multipoles/data/protocol.json": {
+    "bytes": 3650,
+    "sha256": "92edf67cccfa86ade0f4aeb13e5f96560ff6c88491dc96af325e6e6202e2d0aa"
+  },
+  "article/pra_counterrotating_multipoles/data/survival.csv": {
+    "bytes": 1128,
+    "sha256": "dd272a0f20a20f4fe2bf0eb30efc3e79b22c07808d56a11625c55a15f46e0599"
+  },
+  "article/pra_counterrotating_multipoles/data/survival_steps.csv": {
+    "bytes": 148573,
+    "sha256": "f8c90404e3f370769310d466217f812dffc5e9eb7d100f6d156ab2221d443d79"
+  },
+  "article/pra_counterrotating_multipoles/data/synthetic_audit.json": {
+    "bytes": 15665,
+    "sha256": "7f186c3fe97b05c9026db8b9d78d9ea3cc82fb2aa6049f7384d95529aec30201"
+  },
+  "article/pra_counterrotating_multipoles/data/synthetic_cap.csv": {
+    "bytes": 445,
+    "sha256": "dcda7b1c3df8257ec4880afd420a9402358a5728c1f7349e2a08f6e1da78e8b3"
+  },
+  "article/pra_counterrotating_multipoles/data/synthetic_cases.csv": {
+    "bytes": 135331,
+    "sha256": "af8b88acd93f6e7fa915ad38b74b7ec6bd8853e96baf9f204ac12719e8d9a491"
+  },
+  "article/pra_counterrotating_multipoles/data/synthetic_effects.csv": {
+    "bytes": 36196,
+    "sha256": "8f0bc0db3099a77d938df5fae502ce4d9bfdbc22780eada41f30b7be6f60fc4e"
+  },
+  "article/pra_counterrotating_multipoles/data/synthetic_models.csv": {
+    "bytes": 9398,
+    "sha256": "e495f121d64c3216603dc39200d14a6e4eda2b6e013ccf0c7ac96ba30e610fb4"
+  },
+  "article/pra_counterrotating_multipoles/data/synthetic_phase.csv": {
+    "bytes": 1501,
+    "sha256": "8cf89a8a980f055a668a8670ad0097efa8ba04198bf58ac7b32269d814d76293"
+  },
+  "article/pra_counterrotating_multipoles/data/theory_curves.csv": {
+    "bytes": 23496,
+    "sha256": "1e78bb968bb0007190b6a5feeb92a38c581159c7316e5e0075b45238a2f497aa"
+  },
+  "article/pra_counterrotating_multipoles/FIGURE_CAPTIONS_EN.md": {
+    "bytes": 857,
+    "sha256": "cae65fde0afb984d0290a152f5e25b70be010e700081d111503b34947cc321ca"
+  },
+  "article/pra_counterrotating_multipoles/FIGURE_MANIFEST.csv": {
+    "bytes": 2832,
+    "sha256": "1e39c074a9a373b922d2f9a01277e07f21f2bd544f996f6bd8795d0157b9b35e"
+  },
+  "article/pra_counterrotating_multipoles/figures/fig1_theory.pdf": {
+    "bytes": 26600,
+    "sha256": "a879678d6838e752a2276ed73966f8133e32fd1d2860ac974b1649110324a1ca"
+  },
+  "article/pra_counterrotating_multipoles/figures/fig1_theory.png": {
+    "bytes": 124879,
+    "sha256": "09aab4faefa6e1c6b297b896bf5b42309c1421a1de2e31c5683a3f4ea5dc836d"
+  },
+  "article/pra_counterrotating_multipoles/figures/fig1_theory.svg": {
+    "bytes": 64840,
+    "sha256": "b2646d8176535159c8b513536828ecd070f5fa74405e32e729fdea437f3cc3ad"
+  },
+  "article/pra_counterrotating_multipoles/figures/fig2_general_rf.pdf": {
+    "bytes": 29211,
+    "sha256": "1430d9ad32eb3abf9fffc3afac87bed0b8b228edd9be5ccfde302abcefb89eff"
+  },
+  "article/pra_counterrotating_multipoles/figures/fig2_general_rf.png": {
+    "bytes": 101069,
+    "sha256": "10c4df222e65af5ad5bec0be56b734d583fc2686ea7ec8b1a58443708b13018f"
+  },
+  "article/pra_counterrotating_multipoles/figures/fig2_general_rf.svg": {
+    "bytes": 89060,
+    "sha256": "317b900b633511c5eba507f79f5e7c74e3660e241d7248a15b89167d5d98275d"
+  },
+  "article/pra_counterrotating_multipoles/figures/fig3_device_spectrum.pdf": {
+    "bytes": 19063,
+    "sha256": "b2b4ee479d7ab93f142191fe034e52e41c85e57ec82d76ea53a83dd743ed1b85"
+  },
+  "article/pra_counterrotating_multipoles/figures/fig3_device_spectrum.png": {
+    "bytes": 99070,
+    "sha256": "1003f0572b3f40d2d8ceed78f748d31844853a02877a9b3d7695629a4ae6f918"
+  },
+  "article/pra_counterrotating_multipoles/figures/fig3_device_spectrum.svg": {
+    "bytes": 55043,
+    "sha256": "2908a4c958633d5a87de49494f2810e15144c3c2b98d735244259fe2f5e3e37b"
+  },
+  "article/pra_counterrotating_multipoles/figures/fig4_replication.pdf": {
+    "bytes": 13808,
+    "sha256": "a23de11b7d32c5d12abdb923630353f1caacd50f68a65e8b3d5f6b198459de8c"
+  },
+  "article/pra_counterrotating_multipoles/figures/fig4_replication.png": {
+    "bytes": 37656,
+    "sha256": "e4cd10fefff31d86fad3bea2ed5bf7445d2caedb0788ba5a20c77ea93cff6574"
+  },
+  "article/pra_counterrotating_multipoles/figures/fig4_replication.svg": {
+    "bytes": 19897,
+    "sha256": "893a9a7abc5be5c905c5d66c948c03b619e3130eda3d702e0abb795f2c526beb"
+  },
+  "article/pra_counterrotating_multipoles/figures/fig5_geometry.pdf": {
+    "bytes": 21820,
+    "sha256": "d9d30a8746ffcb9ef54f6f67bb78cf082a1d23eb1b79a96d7a564034ef8bd208"
+  },
+  "article/pra_counterrotating_multipoles/figures/fig5_geometry.png": {
+    "bytes": 82256,
+    "sha256": "fef287d63efdd714525abfd500d347db558e1b5fbcf33638e73d9ecfa325e0f0"
+  },
+  "article/pra_counterrotating_multipoles/figures/fig5_geometry.svg": {
+    "bytes": 42064,
+    "sha256": "4a09cef65fd628e11812ce889254b5c7001153137634202303d6cf7552a87955"
+  },
+  "article/pra_counterrotating_multipoles/figures/figS1_survival.pdf": {
+    "bytes": 25765,
+    "sha256": "344bb760870e56bf6f282f337f162baa90034961f63359910ffc3060cec0310e"
+  },
+  "article/pra_counterrotating_multipoles/figures/figS1_survival.png": {
+    "bytes": 53404,
+    "sha256": "817026f905121a63f540199e417340f7f42c82cc7377d3b4e7823486e24abc87"
+  },
+  "article/pra_counterrotating_multipoles/figures/figS1_survival.svg": {
+    "bytes": 63423,
+    "sha256": "7193328e38aec7980b22665e6c1d723cc45c1ce02dc46f5edfedd18823396f2a"
+  },
+  "article/pra_counterrotating_multipoles/figures/figS2_M3.pdf": {
+    "bytes": 15843,
+    "sha256": "f8e80ee9a878ae05fa781479f4e08d5863bf9d7bce9111bb6afd244bc73a8032"
+  },
+  "article/pra_counterrotating_multipoles/figures/figS2_M3.png": {
+    "bytes": 32339,
+    "sha256": "ac9c1b684b06a1028b16986c51459873159edb289d49d35f81c45e0012731bd9"
+  },
+  "article/pra_counterrotating_multipoles/figures/figS2_M3.svg": {
+    "bytes": 35939,
+    "sha256": "1248e7a2b865eb7261e0e3d32e0c3f1e74181050e446a6b798f1098c42f6220d"
+  },
+  "article/pra_counterrotating_multipoles/main.tex": {
+    "bytes": 31429,
+    "sha256": "f293104db0a48140791b2033b41d75c224a737806ca2279c98f20c827286257b"
+  },
+  "article/pra_counterrotating_multipoles/numbers.tex": {
+    "bytes": 1308,
+    "sha256": "e25fb1b0fc09ac6b605f768d0586060825dfbc3a149c34ce916f91cc1b63bdaf"
+  },
+  "article/pra_counterrotating_multipoles/README.md": {
+    "bytes": 3433,
+    "sha256": "be91cddd0affe8c949e83d314e748ad660f6d094ad77c430dc4122f322fae02d"
+  },
+  "article/pra_counterrotating_multipoles/references.bib": {
+    "bytes": 3089,
+    "sha256": "6784290d01eca47d11fd811e69be83446f39ce679b6e78a02afe39f21e9cec77"
+  },
+  "article/pra_counterrotating_multipoles/supplementary.tex": {
+    "bytes": 23344,
+    "sha256": "e309bc2b29158032fe2125f5efb8f8dfdc64a32387f5fc62776a88d4284b004e"
+  },
+  "article/pra_counterrotating_multipoles/tables/ablation_new.tex": {
+    "bytes": 852,
+    "sha256": "42a8676435e9ea60297257f704df33bb54a93046002812771ba8c277551e037f"
+  },
+  "article/pra_counterrotating_multipoles/tables/M3_factorial.tex": {
+    "bytes": 1798,
+    "sha256": "4e392d36a110a7238d594d16939e12a6cc500a031d7ee68a47ac1eaaa547eaf8"
+  },
+  "article/pra_counterrotating_multipoles/tables/survival.tex": {
+    "bytes": 885,
+    "sha256": "4edea16463c91d62ce3b25e48066a385b51cd43a137846383381b605038d7cdf"
+  },
+  "article/pra_counterrotating_multipoles/tables/synthetic_contrasts.tex": {
+    "bytes": 5069,
+    "sha256": "f4dd80e6beecb72e40fcb5fa3096547f64968ce56256cfb5f4a3c83be15d70fe"
+  },
+  "article/pra_counterrotating_multipoles/theory_aperture.tex": {
+    "bytes": 4186,
+    "sha256": "e66d2c3e22e476a84c6c9463573aa1b2866b5b4dd709d641808418e04d107b94"
+  },
+  "article/pra_counterrotating_multipoles/theory_identity.tex": {
+    "bytes": 6048,
+    "sha256": "ae0eabdb932b4ce29925ff157c837faeabcd3126affb5ee07aa3f60eb708fa77"
+  },
+  "article/pra_counterrotating_multipoles/theory_measure.tex": {
+    "bytes": 3174,
+    "sha256": "a5ce63a9649d00b2efaf1e2a534a59b862aa0bdf7233ce561d9bc8640386d423"
+  },
+  "output/article/pra_counterrotating_multipoles_package_audit.json": {
+    "bytes": 1343,
+    "sha256": "0856352efa2f36714f1ed8a7d0d000b019f3eb9f76e1e8334fcc8f976243a34b"
+  },
+  "output/article/pra_counterrotating_multipoles_sources.zip": {
+    "bytes": 3654730,
+    "sha256": "806b8e9deccb07d62b0dbb330f6bc550ad57e08777114cc7354aaf1a88a37fa6"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/claims_audit.csv": {
+    "bytes": 2639,
+    "sha256": "8313cb8aea34147cb51f20020285f66dede909ad20dbb07d722d502017362ede"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/ablation_effects.csv": {
+    "bytes": 18232,
+    "sha256": "cbf3776109615f77b6c685f904a4d97e1f512e2e1e5b2d09c171763fdb3c9d90"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/ablation_fields.csv": {
+    "bytes": 2950,
+    "sha256": "b9eae0a989c4cd4790b608457cd148a6c8183eb649a44b5e21c8f8682e2561a6"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/ablation_individual.csv": {
+    "bytes": 13032176,
+    "sha256": "cbed35b073b9a4deb8da90400a0e9377d6954b5e56eaa29e39f0de38a70d20a3"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/acceptance.csv": {
+    "bytes": 31915,
+    "sha256": "89e5af666e6e01b74e913269fe4bcaab6d95deb5d2ae3838136e9a63e72d692a"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/barriers.csv": {
+    "bytes": 493464,
+    "sha256": "90003354fb82158a89c2dda6a531cbd7a456da94d8d7f6e7858797593e499e10"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/field.json": {
+    "bytes": 75804,
+    "sha256": "4cf16b10205ee1435556c4314f72ea5fe52ad7fb3b56f743d5844ad9f8e3120d"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/G_audit.json": {
+    "bytes": 2804,
+    "sha256": "31910dabb391ac605c5ea1b6959596153fb5abd4c2e72f6ba2884267494c4591"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/geometry_audit.json": {
+    "bytes": 6821,
+    "sha256": "28683c95758fbe13ec1aec93d213088214b8e1da8a045d3445d64f091fc2b4fe"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/geometry_barriers.csv": {
+    "bytes": 885,
+    "sha256": "1ce6524212d0361dcf7b1a0bde626bf3d49ecd6b541b8f8275e6a8dd6429fd5e"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/geometry_coefficients.csv": {
+    "bytes": 1983,
+    "sha256": "08f4b5885c359728ffc95e856cca8ad1a408dd1a18dadca430e79e17824e844c"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/geometry_MFS.csv": {
+    "bytes": 2916,
+    "sha256": "af2ff0faf2cc0cb6881bde35a40564f5455513f8e626e03b4e28cf5c35546ce5"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/geometry_pairs.csv": {
+    "bytes": 877,
+    "sha256": "2c25c404ecc083f0de2f23653aca4d5ce4648081604c360c747946fa51bd8521"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/geometry_replicates.csv": {
+    "bytes": 6995,
+    "sha256": "c95a98d84376b9675bdfb0663c848a2a6d48e6f97478e4c41683db4756c4ec48"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/hardware.csv": {
+    "bytes": 170,
+    "sha256": "8a63daf9522dce6172ee3d121e7939a3d535deba65d2e417c461a69703f4583e"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/hardware_pairs.csv": {
+    "bytes": 833,
+    "sha256": "8b6b9b916a934d58b24a449e7cc278271dc6b0f45e4a0cfad2ed7d20807decb7"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/input_provenance.json": {
+    "bytes": 9247,
+    "sha256": "b2db90253b72acd29548f485a352bf23cafec1f4d10742111a8a4f253d946191"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/late_loss.csv": {
+    "bytes": 373,
+    "sha256": "4a358ec76892a89e4ae01bfd910caf80c8419519ebfffbb7ee7bc057e98b2241"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/M3.csv": {
+    "bytes": 8342,
+    "sha256": "e00404098971dae15a6cbfd4ed3d97e9ec1686e282a19cfc5154cc96cb6101d4"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/M3_control.csv": {
+    "bytes": 911,
+    "sha256": "30ed052e6919d45dfe0c4565b880b633ab76c1133c1bf4ad2b66ba2228081f5b"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/map.csv": {
+    "bytes": 4447,
+    "sha256": "8e4f25734b83eec03902545e55612e2e1eb3184e731ca32920db62118f27bac1"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/MFS_17.csv": {
+    "bytes": 5268,
+    "sha256": "ced74ff1d70d022b3fe7ea894efa568f12fc808240326b35625736f93f99a870"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/numbers_audit.json": {
+    "bytes": 167,
+    "sha256": "ab06e4c5f318d604d3dd60be6faf755214f8ecf6e2a56f689e0b0a6f0fd9d131"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/numbers_provenance.json": {
+    "bytes": 6604,
+    "sha256": "763c46e69a8afb68388d6994a1e304d1d4aaf68250df4d652345f4e90d4b7c28"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/protocol.json": {
+    "bytes": 3650,
+    "sha256": "92edf67cccfa86ade0f4aeb13e5f96560ff6c88491dc96af325e6e6202e2d0aa"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/survival.csv": {
+    "bytes": 1128,
+    "sha256": "dd272a0f20a20f4fe2bf0eb30efc3e79b22c07808d56a11625c55a15f46e0599"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/survival_steps.csv": {
+    "bytes": 148573,
+    "sha256": "f8c90404e3f370769310d466217f812dffc5e9eb7d100f6d156ab2221d443d79"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/synthetic_audit.json": {
+    "bytes": 15665,
+    "sha256": "7f186c3fe97b05c9026db8b9d78d9ea3cc82fb2aa6049f7384d95529aec30201"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/synthetic_cap.csv": {
+    "bytes": 445,
+    "sha256": "dcda7b1c3df8257ec4880afd420a9402358a5728c1f7349e2a08f6e1da78e8b3"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/synthetic_cases.csv": {
+    "bytes": 135331,
+    "sha256": "af8b88acd93f6e7fa915ad38b74b7ec6bd8853e96baf9f204ac12719e8d9a491"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/synthetic_effects.csv": {
+    "bytes": 36196,
+    "sha256": "8f0bc0db3099a77d938df5fae502ce4d9bfdbc22780eada41f30b7be6f60fc4e"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/synthetic_models.csv": {
+    "bytes": 9398,
+    "sha256": "e495f121d64c3216603dc39200d14a6e4eda2b6e013ccf0c7ac96ba30e610fb4"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/synthetic_phase.csv": {
+    "bytes": 1501,
+    "sha256": "8cf89a8a980f055a668a8670ad0097efa8ba04198bf58ac7b32269d814d76293"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/theory_curves.csv": {
+    "bytes": 23496,
+    "sha256": "1e78bb968bb0007190b6a5feeb92a38c581159c7316e5e0075b45238a2f497aa"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/data/visual_review.json": {
+    "bytes": 3887,
+    "sha256": "a50c464513f870eecff4e5cd3e0367cac285be41b406fa115df66cb5df86c103"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/FIGURE_CAPTIONS_EN.md": {
+    "bytes": 857,
+    "sha256": "cae65fde0afb984d0290a152f5e25b70be010e700081d111503b34947cc321ca"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/FIGURE_MANIFEST.csv": {
+    "bytes": 2832,
+    "sha256": "1e39c074a9a373b922d2f9a01277e07f21f2bd544f996f6bd8795d0157b9b35e"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/figures/fig1_theory.pdf": {
+    "bytes": 26600,
+    "sha256": "a879678d6838e752a2276ed73966f8133e32fd1d2860ac974b1649110324a1ca"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/figures/fig1_theory.png": {
+    "bytes": 124879,
+    "sha256": "09aab4faefa6e1c6b297b896bf5b42309c1421a1de2e31c5683a3f4ea5dc836d"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/figures/fig1_theory.svg": {
+    "bytes": 64840,
+    "sha256": "b2646d8176535159c8b513536828ecd070f5fa74405e32e729fdea437f3cc3ad"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/figures/fig2_general_rf.pdf": {
+    "bytes": 29211,
+    "sha256": "1430d9ad32eb3abf9fffc3afac87bed0b8b228edd9be5ccfde302abcefb89eff"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/figures/fig2_general_rf.png": {
+    "bytes": 101069,
+    "sha256": "10c4df222e65af5ad5bec0be56b734d583fc2686ea7ec8b1a58443708b13018f"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/figures/fig2_general_rf.svg": {
+    "bytes": 89060,
+    "sha256": "317b900b633511c5eba507f79f5e7c74e3660e241d7248a15b89167d5d98275d"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/figures/fig3_device_spectrum.pdf": {
+    "bytes": 19063,
+    "sha256": "b2b4ee479d7ab93f142191fe034e52e41c85e57ec82d76ea53a83dd743ed1b85"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/figures/fig3_device_spectrum.png": {
+    "bytes": 99070,
+    "sha256": "1003f0572b3f40d2d8ceed78f748d31844853a02877a9b3d7695629a4ae6f918"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/figures/fig3_device_spectrum.svg": {
+    "bytes": 55043,
+    "sha256": "2908a4c958633d5a87de49494f2810e15144c3c2b98d735244259fe2f5e3e37b"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/figures/fig4_replication.pdf": {
+    "bytes": 13808,
+    "sha256": "a23de11b7d32c5d12abdb923630353f1caacd50f68a65e8b3d5f6b198459de8c"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/figures/fig4_replication.png": {
+    "bytes": 37656,
+    "sha256": "e4cd10fefff31d86fad3bea2ed5bf7445d2caedb0788ba5a20c77ea93cff6574"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/figures/fig4_replication.svg": {
+    "bytes": 19897,
+    "sha256": "893a9a7abc5be5c905c5d66c948c03b619e3130eda3d702e0abb795f2c526beb"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/figures/fig5_geometry.pdf": {
+    "bytes": 21820,
+    "sha256": "d9d30a8746ffcb9ef54f6f67bb78cf082a1d23eb1b79a96d7a564034ef8bd208"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/figures/fig5_geometry.png": {
+    "bytes": 82256,
+    "sha256": "fef287d63efdd714525abfd500d347db558e1b5fbcf33638e73d9ecfa325e0f0"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/figures/fig5_geometry.svg": {
+    "bytes": 42064,
+    "sha256": "4a09cef65fd628e11812ce889254b5c7001153137634202303d6cf7552a87955"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/figures/figS1_survival.pdf": {
+    "bytes": 25765,
+    "sha256": "344bb760870e56bf6f282f337f162baa90034961f63359910ffc3060cec0310e"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/figures/figS1_survival.png": {
+    "bytes": 53404,
+    "sha256": "817026f905121a63f540199e417340f7f42c82cc7377d3b4e7823486e24abc87"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/figures/figS1_survival.svg": {
+    "bytes": 63423,
+    "sha256": "7193328e38aec7980b22665e6c1d723cc45c1ce02dc46f5edfedd18823396f2a"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/figures/figS2_M3.pdf": {
+    "bytes": 15843,
+    "sha256": "f8e80ee9a878ae05fa781479f4e08d5863bf9d7bce9111bb6afd244bc73a8032"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/figures/figS2_M3.png": {
+    "bytes": 32339,
+    "sha256": "ac9c1b684b06a1028b16986c51459873159edb289d49d35f81c45e0012731bd9"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/figures/figS2_M3.svg": {
+    "bytes": 35939,
+    "sha256": "1248e7a2b865eb7261e0e3d32e0c3f1e74181050e446a6b798f1098c42f6220d"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/LIMITATIONS.md": {
+    "bytes": 1561,
+    "sha256": "93547a225e9d60ad60665b59f97790a41ef659a457a419ad112efdc8f1cdff09"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/main.bbl": {
+    "bytes": 8219,
+    "sha256": "2fa6f845976eccfdecd5ba901213241b137db113fe0bf659b9a5a4c8f691ce64"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/main.pdf": {
+    "bytes": 491099,
+    "sha256": "7e41256aacc1ece12ed3ce5e6c2be2f405f92e6223bb4d6b742aaa424aea7236"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/main.tex": {
+    "bytes": 31429,
+    "sha256": "f293104db0a48140791b2033b41d75c224a737806ca2279c98f20c827286257b"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/numbers.tex": {
+    "bytes": 1308,
+    "sha256": "e25fb1b0fc09ac6b605f768d0586060825dfbc3a149c34ce916f91cc1b63bdaf"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/README.md": {
+    "bytes": 3433,
+    "sha256": "be91cddd0affe8c949e83d314e748ad660f6d094ad77c430dc4122f322fae02d"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/references.bib": {
+    "bytes": 3089,
+    "sha256": "6784290d01eca47d11fd811e69be83446f39ce679b6e78a02afe39f21e9cec77"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/SOURCE_MANIFEST_SHA256.json": {
+    "bytes": 10425,
+    "sha256": "ed79b733d7bb5c508ab46584de3f62f11c912d4a25968c6a9c5443c589fa582e"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/supplementary.bbl": {
+    "bytes": 8219,
+    "sha256": "4950e99c0a9c2a2d33e0fe1827382a71f960a5590bb92f548bcd472e31aebaf8"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/supplementary.pdf": {
+    "bytes": 446360,
+    "sha256": "fe67414c0f46efc702aeba785e73da843f8954650e624cb4f8377e6576e117e5"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/supplementary.tex": {
+    "bytes": 23344,
+    "sha256": "e309bc2b29158032fe2125f5efb8f8dfdc64a32387f5fc62776a88d4284b004e"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/tables/ablation_new.tex": {
+    "bytes": 852,
+    "sha256": "42a8676435e9ea60297257f704df33bb54a93046002812771ba8c277551e037f"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/tables/M3_factorial.tex": {
+    "bytes": 1798,
+    "sha256": "4e392d36a110a7238d594d16939e12a6cc500a031d7ee68a47ac1eaaa547eaf8"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/tables/survival.tex": {
+    "bytes": 885,
+    "sha256": "4edea16463c91d62ce3b25e48066a385b51cd43a137846383381b605038d7cdf"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/tables/synthetic_contrasts.tex": {
+    "bytes": 5069,
+    "sha256": "f4dd80e6beecb72e40fcb5fa3096547f64968ce56256cfb5f4a3c83be15d70fe"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/theory_aperture.tex": {
+    "bytes": 4186,
+    "sha256": "e66d2c3e22e476a84c6c9463573aa1b2866b5b4dd709d641808418e04d107b94"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/theory_identity.tex": {
+    "bytes": 6048,
+    "sha256": "ae0eabdb932b4ce29925ff157c837faeabcd3126affb5ee07aa3f60eb708fa77"
+  },
+  "output/overleaf_pra_counterrotating_multipoles/theory_measure.tex": {
+    "bytes": 3174,
+    "sha256": "a5ce63a9649d00b2efaf1e2a534a59b862aa0bdf7233ce561d9bc8640386d423"
+  },
+  "output/pdf/pra_counterrotating_multipoles_main.pdf": {
+    "bytes": 491099,
+    "sha256": "7e41256aacc1ece12ed3ce5e6c2be2f405f92e6223bb4d6b742aaa424aea7236"
+  },
+  "output/pdf/pra_counterrotating_multipoles_supplementary.pdf": {
+    "bytes": 446360,
+    "sha256": "fe67414c0f46efc702aeba785e73da843f8954650e624cb4f8377e6576e117e5"
+  },
+  "output/pra_counterrotating_review/main/contact_sheet.png": {
+    "bytes": 756892,
+    "sha256": "e4f634dc0d1bd2aa7a67707b6a46562a3517058b70a63a700dbe2e01c099c9c7"
+  },
+  "output/pra_counterrotating_review/main/page-1.png": {
+    "bytes": 383168,
+    "sha256": "6e5a88309f3878c290ed33dafe650a47fb0701db30a816296ef32a1c536569f7"
+  },
+  "output/pra_counterrotating_review/main/page-2.png": {
+    "bytes": 359627,
+    "sha256": "77fed7353f34cfcbe7ad34b69b1d59eed71b03d7f1af2ae26a5d2fb1b6a1f8b6"
+  },
+  "output/pra_counterrotating_review/main/page-3.png": {
+    "bytes": 320788,
+    "sha256": "0c37707baef98f3c9355947239c683bed6d8132cea541d03632fa91090c1940d"
+  },
+  "output/pra_counterrotating_review/main/page-4.png": {
+    "bytes": 452505,
+    "sha256": "b8d4f4b015b3ce5eff9e7fe43f9c467b5cf8909415bf325922d82f7c21c1fff9"
+  },
+  "output/pra_counterrotating_review/main/page-5.png": {
+    "bytes": 275003,
+    "sha256": "dbed1b0c546c35e7157f8bb152cc04c27b8d60109122136c75591fb84cc9e13f"
+  },
+  "output/pra_counterrotating_review/main/page-6.png": {
+    "bytes": 228981,
+    "sha256": "ab9056328a2cdffe89ea05485a8801ce6cadc84d0bc7bc36a4ec2b47472f2e57"
+  },
+  "output/pra_counterrotating_review/main/page-7.png": {
+    "bytes": 373806,
+    "sha256": "e3271447ae906092236a2adc2aadfe68b8ae10e2d7f07514b223f942971283d3"
+  },
+  "output/pra_counterrotating_review/main/page-8.png": {
+    "bytes": 196952,
+    "sha256": "ced4f8e680da0dcb1a572e2ff9a1efc5e201a1bccd47964c19c06b50ba3f1a06"
+  },
+  "output/pra_counterrotating_review/supplementary/contact_sheet.png": {
+    "bytes": 936149,
+    "sha256": "3026a359dd770b9b3db9a770c4a4488cf3a617a15933c8136f225022ee979d4f"
+  },
+  "output/pra_counterrotating_review/supplementary/page-01.png": {
+    "bytes": 222972,
+    "sha256": "669c00eb6b18fe83f537a483834682eb9df50ee933c8b29f56637112b82c43cb"
+  },
+  "output/pra_counterrotating_review/supplementary/page-02.png": {
+    "bytes": 221934,
+    "sha256": "7eb206c62dc110d81943be057514f3e45d0afe8e63bf6d7bb416237da5e71ba8"
+  },
+  "output/pra_counterrotating_review/supplementary/page-03.png": {
+    "bytes": 302775,
+    "sha256": "4f212fe964fa6cc3c0e4da54fb7399b72b485788eae6468a2e01e01e3eb6255d"
+  },
+  "output/pra_counterrotating_review/supplementary/page-04.png": {
+    "bytes": 257087,
+    "sha256": "240372eae807a12807e1c6d16a7e9fd2440856337500feda7d2b0c4f76ab3aa3"
+  },
+  "output/pra_counterrotating_review/supplementary/page-05.png": {
+    "bytes": 282433,
+    "sha256": "8fb34bb1039a65cc0c34704a4d17f724dc1235ad111bbb2ec933f4a190308665"
+  },
+  "output/pra_counterrotating_review/supplementary/page-06.png": {
+    "bytes": 204057,
+    "sha256": "45a0e5ee9a9c8d2dacbae5ad677abed5e077c21f5c9d6bb8dd19a806e7e0f883"
+  },
+  "output/pra_counterrotating_review/supplementary/page-07.png": {
+    "bytes": 416135,
+    "sha256": "1aa9b490d5c96415a13368ae345519665a2cea11a6ff17e593c33ad23c80d5b6"
+  },
+  "output/pra_counterrotating_review/supplementary/page-08.png": {
+    "bytes": 323325,
+    "sha256": "a70610f05f1826d9652b419a87c12e8de51e37dabd7b1af910dae25cf9ee2dab"
+  },
+  "output/pra_counterrotating_review/supplementary/page-09.png": {
+    "bytes": 193018,
+    "sha256": "05a5c873c404403bf6559fd6312de83ce4bcf6ee0a4d40f629281c331944bc47"
+  },
+  "output/pra_counterrotating_review/supplementary/page-10.png": {
+    "bytes": 295573,
+    "sha256": "7823bc89e15bb673bf76760f3927928ed35a4b8433293f567fce3effeb19a430"
+  },
+  "output/pra_counterrotating_review/supplementary/page-11.png": {
+    "bytes": 269487,
+    "sha256": "ad6b7d3ac428d7ba5210f306476a65ab335442dbe37a047e855b19675d0f330b"
+  },
+  "output/pra_counterrotating_review/supplementary/page-12.png": {
+    "bytes": 33733,
+    "sha256": "a93af7c6732e1d8bbe0aa503431682ffb40dd8bea9371558fe3b135e22819bd3"
+  },
+  "outputs/pra_counterrotating_multipoles/v5/claims_audit.csv": {
+    "bytes": 2639,
+    "sha256": "8313cb8aea34147cb51f20020285f66dede909ad20dbb07d722d502017362ede"
+  },
+  "outputs/pra_counterrotating_multipoles/v5/manuscript/analysis/build_audit.json": {
+    "bytes": 8018,
+    "sha256": "ab15d74d3ced40a8adcbd73e564cbef1d7f0d052b1d5cce586d93931c7bcee15"
+  },
+  "outputs/pra_counterrotating_multipoles/v5/manuscript/analysis/claims_audit.csv": {
+    "bytes": 2639,
+    "sha256": "8313cb8aea34147cb51f20020285f66dede909ad20dbb07d722d502017362ede"
+  },
+  "outputs/pra_counterrotating_multipoles/v5/manuscript/analysis/input_provenance.json": {
+    "bytes": 9247,
+    "sha256": "b2db90253b72acd29548f485a352bf23cafec1f4d10742111a8a4f253d946191"
+  },
+  "outputs/pra_counterrotating_multipoles/v5/manuscript/analysis/numbers_audit.json": {
+    "bytes": 167,
+    "sha256": "ab06e4c5f318d604d3dd60be6faf755214f8ecf6e2a56f689e0b0a6f0fd9d131"
+  },
+  "outputs/pra_counterrotating_multipoles/v5/manuscript/analysis/source_checks.json": {
+    "bytes": 106,
+    "sha256": "ea0ceac00a66137957248ec5b0de3e5d06fb9551d5b6705e5ae2fbb417eb6dd6"
+  },
+  "outputs/pra_counterrotating_multipoles/v5/manuscript/analysis/stage_H_audit.json": {
+    "bytes": 1343,
+    "sha256": "0856352efa2f36714f1ed8a7d0d000b019f3eb9f76e1e8334fcc8f976243a34b"
+  },
+  "outputs/pra_counterrotating_multipoles/v5/manuscript/analysis/visual_review.json": {
+    "bytes": 3887,
+    "sha256": "a50c464513f870eecff4e5cd3e0367cac285be41b406fa115df66cb5df86c103"
+  },
+  "outputs/pra_counterrotating_multipoles/v5/manuscript/review/fig1_theory_gray.png": {
+    "bytes": 56162,
+    "sha256": "9939094c9b5d4447791df4cd8e4afe5e0a6a763d666f30738ea406a5ecd87bc6"
+  },
+  "outputs/pra_counterrotating_multipoles/v5/manuscript/review/fig2_general_rf_gray.png": {
+    "bytes": 45411,
+    "sha256": "b9662b54846a1d93ba7af612814f8062d3bfd07376ac834c563500282214c3f8"
+  },
+  "outputs/pra_counterrotating_multipoles/v5/manuscript/review/fig3_device_spectrum_gray.png": {
+    "bytes": 46401,
+    "sha256": "fd641714025bf6ac13c17ddc33d49117c5aaa06a3c34e8b2fb987ba093a5e85f"
+  },
+  "outputs/pra_counterrotating_multipoles/v5/manuscript/review/fig4_replication_gray.png": {
+    "bytes": 17744,
+    "sha256": "1c756b3fa078e9f58e3fca821221b100c149c6faa7d61018d91aed71f36eba89"
+  },
+  "outputs/pra_counterrotating_multipoles/v5/manuscript/review/fig5_geometry_gray.png": {
+    "bytes": 39204,
+    "sha256": "c97c52b313fa6bf59dc5fae04e002353f6e0c173d688d79eda5b43e282409541"
+  },
+  "outputs/pra_counterrotating_multipoles/v5/manuscript/review/figS1_survival_gray.png": {
+    "bytes": 23598,
+    "sha256": "a8bc79340a7d3f1c93050f55f9e7620f4e5de36da1a7c1d68d39fd74f19c0c74"
+  },
+  "outputs/pra_counterrotating_multipoles/v5/manuscript/review/figS2_M3_gray.png": {
+    "bytes": 15275,
+    "sha256": "758e7675672365133774a36a290d723656b26a5752fb30a5db9151722b5ccc70"
+  },
+  "scripts/pra_counterrotating_multipoles/build_manuscript.py": {
+    "bytes": 7917,
+    "sha256": "58de1a237e70f72b06583b152c01096c2085d0b6f24f7c2ac0e82422a327ef9b"
+  },
+  "scripts/pra_counterrotating_multipoles/package_manuscript.py": {
+    "bytes": 8572,
+    "sha256": "c14d6d7fc8c8c97095e2d3e9ed25ef619d0cd06f847e1ef97ad9c8e3e6257cb9"
+  },
+  "scripts/pra_counterrotating_multipoles/prepare_manuscript_data.py": {
+    "bytes": 24626,
+    "sha256": "8e8c2206d74724ef8ad9238eab1bec8a7375dc03d5a95a93b6b4411ea5926815"
+  }
+}

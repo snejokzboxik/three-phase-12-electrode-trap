@@ -1,0 +1,28 @@
+{
+  "atol": 2e-12,
+  "backend_sha256": "68420354279d0e83e4cbda1dd750bae04ef982994038a16c1ef331820a3d7b81",
+  "compiled_force_max_error": 0.0,
+  "control_profile": "N48_cap64",
+  "control_source_sha256": "bf4977e34612ea02cec1754f55c3d1da728f46ebca414c658f0c3418ea44a942",
+  "coupling": 0.010833852611270133,
+  "field_sha256": "e31afe9908fede4c3f92d767537009d7cb480d59a3f31d1c202c762dcc72778a",
+  "field_source_sha256": "d4abe52ccb11a817b5f0e8d918ff2129c12b24314755d9d0a046e4be55a5aa26",
+  "frozen_case_id": "6deee179898e8bf93e509dbf56ed9d2b916d29e46df0a338db2a8d1966ef6c9f",
+  "horizon_RF": 1000.0,
+  "launch_protocol": "fixed_lab",
+  "max_step_RF": 0.015625,
+  "mesh_um": 35,
+  "order": 48,
+  "rod_radius_mm": 1.9,
+  "rtol": 2e-10,
+  "scheme": "S",
+  "segment_endpoints_RF": [
+    1000.0
+  ],
+  "source_sha256": "54255f732adf4d1df3551283c7d437a14fa1756511bbfc267b4b38f138dd2d44",
+  "start_RF": 0.0,
+  "starts_sha256": "e7d7d4b90ddd3ad93538bb4ae7915bbd9268e797f6f911acdb9104287175fecc",
+  "time_unit": "RF_periods",
+  "velocity_unit": "R*Omega",
+  "voltage_V": 283.70130752383386
+}

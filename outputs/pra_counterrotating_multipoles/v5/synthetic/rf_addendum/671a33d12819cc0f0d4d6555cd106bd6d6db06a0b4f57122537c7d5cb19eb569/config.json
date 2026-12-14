@@ -1,0 +1,100 @@
+{
+  "D_control_parent_config_sha256": "085c3a453af88e65a4ade32f685b185790901e72b322a9c1fd366adeb2bfa16a",
+  "D_control_source_sha256": "1366d958cd8ebce67ad24a25cdded571ab73733336e1ff901ba3836a60287253",
+  "atol": 2e-12,
+  "event": "unchanged production Bernstein dense outward first exit",
+  "field": {
+    "aperture_rho": 1.0,
+    "cosine_imag": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.16666666666666666,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.08333333333333333
+    ],
+    "cosine_real": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.0
+    ],
+    "coupling": 0.020672421867225108,
+    "phase_rad": 0.0,
+    "sine_imag": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "sine_real": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.16666666666666666,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.08333333333333333
+    ]
+  },
+  "field_sha256": "e6650ad6363009936fb1847b0f35fdeef4b576dc64bf5880ec4f5acd57f4e878",
+  "frozen_case_id": "671a33d12819cc0f0d4d6555cd106bd6d6db06a0b4f57122537c7d5cb19eb569",
+  "horizon_RF": 1000.0,
+  "launch_protocol": "fixed_centre",
+  "max_step_RF": 0.015625,
+  "mode": {
+    "beta": 1.0,
+    "eta": 0.25,
+    "g": 0.020672421867225108,
+    "n": 12,
+    "p": 6,
+    "phase_rad": 0.0
+  },
+  "points": 256,
+  "rtol": 2e-10,
+  "schema_version": 1,
+  "segment_endpoints_RF": [
+    250.0,
+    500.0,
+    750.0,
+    1000.0
+  ],
+  "source_sha256": {
+    "scripts/pra_counterrotating_multipoles/run_synthetic.py": "c3dfc3d99a13af5a1dd44a01bc43caa7c84af2b988fbe37ec13a472ff64f6b23"
+  },
+  "start_RF": 0.0,
+  "starts_sha256": "8310230bb0f0aa45ba58ceb61f9df3dcc1a62c8df0c0d81c442f8b7875f4f8ce",
+  "time_unit": "RF_periods",
+  "velocity_unit": "R*Omega"
+}

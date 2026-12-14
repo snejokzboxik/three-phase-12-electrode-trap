@@ -1,0 +1,98 @@
+{
+  "atol": 2e-12,
+  "event": "unchanged production Bernstein dense outward first exit",
+  "field": {
+    "aperture_rho": 1.0,
+    "cosine_imag": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.25,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.054909999999999994
+    ],
+    "cosine_real": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.0
+    ],
+    "coupling": 0.010336210933612554,
+    "phase_rad": 0.0,
+    "sine_imag": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "sine_real": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.25,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.054909999999999994
+    ]
+  },
+  "field_sha256": "f580a0f02fed416ed0eadd14acf77de00618239536716159c85a0b62bd62d854",
+  "frozen_case_id": "208b983e589ec18fb5c89911d4242176734d949405b204070d48d670ff166674",
+  "horizon_RF": 1000.0,
+  "launch_protocol": "fixed_centre",
+  "max_step_RF": 0.0625,
+  "mode": {
+    "beta": 0.65892,
+    "eta": 0.25,
+    "g": 0.010336210933612554,
+    "n": 12,
+    "p": 4,
+    "phase_rad": 0.0
+  },
+  "points": 256,
+  "rtol": 2e-10,
+  "schema_version": 1,
+  "segment_endpoints_RF": [
+    250.0,
+    500.0,
+    750.0,
+    1000.0
+  ],
+  "source_sha256": {
+    "scripts/pra_counterrotating_multipoles/run_synthetic.py": "c3dfc3d99a13af5a1dd44a01bc43caa7c84af2b988fbe37ec13a472ff64f6b23"
+  },
+  "start_RF": 0.0,
+  "starts_sha256": "e5b00cd28aca650e734a968601c6deb0ac0fe7124308782ea0c40467299a26d8",
+  "time_unit": "RF_periods",
+  "velocity_unit": "R*Omega"
+}

@@ -1,0 +1,30 @@
+{
+  "attempted_steps": 812,
+  "case_id": "38d3b061e279406e00bb662e2974f6293c32b6e1cedc3df089a508c63a0291af",
+  "complete": true,
+  "config_sha256": "05bf29a168ae96393db33907788e2fdcd48d610bc260525afcbdb4f29f30c387",
+  "field_sha256": "bbd993eb1ac8bcf824abf973d821934d870d1ad37d1e44e8550c004608201575",
+  "final_state": [
+    -0.8606259775494047,
+    -0.5092375936310394,
+    -0.004380998834482879,
+    -0.013794597982060073
+  ],
+  "first_exit_RF": 12.535651139854815,
+  "hidden_exit": false,
+  "history": [
+    {
+      "first_exit_RF": 12.535651139854815,
+      "reached_RF": 12.535651139854815,
+      "status": "escaped",
+      "target_RF": 250.0
+    }
+  ],
+  "id": 1,
+  "nfev": 12164,
+  "reached_RF": 12.535651139854815,
+  "replicate": 0,
+  "seed": 20261201,
+  "status": "escaped",
+  "wall_seconds": 0.0010407000008854084
+}

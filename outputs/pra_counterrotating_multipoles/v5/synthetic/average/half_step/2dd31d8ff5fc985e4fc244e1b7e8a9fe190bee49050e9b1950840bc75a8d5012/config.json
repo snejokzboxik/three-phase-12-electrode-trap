@@ -1,0 +1,17 @@
+{
+  "atol": 2e-13,
+  "horizon_RF": 1000.0,
+  "launch_protocol": "fixed_centre",
+  "max_slow_step": 0.125,
+  "mode": {
+    "beta": 0.25,
+    "eta": 1.0,
+    "g": 0.010336210933612554,
+    "n": 4,
+    "p": 2,
+    "phase_rad": 0.0
+  },
+  "replicate": 2,
+  "rtol": 2e-11,
+  "seed": 20470659
+}

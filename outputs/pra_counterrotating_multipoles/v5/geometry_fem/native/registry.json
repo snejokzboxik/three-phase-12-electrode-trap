@@ -1,0 +1,2071 @@
+{
+  "interpretation": "outcome-enriched diagnosis, not population estimate",
+  "jobs": [
+    {
+      "job_id": "3dd06289e7e8512c91785040e498552ec9ab1881332e1b3f2055831973234fdc",
+      "physical": {
+        "field_sha256": "35c783e8353355a0cfc32b03a889056366583eadf52bfdb5330466f80f9f8670",
+        "horizon_RF": 1000,
+        "id": 1,
+        "initial_state_SI": [
+          -0.00014494706001367763,
+          -0.003926827500205177,
+          73.21600445097339,
+          33.9895831224806
+        ],
+        "mesh_sha256": "3fbb2eb8a7836f3e23ab800d44a59dee7fce0219141a9a54cb10972e8daa102f",
+        "mesh_um": 50,
+        "phase_rad": 0.0,
+        "replicate": 0,
+        "rod_radius_mm": 0.3,
+        "scheme": "R",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 590.9935811563208
+      },
+      "reuse": null,
+      "selection": "ordinary_retained",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "2b7630779d3613067dd310c9d179cd79372dc17231a4cafc347bfab4332cd199",
+      "physical": {
+        "field_sha256": "9af88e5ef50021c154f97c954621ea4f6ec53e09f4e9cd88941985d88c9b25b3",
+        "horizon_RF": 1000,
+        "id": 1,
+        "initial_state_SI": [
+          -0.00014494706001367763,
+          -0.003926827500205177,
+          73.21600445097339,
+          33.9895831224806
+        ],
+        "mesh_sha256": "513f538f4c19b836afa6bb8b0320351ee9368c0699360a42ba04f3c0b27c969c",
+        "mesh_um": 35,
+        "phase_rad": 0.0,
+        "replicate": 0,
+        "rod_radius_mm": 0.3,
+        "scheme": "R",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 590.9935811563208
+      },
+      "reuse": null,
+      "selection": "ordinary_retained",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "d5e8d58d6c740f230c46e7de13008655c4d59204cd1143e0c0438ebeef40a43d",
+      "physical": {
+        "field_sha256": "461d9dffb3ee15a1b7c5f40593ffb956d024998d833284ee69fb64d593bdb9b0",
+        "horizon_RF": 1000,
+        "id": 100,
+        "initial_state_SI": [
+          0.006382893206258563,
+          0.0033119893174849467,
+          32.747136983068174,
+          80.26109301889603
+        ],
+        "mesh_sha256": "4c333c7067fe62fb91394373e12b1f1f01a10f272993f67fd4c08b7147f696f8",
+        "mesh_um": 50,
+        "phase_rad": 0.0,
+        "replicate": 0,
+        "rod_radius_mm": 1.9,
+        "scheme": "R",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 200.607118381593
+      },
+      "reuse": null,
+      "selection": "early_exit",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "d37664bb49dd6992ae9eb703870468b531a37a8b4544aa25c52d711855aa91a5",
+      "physical": {
+        "field_sha256": "5ae259c24f777c115eef56ba911ad2a73f3106b2db053a1a330a0d9d3e54ba4e",
+        "horizon_RF": 1000,
+        "id": 100,
+        "initial_state_SI": [
+          0.006382893206258563,
+          0.0033119893174849467,
+          32.747136983068174,
+          80.26109301889603
+        ],
+        "mesh_sha256": "917bbda2ad1040b417a4d13f8d0549aa21a5841ba3705977d2eef8800db54197",
+        "mesh_um": 35,
+        "phase_rad": 0.0,
+        "replicate": 0,
+        "rod_radius_mm": 1.9,
+        "scheme": "R",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 200.607118381593
+      },
+      "reuse": null,
+      "selection": "early_exit",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "30a36974051ebba7117e1a575d2291099725e12d70b2a8200708bde6902f9c29",
+      "physical": {
+        "field_sha256": "336882933c476bc7ecd2fd97bdc060991ddda5b6d685a3c0889e5ee36b493872",
+        "horizon_RF": 1000,
+        "id": 143,
+        "initial_state_SI": [
+          -0.005779256118930224,
+          -0.001872488888391541,
+          -83.91126549629165,
+          -36.15904381512419
+        ],
+        "mesh_sha256": "8ea670e6bf5bada2c86756bc98718063fe38cbfd1692c872c4a4e77f59b1a284",
+        "mesh_um": 50,
+        "phase_rad": 0.0,
+        "replicate": 0,
+        "rod_radius_mm": 1.5,
+        "scheme": "R",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 250.0
+      },
+      "reuse": null,
+      "selection": "small_archival_M3_margin",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "6c46ddbf6acea1a0cb27185edda0029bd9a4552808a3d1795b879f4a05ee5f64",
+      "physical": {
+        "field_sha256": "da90df98f9db31b5b7d84397bc9605bc6a4b940d8b30a8f9acb7d19cd8815a3d",
+        "horizon_RF": 1000,
+        "id": 143,
+        "initial_state_SI": [
+          -0.005779256118930224,
+          -0.001872488888391541,
+          -83.91126549629165,
+          -36.15904381512419
+        ],
+        "mesh_sha256": "4919f8c75b2a60f516d9bc54af7e29cb7261cdf885c2f8557dbfecb6bc975abf",
+        "mesh_um": 35,
+        "phase_rad": 0.0,
+        "replicate": 0,
+        "rod_radius_mm": 1.5,
+        "scheme": "R",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 250.0
+      },
+      "reuse": null,
+      "selection": "small_archival_M3_margin",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "87d2218cc4d16a4149d72d6f4ceeaaea084a2fe1e07e404a98204016278c7565",
+      "physical": {
+        "field_sha256": "35c783e8353355a0cfc32b03a889056366583eadf52bfdb5330466f80f9f8670",
+        "horizon_RF": 1000,
+        "id": 256,
+        "initial_state_SI": [
+          -0.0037981947600813676,
+          -0.004859794848327823,
+          -44.17771758457303,
+          -40.17540135321402
+        ],
+        "mesh_sha256": "3fbb2eb8a7836f3e23ab800d44a59dee7fce0219141a9a54cb10972e8daa102f",
+        "mesh_um": 50,
+        "phase_rad": 0.0,
+        "replicate": 1,
+        "rod_radius_mm": 0.3,
+        "scheme": "R",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 590.9935811563208
+      },
+      "reuse": null,
+      "selection": "ordinary_retained",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "ef8faa741cf6c2f36b5505601fb1e02cf18e895ee2b3f4204cea113549133d56",
+      "physical": {
+        "field_sha256": "9af88e5ef50021c154f97c954621ea4f6ec53e09f4e9cd88941985d88c9b25b3",
+        "horizon_RF": 1000,
+        "id": 256,
+        "initial_state_SI": [
+          -0.0037981947600813676,
+          -0.004859794848327823,
+          -44.17771758457303,
+          -40.17540135321402
+        ],
+        "mesh_sha256": "513f538f4c19b836afa6bb8b0320351ee9368c0699360a42ba04f3c0b27c969c",
+        "mesh_um": 35,
+        "phase_rad": 0.0,
+        "replicate": 1,
+        "rod_radius_mm": 0.3,
+        "scheme": "R",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 590.9935811563208
+      },
+      "reuse": null,
+      "selection": "ordinary_retained",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "afdd2e519029cdadd97bdf76222420ac1bfe7ebc31b6c8f3b1ec9a650986bd05",
+      "physical": {
+        "field_sha256": "461d9dffb3ee15a1b7c5f40593ffb956d024998d833284ee69fb64d593bdb9b0",
+        "horizon_RF": 1000,
+        "id": 267,
+        "initial_state_SI": [
+          0.006795827435111294,
+          0.002938318795515481,
+          60.704216242149464,
+          21.554141302988572
+        ],
+        "mesh_sha256": "4c333c7067fe62fb91394373e12b1f1f01a10f272993f67fd4c08b7147f696f8",
+        "mesh_um": 50,
+        "phase_rad": 0.0,
+        "replicate": 1,
+        "rod_radius_mm": 1.9,
+        "scheme": "R",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 200.607118381593
+      },
+      "reuse": null,
+      "selection": "early_exit",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "f26b1cc3fc83d872238106f10d0820890e7d9ffa8fcdbb567d7f8d0eaf6fc4a6",
+      "physical": {
+        "field_sha256": "5ae259c24f777c115eef56ba911ad2a73f3106b2db053a1a330a0d9d3e54ba4e",
+        "horizon_RF": 1000,
+        "id": 267,
+        "initial_state_SI": [
+          0.006795827435111294,
+          0.002938318795515481,
+          60.704216242149464,
+          21.554141302988572
+        ],
+        "mesh_sha256": "917bbda2ad1040b417a4d13f8d0549aa21a5841ba3705977d2eef8800db54197",
+        "mesh_um": 35,
+        "phase_rad": 0.0,
+        "replicate": 1,
+        "rod_radius_mm": 1.9,
+        "scheme": "R",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 200.607118381593
+      },
+      "reuse": null,
+      "selection": "early_exit",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "b0dda351da3ba3b468ccdc6fec2273366d6d171fa9f9868e40417fd76e0efe05",
+      "physical": {
+        "field_sha256": "336882933c476bc7ecd2fd97bdc060991ddda5b6d685a3c0889e5ee36b493872",
+        "horizon_RF": 1000,
+        "id": 259,
+        "initial_state_SI": [
+          -0.005240617158366459,
+          0.004082272234260653,
+          -77.26836137649907,
+          3.3022434453232594
+        ],
+        "mesh_sha256": "8ea670e6bf5bada2c86756bc98718063fe38cbfd1692c872c4a4e77f59b1a284",
+        "mesh_um": 50,
+        "phase_rad": 0.0,
+        "replicate": 1,
+        "rod_radius_mm": 1.5,
+        "scheme": "R",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 250.0
+      },
+      "reuse": null,
+      "selection": "small_archival_M3_margin",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "7135ec577315ecb641c6fa2a11efe1df89c2e03351207ea952c60dd56bc859cc",
+      "physical": {
+        "field_sha256": "da90df98f9db31b5b7d84397bc9605bc6a4b940d8b30a8f9acb7d19cd8815a3d",
+        "horizon_RF": 1000,
+        "id": 259,
+        "initial_state_SI": [
+          -0.005240617158366459,
+          0.004082272234260653,
+          -77.26836137649907,
+          3.3022434453232594
+        ],
+        "mesh_sha256": "4919f8c75b2a60f516d9bc54af7e29cb7261cdf885c2f8557dbfecb6bc975abf",
+        "mesh_um": 35,
+        "phase_rad": 0.0,
+        "replicate": 1,
+        "rod_radius_mm": 1.5,
+        "scheme": "R",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 250.0
+      },
+      "reuse": null,
+      "selection": "small_archival_M3_margin",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "f01e1eb24de14abda574ff802cfd0c1c307861345b1f18ac2bc9c5960c78ac4b",
+      "physical": {
+        "field_sha256": "35c783e8353355a0cfc32b03a889056366583eadf52bfdb5330466f80f9f8670",
+        "horizon_RF": 1000,
+        "id": 512,
+        "initial_state_SI": [
+          0.002141288475611987,
+          0.002111354102784771,
+          47.488928821394424,
+          -79.13461530777833
+        ],
+        "mesh_sha256": "3fbb2eb8a7836f3e23ab800d44a59dee7fce0219141a9a54cb10972e8daa102f",
+        "mesh_um": 50,
+        "phase_rad": 0.0,
+        "replicate": 2,
+        "rod_radius_mm": 0.3,
+        "scheme": "R",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 590.9935811563208
+      },
+      "reuse": null,
+      "selection": "ordinary_retained",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "d4b3c96e33d5159fd8cab07eba3bd65b146a126959326834940a914293db7615",
+      "physical": {
+        "field_sha256": "9af88e5ef50021c154f97c954621ea4f6ec53e09f4e9cd88941985d88c9b25b3",
+        "horizon_RF": 1000,
+        "id": 512,
+        "initial_state_SI": [
+          0.002141288475611987,
+          0.002111354102784771,
+          47.488928821394424,
+          -79.13461530777833
+        ],
+        "mesh_sha256": "513f538f4c19b836afa6bb8b0320351ee9368c0699360a42ba04f3c0b27c969c",
+        "mesh_um": 35,
+        "phase_rad": 0.0,
+        "replicate": 2,
+        "rod_radius_mm": 0.3,
+        "scheme": "R",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 590.9935811563208
+      },
+      "reuse": null,
+      "selection": "ordinary_retained",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "f8384f95595e08d90949e898e1c66f43a13eb89f58db617c2c1b74b15c85d7cb",
+      "physical": {
+        "field_sha256": "461d9dffb3ee15a1b7c5f40593ffb956d024998d833284ee69fb64d593bdb9b0",
+        "horizon_RF": 1000,
+        "id": 750,
+        "initial_state_SI": [
+          0.006004451812582292,
+          0.004391066181841184,
+          41.53896237312973,
+          81.33930352936999
+        ],
+        "mesh_sha256": "4c333c7067fe62fb91394373e12b1f1f01a10f272993f67fd4c08b7147f696f8",
+        "mesh_um": 50,
+        "phase_rad": 0.0,
+        "replicate": 2,
+        "rod_radius_mm": 1.9,
+        "scheme": "R",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 200.607118381593
+      },
+      "reuse": null,
+      "selection": "early_exit",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "3e0554a90df3d6491c5165813282320dc35a5ff91ff8d9cd4de2bb5300a30b0d",
+      "physical": {
+        "field_sha256": "5ae259c24f777c115eef56ba911ad2a73f3106b2db053a1a330a0d9d3e54ba4e",
+        "horizon_RF": 1000,
+        "id": 750,
+        "initial_state_SI": [
+          0.006004451812582292,
+          0.004391066181841184,
+          41.53896237312973,
+          81.33930352936999
+        ],
+        "mesh_sha256": "917bbda2ad1040b417a4d13f8d0549aa21a5841ba3705977d2eef8800db54197",
+        "mesh_um": 35,
+        "phase_rad": 0.0,
+        "replicate": 2,
+        "rod_radius_mm": 1.9,
+        "scheme": "R",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 200.607118381593
+      },
+      "reuse": null,
+      "selection": "early_exit",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "a814e53aa3b80413e346775521529fb0c4261941a6da234ea956ff87d6d6f324",
+      "physical": {
+        "field_sha256": "336882933c476bc7ecd2fd97bdc060991ddda5b6d685a3c0889e5ee36b493872",
+        "horizon_RF": 1000,
+        "id": 713,
+        "initial_state_SI": [
+          0.00546685241726429,
+          -0.0040817379331273855,
+          15.359565439902049,
+          -50.0898932281281
+        ],
+        "mesh_sha256": "8ea670e6bf5bada2c86756bc98718063fe38cbfd1692c872c4a4e77f59b1a284",
+        "mesh_um": 50,
+        "phase_rad": 0.0,
+        "replicate": 2,
+        "rod_radius_mm": 1.5,
+        "scheme": "R",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 250.0
+      },
+      "reuse": null,
+      "selection": "small_archival_M3_margin",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "fe220c134bfb15c7bada99b5bec5e7fcf1d28709b6111c41806789f51bae32ca",
+      "physical": {
+        "field_sha256": "da90df98f9db31b5b7d84397bc9605bc6a4b940d8b30a8f9acb7d19cd8815a3d",
+        "horizon_RF": 1000,
+        "id": 713,
+        "initial_state_SI": [
+          0.00546685241726429,
+          -0.0040817379331273855,
+          15.359565439902049,
+          -50.0898932281281
+        ],
+        "mesh_sha256": "4919f8c75b2a60f516d9bc54af7e29cb7261cdf885c2f8557dbfecb6bc975abf",
+        "mesh_um": 35,
+        "phase_rad": 0.0,
+        "replicate": 2,
+        "rod_radius_mm": 1.5,
+        "scheme": "R",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 250.0
+      },
+      "reuse": null,
+      "selection": "small_archival_M3_margin",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "c79e5c4af3d5a74614b019b8e22c027bf8db6e0802e0052d2f2c7d3a470b65c3",
+      "physical": {
+        "field_sha256": "35c783e8353355a0cfc32b03a889056366583eadf52bfdb5330466f80f9f8670",
+        "horizon_RF": 1000,
+        "id": 768,
+        "initial_state_SI": [
+          0.002153669303372498,
+          0.0011607162465248418,
+          -61.24311053412,
+          -8.141699004729976
+        ],
+        "mesh_sha256": "3fbb2eb8a7836f3e23ab800d44a59dee7fce0219141a9a54cb10972e8daa102f",
+        "mesh_um": 50,
+        "phase_rad": 0.0,
+        "replicate": 3,
+        "rod_radius_mm": 0.3,
+        "scheme": "R",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 590.9935811563208
+      },
+      "reuse": null,
+      "selection": "ordinary_retained",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "bef6d88d0c80f52f6f240b094617675d9ff1dd9eff6abe445f8d5b51f2ed6843",
+      "physical": {
+        "field_sha256": "9af88e5ef50021c154f97c954621ea4f6ec53e09f4e9cd88941985d88c9b25b3",
+        "horizon_RF": 1000,
+        "id": 768,
+        "initial_state_SI": [
+          0.002153669303372498,
+          0.0011607162465248418,
+          -61.24311053412,
+          -8.141699004729976
+        ],
+        "mesh_sha256": "513f538f4c19b836afa6bb8b0320351ee9368c0699360a42ba04f3c0b27c969c",
+        "mesh_um": 35,
+        "phase_rad": 0.0,
+        "replicate": 3,
+        "rod_radius_mm": 0.3,
+        "scheme": "R",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 590.9935811563208
+      },
+      "reuse": null,
+      "selection": "ordinary_retained",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "c3d42d6fd565e0756ababea596a9ae86e9248445410cb37ae7f2e0cf5dae1da6",
+      "physical": {
+        "field_sha256": "461d9dffb3ee15a1b7c5f40593ffb956d024998d833284ee69fb64d593bdb9b0",
+        "horizon_RF": 1000,
+        "id": 909,
+        "initial_state_SI": [
+          -0.00604750475462278,
+          -0.004149940041986719,
+          -29.05749904540249,
+          -83.29800333591035
+        ],
+        "mesh_sha256": "4c333c7067fe62fb91394373e12b1f1f01a10f272993f67fd4c08b7147f696f8",
+        "mesh_um": 50,
+        "phase_rad": 0.0,
+        "replicate": 3,
+        "rod_radius_mm": 1.9,
+        "scheme": "R",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 200.607118381593
+      },
+      "reuse": null,
+      "selection": "early_exit",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "68c39b036f08d7366f56f4f5452f49236f996ceca6cd9ba308412fe7b580836c",
+      "physical": {
+        "field_sha256": "5ae259c24f777c115eef56ba911ad2a73f3106b2db053a1a330a0d9d3e54ba4e",
+        "horizon_RF": 1000,
+        "id": 909,
+        "initial_state_SI": [
+          -0.00604750475462278,
+          -0.004149940041986719,
+          -29.05749904540249,
+          -83.29800333591035
+        ],
+        "mesh_sha256": "917bbda2ad1040b417a4d13f8d0549aa21a5841ba3705977d2eef8800db54197",
+        "mesh_um": 35,
+        "phase_rad": 0.0,
+        "replicate": 3,
+        "rod_radius_mm": 1.9,
+        "scheme": "R",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 200.607118381593
+      },
+      "reuse": null,
+      "selection": "early_exit",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "81308635f0ad177067053bd4dab7ec39f36f69b5a0436d61243dd65b5d4e53d9",
+      "physical": {
+        "field_sha256": "336882933c476bc7ecd2fd97bdc060991ddda5b6d685a3c0889e5ee36b493872",
+        "horizon_RF": 1000,
+        "id": 786,
+        "initial_state_SI": [
+          0.0044110457697602535,
+          0.00604075317528254,
+          -10.612613155152891,
+          50.190321928160735
+        ],
+        "mesh_sha256": "8ea670e6bf5bada2c86756bc98718063fe38cbfd1692c872c4a4e77f59b1a284",
+        "mesh_um": 50,
+        "phase_rad": 0.0,
+        "replicate": 3,
+        "rod_radius_mm": 1.5,
+        "scheme": "R",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 250.0
+      },
+      "reuse": null,
+      "selection": "small_archival_M3_margin",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "3a21f2c7a691e5a2aac94ba46027cfd2de3c3fb137ac9fb205dee27a40365e73",
+      "physical": {
+        "field_sha256": "da90df98f9db31b5b7d84397bc9605bc6a4b940d8b30a8f9acb7d19cd8815a3d",
+        "horizon_RF": 1000,
+        "id": 786,
+        "initial_state_SI": [
+          0.0044110457697602535,
+          0.00604075317528254,
+          -10.612613155152891,
+          50.190321928160735
+        ],
+        "mesh_sha256": "4919f8c75b2a60f516d9bc54af7e29cb7261cdf885c2f8557dbfecb6bc975abf",
+        "mesh_um": 35,
+        "phase_rad": 0.0,
+        "replicate": 3,
+        "rod_radius_mm": 1.5,
+        "scheme": "R",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 250.0
+      },
+      "reuse": null,
+      "selection": "small_archival_M3_margin",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "81d28fd60bbe58a622c3c35d810f63704799d8abe0787d3233ad13edb59aad02",
+      "physical": {
+        "field_sha256": "35c783e8353355a0cfc32b03a889056366583eadf52bfdb5330466f80f9f8670",
+        "horizon_RF": 1000,
+        "id": 2,
+        "initial_state_SI": [
+          0.0024595817318998885,
+          0.0011465794757353868,
+          -32.687619494052804,
+          -32.95848200039919
+        ],
+        "mesh_sha256": "3fbb2eb8a7836f3e23ab800d44a59dee7fce0219141a9a54cb10972e8daa102f",
+        "mesh_um": 50,
+        "phase_rad": 0.0,
+        "replicate": 0,
+        "rod_radius_mm": 0.3,
+        "scheme": "S",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 835.7911377467134
+      },
+      "reuse": null,
+      "selection": "ordinary_retained",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "6055e54bf1c1950d67034194551f353ca1cda0af232a0ff8b749ccd43e6077c5",
+      "physical": {
+        "field_sha256": "9af88e5ef50021c154f97c954621ea4f6ec53e09f4e9cd88941985d88c9b25b3",
+        "horizon_RF": 1000,
+        "id": 2,
+        "initial_state_SI": [
+          0.0024595817318998885,
+          0.0011465794757353868,
+          -32.687619494052804,
+          -32.95848200039919
+        ],
+        "mesh_sha256": "513f538f4c19b836afa6bb8b0320351ee9368c0699360a42ba04f3c0b27c969c",
+        "mesh_um": 35,
+        "phase_rad": 0.0,
+        "replicate": 0,
+        "rod_radius_mm": 0.3,
+        "scheme": "S",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 835.7911377467134
+      },
+      "reuse": null,
+      "selection": "ordinary_retained",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "698c03e99917750b42e0aef36d475357b928c4532cfc669107890ff54f532ea4",
+      "physical": {
+        "field_sha256": "461d9dffb3ee15a1b7c5f40593ffb956d024998d833284ee69fb64d593bdb9b0",
+        "horizon_RF": 1000,
+        "id": 244,
+        "initial_state_SI": [
+          0.0031524069670221815,
+          0.006710288188433155,
+          90.3345936529801,
+          -25.664460845468504
+        ],
+        "mesh_sha256": "4c333c7067fe62fb91394373e12b1f1f01a10f272993f67fd4c08b7147f696f8",
+        "mesh_um": 50,
+        "phase_rad": 0.0,
+        "replicate": 0,
+        "rod_radius_mm": 1.9,
+        "scheme": "S",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 283.70130752383386
+      },
+      "reuse": null,
+      "selection": "early_exit",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "fcc3b64e9de39b375eef46544cd2f4c4e2f8e21b69f06a2963f6f678b4507475",
+      "physical": {
+        "field_sha256": "5ae259c24f777c115eef56ba911ad2a73f3106b2db053a1a330a0d9d3e54ba4e",
+        "horizon_RF": 1000,
+        "id": 244,
+        "initial_state_SI": [
+          0.0031524069670221815,
+          0.006710288188433155,
+          90.3345936529801,
+          -25.664460845468504
+        ],
+        "mesh_sha256": "917bbda2ad1040b417a4d13f8d0549aa21a5841ba3705977d2eef8800db54197",
+        "mesh_um": 35,
+        "phase_rad": 0.0,
+        "replicate": 0,
+        "rod_radius_mm": 1.9,
+        "scheme": "S",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 283.70130752383386
+      },
+      "reuse": null,
+      "selection": "early_exit",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "b417ebe20a0e1d4207ed52f6b29260d93fcf6c431c271cceb9af53f410d37d67",
+      "physical": {
+        "field_sha256": "336882933c476bc7ecd2fd97bdc060991ddda5b6d685a3c0889e5ee36b493872",
+        "horizon_RF": 1000,
+        "id": 88,
+        "initial_state_SI": [
+          0.004354546210461266,
+          0.003405350054989827,
+          10.898927864414157,
+          -35.35993642565189
+        ],
+        "mesh_sha256": "8ea670e6bf5bada2c86756bc98718063fe38cbfd1692c872c4a4e77f59b1a284",
+        "mesh_um": 50,
+        "phase_rad": 0.0,
+        "replicate": 0,
+        "rod_radius_mm": 1.5,
+        "scheme": "S",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 353.5533905932738
+      },
+      "reuse": null,
+      "selection": "small_archival_M3_margin",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "4004972096c592633caea284d96d5db1374436ed1073b3e999c8fbbe24532db6",
+      "physical": {
+        "field_sha256": "da90df98f9db31b5b7d84397bc9605bc6a4b940d8b30a8f9acb7d19cd8815a3d",
+        "horizon_RF": 1000,
+        "id": 88,
+        "initial_state_SI": [
+          0.004354546210461266,
+          0.003405350054989827,
+          10.898927864414157,
+          -35.35993642565189
+        ],
+        "mesh_sha256": "4919f8c75b2a60f516d9bc54af7e29cb7261cdf885c2f8557dbfecb6bc975abf",
+        "mesh_um": 35,
+        "phase_rad": 0.0,
+        "replicate": 0,
+        "rod_radius_mm": 1.5,
+        "scheme": "S",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 353.5533905932738
+      },
+      "reuse": null,
+      "selection": "small_archival_M3_margin",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "a7b779ec770eba354586f34317034c01944655c1d57b2ed61168bd6b6dd747b4",
+      "physical": {
+        "field_sha256": "35c783e8353355a0cfc32b03a889056366583eadf52bfdb5330466f80f9f8670",
+        "horizon_RF": 1000,
+        "id": 258,
+        "initial_state_SI": [
+          0.00013468907748260888,
+          -0.000516359262570389,
+          2.0370481654303507,
+          -11.100828273219417
+        ],
+        "mesh_sha256": "3fbb2eb8a7836f3e23ab800d44a59dee7fce0219141a9a54cb10972e8daa102f",
+        "mesh_um": 50,
+        "phase_rad": 0.0,
+        "replicate": 1,
+        "rod_radius_mm": 0.3,
+        "scheme": "S",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 835.7911377467134
+      },
+      "reuse": null,
+      "selection": "ordinary_retained",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "c23b6a0815b7db863f80c55ba02f34a6162e01850197c3c068d36f72ba99e1ce",
+      "physical": {
+        "field_sha256": "9af88e5ef50021c154f97c954621ea4f6ec53e09f4e9cd88941985d88c9b25b3",
+        "horizon_RF": 1000,
+        "id": 258,
+        "initial_state_SI": [
+          0.00013468907748260888,
+          -0.000516359262570389,
+          2.0370481654303507,
+          -11.100828273219417
+        ],
+        "mesh_sha256": "513f538f4c19b836afa6bb8b0320351ee9368c0699360a42ba04f3c0b27c969c",
+        "mesh_um": 35,
+        "phase_rad": 0.0,
+        "replicate": 1,
+        "rod_radius_mm": 0.3,
+        "scheme": "S",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 835.7911377467134
+      },
+      "reuse": null,
+      "selection": "ordinary_retained",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "ca5bc90d0002d4d2f41c704a3762436924fb53ce522508b9033b6f07a25ee628",
+      "physical": {
+        "field_sha256": "461d9dffb3ee15a1b7c5f40593ffb956d024998d833284ee69fb64d593bdb9b0",
+        "horizon_RF": 1000,
+        "id": 267,
+        "initial_state_SI": [
+          0.006795827435111294,
+          0.002938318795515481,
+          60.704216242149464,
+          21.554141302988572
+        ],
+        "mesh_sha256": "4c333c7067fe62fb91394373e12b1f1f01a10f272993f67fd4c08b7147f696f8",
+        "mesh_um": 50,
+        "phase_rad": 0.0,
+        "replicate": 1,
+        "rod_radius_mm": 1.9,
+        "scheme": "S",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 283.70130752383386
+      },
+      "reuse": null,
+      "selection": "early_exit",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "aa6fc11e2863cd1d8803ec0da217466f2d0719dcd2971ddd19a4ba73a44e9168",
+      "physical": {
+        "field_sha256": "5ae259c24f777c115eef56ba911ad2a73f3106b2db053a1a330a0d9d3e54ba4e",
+        "horizon_RF": 1000,
+        "id": 267,
+        "initial_state_SI": [
+          0.006795827435111294,
+          0.002938318795515481,
+          60.704216242149464,
+          21.554141302988572
+        ],
+        "mesh_sha256": "917bbda2ad1040b417a4d13f8d0549aa21a5841ba3705977d2eef8800db54197",
+        "mesh_um": 35,
+        "phase_rad": 0.0,
+        "replicate": 1,
+        "rod_radius_mm": 1.9,
+        "scheme": "S",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 283.70130752383386
+      },
+      "reuse": null,
+      "selection": "early_exit",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "02b1a27939ad5dc9286987801a1d845566180cc1a19a5f73b913bf1316dafbdd",
+      "physical": {
+        "field_sha256": "336882933c476bc7ecd2fd97bdc060991ddda5b6d685a3c0889e5ee36b493872",
+        "horizon_RF": 1000,
+        "id": 494,
+        "initial_state_SI": [
+          -0.0034433115032654767,
+          -0.0038599592734813383,
+          61.74094942439004,
+          9.277970938500548
+        ],
+        "mesh_sha256": "8ea670e6bf5bada2c86756bc98718063fe38cbfd1692c872c4a4e77f59b1a284",
+        "mesh_um": 50,
+        "phase_rad": 0.0,
+        "replicate": 1,
+        "rod_radius_mm": 1.5,
+        "scheme": "S",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 353.5533905932738
+      },
+      "reuse": null,
+      "selection": "small_archival_M3_margin",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "ee9a953de4530e12cd83ec45094884a3977f1d341400ef92fd089c358ede8afd",
+      "physical": {
+        "field_sha256": "da90df98f9db31b5b7d84397bc9605bc6a4b940d8b30a8f9acb7d19cd8815a3d",
+        "horizon_RF": 1000,
+        "id": 494,
+        "initial_state_SI": [
+          -0.0034433115032654767,
+          -0.0038599592734813383,
+          61.74094942439004,
+          9.277970938500548
+        ],
+        "mesh_sha256": "4919f8c75b2a60f516d9bc54af7e29cb7261cdf885c2f8557dbfecb6bc975abf",
+        "mesh_um": 35,
+        "phase_rad": 0.0,
+        "replicate": 1,
+        "rod_radius_mm": 1.5,
+        "scheme": "S",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 353.5533905932738
+      },
+      "reuse": null,
+      "selection": "small_archival_M3_margin",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "fe91569ff4a01c2a33234457cbc3efb1d5125639873946dd30810b8812d66f59",
+      "physical": {
+        "field_sha256": "35c783e8353355a0cfc32b03a889056366583eadf52bfdb5330466f80f9f8670",
+        "horizon_RF": 1000,
+        "id": 525,
+        "initial_state_SI": [
+          -0.0004749003091243323,
+          -0.005833009845978086,
+          15.18175636070936,
+          -64.08041077163978
+        ],
+        "mesh_sha256": "3fbb2eb8a7836f3e23ab800d44a59dee7fce0219141a9a54cb10972e8daa102f",
+        "mesh_um": 50,
+        "phase_rad": 0.0,
+        "replicate": 2,
+        "rod_radius_mm": 0.3,
+        "scheme": "S",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 835.7911377467134
+      },
+      "reuse": null,
+      "selection": "ordinary_retained",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "db877ef7d838748e73d2ea997f1660ce3e1b7ae4aa96b7b6ce9d25838144567a",
+      "physical": {
+        "field_sha256": "9af88e5ef50021c154f97c954621ea4f6ec53e09f4e9cd88941985d88c9b25b3",
+        "horizon_RF": 1000,
+        "id": 525,
+        "initial_state_SI": [
+          -0.0004749003091243323,
+          -0.005833009845978086,
+          15.18175636070936,
+          -64.08041077163978
+        ],
+        "mesh_sha256": "513f538f4c19b836afa6bb8b0320351ee9368c0699360a42ba04f3c0b27c969c",
+        "mesh_um": 35,
+        "phase_rad": 0.0,
+        "replicate": 2,
+        "rod_radius_mm": 0.3,
+        "scheme": "S",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 835.7911377467134
+      },
+      "reuse": null,
+      "selection": "ordinary_retained",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "dc0a32974f43b6876f431d17d354f56bd098fa9f2f2d2a56986b4fc8072430cc",
+      "physical": {
+        "field_sha256": "461d9dffb3ee15a1b7c5f40593ffb956d024998d833284ee69fb64d593bdb9b0",
+        "horizon_RF": 1000,
+        "id": 750,
+        "initial_state_SI": [
+          0.006004451812582292,
+          0.004391066181841184,
+          41.53896237312973,
+          81.33930352936999
+        ],
+        "mesh_sha256": "4c333c7067fe62fb91394373e12b1f1f01a10f272993f67fd4c08b7147f696f8",
+        "mesh_um": 50,
+        "phase_rad": 0.0,
+        "replicate": 2,
+        "rod_radius_mm": 1.9,
+        "scheme": "S",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 283.70130752383386
+      },
+      "reuse": null,
+      "selection": "early_exit",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "9ed435d89892d100c186fca3b101f707612990775023fa6da610d72531ff8420",
+      "physical": {
+        "field_sha256": "5ae259c24f777c115eef56ba911ad2a73f3106b2db053a1a330a0d9d3e54ba4e",
+        "horizon_RF": 1000,
+        "id": 750,
+        "initial_state_SI": [
+          0.006004451812582292,
+          0.004391066181841184,
+          41.53896237312973,
+          81.33930352936999
+        ],
+        "mesh_sha256": "917bbda2ad1040b417a4d13f8d0549aa21a5841ba3705977d2eef8800db54197",
+        "mesh_um": 35,
+        "phase_rad": 0.0,
+        "replicate": 2,
+        "rod_radius_mm": 1.9,
+        "scheme": "S",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 283.70130752383386
+      },
+      "reuse": null,
+      "selection": "early_exit",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "4e75d0e8d5eb88538c3342c8f56f8d6765aee930a030fb6d1d4a39a110d5a0cb",
+      "physical": {
+        "field_sha256": "336882933c476bc7ecd2fd97bdc060991ddda5b6d685a3c0889e5ee36b493872",
+        "horizon_RF": 1000,
+        "id": 544,
+        "initial_state_SI": [
+          -0.001648238769554049,
+          0.002310977716333996,
+          41.667727357639365,
+          22.432004469058842
+        ],
+        "mesh_sha256": "8ea670e6bf5bada2c86756bc98718063fe38cbfd1692c872c4a4e77f59b1a284",
+        "mesh_um": 50,
+        "phase_rad": 0.0,
+        "replicate": 2,
+        "rod_radius_mm": 1.5,
+        "scheme": "S",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 353.5533905932738
+      },
+      "reuse": null,
+      "selection": "small_archival_M3_margin",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "fd29c68b33bdf0d63b24de5a3de67e774fe3d0668095ec2774277c092bab6a27",
+      "physical": {
+        "field_sha256": "da90df98f9db31b5b7d84397bc9605bc6a4b940d8b30a8f9acb7d19cd8815a3d",
+        "horizon_RF": 1000,
+        "id": 544,
+        "initial_state_SI": [
+          -0.001648238769554049,
+          0.002310977716333996,
+          41.667727357639365,
+          22.432004469058842
+        ],
+        "mesh_sha256": "4919f8c75b2a60f516d9bc54af7e29cb7261cdf885c2f8557dbfecb6bc975abf",
+        "mesh_um": 35,
+        "phase_rad": 0.0,
+        "replicate": 2,
+        "rod_radius_mm": 1.5,
+        "scheme": "S",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 353.5533905932738
+      },
+      "reuse": null,
+      "selection": "small_archival_M3_margin",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "7cc25ba3b52971528b4e34acbcbd3688fee798a604ae819f7e0e4dd1c13ae7d9",
+      "physical": {
+        "field_sha256": "35c783e8353355a0cfc32b03a889056366583eadf52bfdb5330466f80f9f8670",
+        "horizon_RF": 1000,
+        "id": 768,
+        "initial_state_SI": [
+          0.002153669303372498,
+          0.0011607162465248418,
+          -61.24311053412,
+          -8.141699004729976
+        ],
+        "mesh_sha256": "3fbb2eb8a7836f3e23ab800d44a59dee7fce0219141a9a54cb10972e8daa102f",
+        "mesh_um": 50,
+        "phase_rad": 0.0,
+        "replicate": 3,
+        "rod_radius_mm": 0.3,
+        "scheme": "S",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 835.7911377467134
+      },
+      "reuse": null,
+      "selection": "ordinary_retained",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "22cf8f6e78245e35249781535829e77262b261c47c52d4edb4ee98cc5d2de61d",
+      "physical": {
+        "field_sha256": "9af88e5ef50021c154f97c954621ea4f6ec53e09f4e9cd88941985d88c9b25b3",
+        "horizon_RF": 1000,
+        "id": 768,
+        "initial_state_SI": [
+          0.002153669303372498,
+          0.0011607162465248418,
+          -61.24311053412,
+          -8.141699004729976
+        ],
+        "mesh_sha256": "513f538f4c19b836afa6bb8b0320351ee9368c0699360a42ba04f3c0b27c969c",
+        "mesh_um": 35,
+        "phase_rad": 0.0,
+        "replicate": 3,
+        "rod_radius_mm": 0.3,
+        "scheme": "S",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 835.7911377467134
+      },
+      "reuse": null,
+      "selection": "ordinary_retained",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "e9c547a273175811164bf5f7cea2838e9bec2ea4679b3dacd55e2897d6f3d695",
+      "physical": {
+        "field_sha256": "461d9dffb3ee15a1b7c5f40593ffb956d024998d833284ee69fb64d593bdb9b0",
+        "horizon_RF": 1000,
+        "id": 909,
+        "initial_state_SI": [
+          -0.00604750475462278,
+          -0.004149940041986719,
+          -29.05749904540249,
+          -83.29800333591035
+        ],
+        "mesh_sha256": "4c333c7067fe62fb91394373e12b1f1f01a10f272993f67fd4c08b7147f696f8",
+        "mesh_um": 50,
+        "phase_rad": 0.0,
+        "replicate": 3,
+        "rod_radius_mm": 1.9,
+        "scheme": "S",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 283.70130752383386
+      },
+      "reuse": null,
+      "selection": "early_exit",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "3290568a010f06548b618633a6201226ebb843e62e9399302ae422f73228374e",
+      "physical": {
+        "field_sha256": "5ae259c24f777c115eef56ba911ad2a73f3106b2db053a1a330a0d9d3e54ba4e",
+        "horizon_RF": 1000,
+        "id": 909,
+        "initial_state_SI": [
+          -0.00604750475462278,
+          -0.004149940041986719,
+          -29.05749904540249,
+          -83.29800333591035
+        ],
+        "mesh_sha256": "917bbda2ad1040b417a4d13f8d0549aa21a5841ba3705977d2eef8800db54197",
+        "mesh_um": 35,
+        "phase_rad": 0.0,
+        "replicate": 3,
+        "rod_radius_mm": 1.9,
+        "scheme": "S",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 283.70130752383386
+      },
+      "reuse": null,
+      "selection": "early_exit",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "0140bd7534d5aafca3de638a20f47b342d396ca982ccb1f05161a3eb0fb3958a",
+      "physical": {
+        "field_sha256": "336882933c476bc7ecd2fd97bdc060991ddda5b6d685a3c0889e5ee36b493872",
+        "horizon_RF": 1000,
+        "id": 806,
+        "initial_state_SI": [
+          -0.005045101186248739,
+          0.0031412167440000075,
+          -4.406765373367609,
+          -42.974599129098586
+        ],
+        "mesh_sha256": "8ea670e6bf5bada2c86756bc98718063fe38cbfd1692c872c4a4e77f59b1a284",
+        "mesh_um": 50,
+        "phase_rad": 0.0,
+        "replicate": 3,
+        "rod_radius_mm": 1.5,
+        "scheme": "S",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 353.5533905932738
+      },
+      "reuse": null,
+      "selection": "small_archival_M3_margin",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "f59d2360388778d64cc64074a35c99ffc75a24ae20aa5e98c6daa5b23fa2bd5c",
+      "physical": {
+        "field_sha256": "da90df98f9db31b5b7d84397bc9605bc6a4b940d8b30a8f9acb7d19cd8815a3d",
+        "horizon_RF": 1000,
+        "id": 806,
+        "initial_state_SI": [
+          -0.005045101186248739,
+          0.0031412167440000075,
+          -4.406765373367609,
+          -42.974599129098586
+        ],
+        "mesh_sha256": "4919f8c75b2a60f516d9bc54af7e29cb7261cdf885c2f8557dbfecb6bc975abf",
+        "mesh_um": 35,
+        "phase_rad": 0.0,
+        "replicate": 3,
+        "rod_radius_mm": 1.5,
+        "scheme": "S",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 353.5533905932738
+      },
+      "reuse": null,
+      "selection": "small_archival_M3_margin",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/ablation_h50_cap16_N1000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "5f2c7962ce19e6094b05a5b55f5966ad369f3a8dcaf4a0f916bcf931d00dda17",
+      "physical": {
+        "field_sha256": "336882933c476bc7ecd2fd97bdc060991ddda5b6d685a3c0889e5ee36b493872",
+        "horizon_RF": 1000,
+        "id": 2027,
+        "initial_state_SI": [
+          0.002006703388381855,
+          0.006988761307084624,
+          82.84062862229733,
+          32.67937340224214
+        ],
+        "mesh_sha256": "8ea670e6bf5bada2c86756bc98718063fe38cbfd1692c872c4a4e77f59b1a284",
+        "mesh_um": 50,
+        "phase_rad": 0.0,
+        "replicate": 7,
+        "rod_radius_mm": 1.5,
+        "scheme": "R",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 250.0
+      },
+      "reuse": {
+        "escape_RF": null,
+        "final_state_SI": [
+          -0.007164250343635963,
+          -0.0011588507476413181,
+          -138.66019182900087,
+          236.1791637225787
+        ],
+        "old_job_id": "a599c2beac2a5758f363",
+        "path": "outputs/long_time_confinement/v1/native_P4_archive_disagreements/results.csv",
+        "reached_RF": 1000.0,
+        "sha256": "19d4680ad5e5780ca9ea999c6d10b44b71490f18697be00c93e049f2ea3e336b",
+        "status": "retained"
+      },
+      "selection": "previously_disputed",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/matched_h50_cap16_N100000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "a2b07cd6464ea03467022044cae4620626798b25726d600924c0b3dd75e9fc73",
+      "physical": {
+        "field_sha256": "da90df98f9db31b5b7d84397bc9605bc6a4b940d8b30a8f9acb7d19cd8815a3d",
+        "horizon_RF": 1000,
+        "id": 2027,
+        "initial_state_SI": [
+          0.002006703388381855,
+          0.006988761307084624,
+          82.84062862229733,
+          32.67937340224214
+        ],
+        "mesh_sha256": "4919f8c75b2a60f516d9bc54af7e29cb7261cdf885c2f8557dbfecb6bc975abf",
+        "mesh_um": 35,
+        "phase_rad": 0.0,
+        "replicate": 7,
+        "rod_radius_mm": 1.5,
+        "scheme": "R",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 250.0
+      },
+      "reuse": {
+        "escape_RF": 236.19228504486455,
+        "final_state_SI": [
+          -9.55734542391062e-05,
+          0.007999429086806419,
+          169.57503454522512,
+          75.64236196928343
+        ],
+        "old_job_id": "e3b4605ae36b2b5beeeb",
+        "path": "outputs/long_time_confinement/v1/native_P4_archive_disagreements/results.csv",
+        "reached_RF": 236.19228504486455,
+        "sha256": "19d4680ad5e5780ca9ea999c6d10b44b71490f18697be00c93e049f2ea3e336b",
+        "status": "escaped"
+      },
+      "selection": "previously_disputed",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/matched_h50_cap16_N100000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "0ca386c2805dd7f83fa0f13c748553ffda81278de81ae0cff573c75f63f53af3",
+      "physical": {
+        "field_sha256": "336882933c476bc7ecd2fd97bdc060991ddda5b6d685a3c0889e5ee36b493872",
+        "horizon_RF": 1000,
+        "id": 318,
+        "initial_state_SI": [
+          0.0004377712803973903,
+          -0.00461681127102178,
+          -30.78867960574256,
+          64.16889225290564
+        ],
+        "mesh_sha256": "8ea670e6bf5bada2c86756bc98718063fe38cbfd1692c872c4a4e77f59b1a284",
+        "mesh_um": 50,
+        "phase_rad": 0.0,
+        "replicate": 1,
+        "rod_radius_mm": 1.5,
+        "scheme": "S",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 353.5533905932738
+      },
+      "reuse": {
+        "escape_RF": 450.5605533979793,
+        "final_state_SI": [
+          -0.0038888299316551856,
+          0.006991208891362194,
+          -100.38464042768928,
+          102.13155238883458
+        ],
+        "old_job_id": "8180928c862d1620bd3a",
+        "path": "outputs/long_time_confinement/v1/native_P4_archive_disagreements/results.csv",
+        "reached_RF": 450.5605533979793,
+        "sha256": "19d4680ad5e5780ca9ea999c6d10b44b71490f18697be00c93e049f2ea3e336b",
+        "status": "escaped"
+      },
+      "selection": "previously_disputed",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/matched_h50_cap16_N100000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    },
+    {
+      "job_id": "6481e8508c8eedb5b1006ed905bb3f0a97eb2286031fda74112fd6f0159c61e1",
+      "physical": {
+        "field_sha256": "da90df98f9db31b5b7d84397bc9605bc6a4b940d8b30a8f9acb7d19cd8815a3d",
+        "horizon_RF": 1000,
+        "id": 318,
+        "initial_state_SI": [
+          0.0004377712803973903,
+          -0.00461681127102178,
+          -30.78867960574256,
+          64.16889225290564
+        ],
+        "mesh_sha256": "4919f8c75b2a60f516d9bc54af7e29cb7261cdf885c2f8557dbfecb6bc975abf",
+        "mesh_um": 35,
+        "phase_rad": 0.0,
+        "replicate": 1,
+        "rod_radius_mm": 1.5,
+        "scheme": "S",
+        "segment_RF": 25,
+        "solver": {
+          "atol": [
+            2e-13,
+            2e-13,
+            2e-11,
+            2e-11
+          ],
+          "rtol": 2e-09,
+          "steps": 50
+        },
+        "voltage_V": 353.5533905932738
+      },
+      "reuse": {
+        "escape_RF": 467.6174232659265,
+        "final_state_SI": [
+          -0.003850941692886369,
+          -0.007012150032478604,
+          -97.37618574103153,
+          -75.93426279101993
+        ],
+        "old_job_id": "62db59958c7a1a93be67",
+        "path": "outputs/long_time_confinement/v1/native_P4_archive_disagreements/results.csv",
+        "reached_RF": 467.6174232659265,
+        "sha256": "19d4680ad5e5780ca9ea999c6d10b44b71490f18697be00c93e049f2ea3e336b",
+        "status": "escaped"
+      },
+      "selection": "previously_disputed",
+      "source_outcome": "outputs/long_time_confinement/v1/individual_outcomes/matched_h50_cap16_N100000.csv",
+      "source_start": "outputs/long_time_confinement/v1/source_archive/starts_p8.csv"
+    }
+  ],
+  "kernel_sha256": {
+    "audited_rf.py": "2b02cc3853c92c7f50e6e0c3d2d4edb148489f393c8248e61a3eedb19757197d",
+    "direct_fem.py": "b496b836050f617753c6f26df069828d9d081d276d7e96da7c7c33eeaf5577de",
+    "direct_fem_dynamics.py": "1b03bba3fd6d144770e35db67fa2038a26ea35f486940824f5b859fb955bcc2b",
+    "gmsh_mesh.py": "4e2f106bfba2558fba01a0b564c7f6f55409d661180cd1a06d32db71ae3e675d",
+    "stability_rf_p4.py": "d24101231cb82a562d7f3996a1fecd7ccc1e5c4e9871ca79abbd14dd08c70d7c",
+    "stability_rf_p4_v2.py": "259d6c5564bfcc8224b92385f6fdf555a1cd31a24f8336ac94ca53b9bd498b5b",
+    "v11_native_sampling.py": "4dae03e1cc1dc0051b992f2fea98171acdfefe470ab6a1d115a1b190604a2b77"
+  },
+  "native_outcomes": 52,
+  "protocol": {
+    "R_ap_m": 0.008,
+    "ablation": {
+      "existing_replicates": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fields": "R,S x n4,n4n8,full,no8",
+      "new_replicates": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "points_per_replicate": 256,
+      "replicates": 16,
+      "stopping_rule": "fixed_4096_per_field_no_stopping_on_CI_sign",
+      "total_points_per_field": 4096
+    },
+    "c4_h50_abs": 0.5413395699434834,
+    "charge_C": 1.602176634e-19,
+    "conditional_rules": {
+      "FEM_expansion": "adjacent radii if field/barrier/retention disagreement",
+      "extra_cap64": "all unexpected-effect cases and strongest retained claim cases",
+      "g4": "optional only if no selected pair has >1pp increase from g1 to g2 in RF exits among blocked IDs at beta=.65892 beyond cap sensitivity; record decision before g4 runs",
+      "map_expansion": "neighbouring nodes if >1pp net or sign not numerically resolved",
+      "phase_extension": "extend all remaining fixed replicas for the selected pair if any phase-vs-zero pilot difference >=1pp or any unresolved outcome; baseline replica aliases main"
+    },
+    "deferred_selections": {
+      "FEM_N96": "selected field-cutoff sensitivity only",
+      "M3_extra_phase_lambda": "only absent cases after archive matching; phase pi/2,lambda .5,2",
+      "native_P4": "IDs and geometry assignments frozen in native_diagnostic_ids.csv; verify extraction and native event implementation before running",
+      "native_scope": "16-32 diagnostic IDs plus disputed IDs; not a population estimate"
+    },
+    "frequency_Hz": 100000,
+    "g_ref": 0.020672421867225108,
+    "g_ref_definition": "4*abs(P4_h50_n4)*kappa_R0",
+    "gates": [
+      "B:theory_and_normalization_verified",
+      "C:force_launch_dense_event_restart_verified"
+    ],
+    "injection_radius_m": 0.0075,
+    "kappa_R0": 0.009546882869371316,
+    "mass_kg": 1.6605390666e-22,
+    "numerical_targets": {
+      "acceptance_quadrature_absolute_relative": 1e-05,
+      "identity_absolute_relative": 1e-10,
+      "leading_coefficient_relative": 0.01,
+      "margin_boundary_band_Estar": 1e-10,
+      "minimax_barrier_relative": 0.03,
+      "net_cap_mesh_retention_pp": 1.0,
+      "unresolved": "report [retained/M,(retained+unknown)/M]; never impute fates"
+    },
+    "outer_ground_radius_m": 0.025,
+    "rho_i": 0.9375,
+    "rod_centres_m": 0.01,
+    "schema_version": 1,
+    "stage": "A",
+    "statistics": {
+      "independent_unit": "scramble",
+      "late_loss_CI": "delete-one-scramble jackknife over eight historical replicas",
+      "numerical_sensitivity": "reported separately from sampling CI",
+      "paired_CI": "Student-t over scramble differences, 95% pointwise"
+    },
+    "status": "FROZEN_DESIGN_NOT_EXECUTED",
+    "synthetic": {
+      "E_star_eV_rule": "mass*Omega^2*R^2*g^2/(2*elementary_charge)",
+      "Emax_eV_rule": "eta*E_star_eV",
+      "beta": [
+        0.0,
+        0.25,
+        0.65892,
+        1.0
+      ],
+      "centre_velocity_rule": "d(X/R)/d(tau) = g*sqrt(eta)*(vx_unit,vy_unit)",
+      "common_centre_IDs_across_beta": true,
+      "eta": [
+        0.25,
+        1.0
+      ],
+      "g_scales": [
+        0.5,
+        1.0
+      ],
+      "horizon_RF": 1000,
+      "lab_velocity_rule": "same units; micromotion transform required only for fixed_centre",
+      "pairs": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          6,
+          12
+        ]
+      ],
+      "phase_convention": "phi_p=pi/2;phi_n=-pi/2;matches baseline positive c4,c8",
+      "phase_rad": 0.0,
+      "time_RF": "tau/(2*pi)",
+      "time_tau": "Omega*t"
+    }
+  },
+  "reused": 4,
+  "selected_IDs": 26,
+  "selection_sha256": "cc433ff611e08cff9499df817dce1da1ee0405e786e7323e7875db9eb0896028",
+  "source_sha256": "5fd74468561bdcc80a5df54108fff297cd5a9723bff6e2d4e5db2506da6b97a5"
+}

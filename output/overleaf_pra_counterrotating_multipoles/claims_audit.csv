@@ -1,0 +1,13 @@
+claim_id,claim,status,evidence,manuscript_location,scope_and_limitation
+H01,Averaged quadrature identity,SUPPORTED_ANALYTIC,B: general_derivation; identity_audit,main Sec. II; SM S1,"Leading high-frequency harmonic field; opposite families cancel, terms within a family remain."
+H02,Central aperture theorem and nested blocked sets,SUPPORTED_ANALYTIC,B: general_derivation; theory_audit,main Sec. III; SM S2,"Two pure opposite orders; fixed leading amplitude and identical centre state. Boundary equality is contact, not outward escape."
+H03,Explicit uniform-area centre measure,SUPPORTED_ANALYTIC,B: acceptance_grid; tests,main Sec. III; SM S3,Specified independent disk measure; saturation limits strict gain; no fixed-lab or exact RF theorem.
+H04,Six-pair RF verification and breakdown,SUPPORTED_WITH_LIMITS,D: paired_effects_qualified; cap64_aggregated,main Sec. IV; SM S4-S5,Pointwise scramble CIs; full supplied negative results kept; averaged monotonicity does not imply RF monotonicity.
+H05,Twelve-electrode realization,SUPPORTED_WITH_NATIVE_LIMITS,E: coefficients; minimax; RF_replicates,main Sec. V; SM S6,Collisionless 2D ideal geometry; N48 is not exact native P4; no experimental or engineering optimization claim.
+H06,Independent n8 replication,SUPPORTED_WITH_PROFILE_LIMITS,F: individual_outcomes; paired_effects_qualified,main Sec. VI; SM S7,Primary independent 12 new scrambles; original 4 and combined 16 shown distinctly; full/two not declared equivalent.
+H07,Four-radius geometric trend,SUPPORTED_AT_FOUR_RADII,E: field_analysis; archive_comparison,main Sec. VII; SM S6,Four FEM radii; other thirteen remain MFS only. Native sensitive profiles do not certify every individual fate.
+H08,Long finite-time survival,SUPPORTED_FINITE_HORIZON,G: survival_steps; checkpoints; late_loss,SM S9,Actual exits and right censoring; eight-scramble jackknife; no infinite-time inference.
+H09,M3 prediction of complete device ensemble,RESTRICTED_DIAGNOSTIC,G: M3_factorial_summary,SM S8,S full: 284/1024 domain unknown; bounds retained; partial combinations diagnostic only.
+H10,Full production map,NOT_CLAIMED,G: map_summary; map_extension_decision,SM S10,Only 15 selected nodes checked; all other projected/Yoshida nodes remain exploratory.
+H11,R superior to D at 250 V,NOT_SUPPORTED,G: hardware_250V_paired,SM S10,R-D CI includes zero; different fields/depths; no general superiority.
+H12,World priority of a new confinement principle,NOT_CLAIMED,B: NOVELTY_MATRIX; literature_sources,main introduction; SM S11,Standard averaging/central mechanics established. Three required sources abstract-only; no universal-priority statement.

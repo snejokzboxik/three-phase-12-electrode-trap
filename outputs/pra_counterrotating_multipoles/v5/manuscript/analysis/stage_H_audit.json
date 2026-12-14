@@ -1,0 +1,46 @@
+{
+  "stage": "H",
+  "status": "PASS_WITH_CLAIM_LIMITS",
+  "new_RF": 0,
+  "new_FEM": 0,
+  "documents": [
+    {
+      "stem": "main",
+      "pages": 8,
+      "no_warnings": true,
+      "text_matches_reviewed_PDF": true
+    },
+    {
+      "stem": "supplementary",
+      "pages": 12,
+      "no_warnings": true,
+      "text_matches_reviewed_PDF": true
+    }
+  ],
+  "figure_count": 7,
+  "main_figures": 5,
+  "supplement_figures": 2,
+  "source_checks": {
+    "status": "PASS",
+    "figure_sources": 7,
+    "number_macros": 39,
+    "all_inputs_internal": true
+  },
+  "number_audit": {
+    "independent_F_contrasts_recomputed": 10,
+    "macros": 39,
+    "rounding": "explicit decimal precision; floating values retained in provenance",
+    "status": "PASS"
+  },
+  "every_page_visually_reviewed": true,
+  "clean_extracted_compile": true,
+  "archive": "output/article/pra_counterrotating_multipoles_sources.zip",
+  "archive_sha256": "806b8e9deccb07d62b0dbb330f6bc550ad57e08777114cc7354aaf1a88a37fa6",
+  "portable_files": 76,
+  "archive_bytes": 3654730,
+  "clean_directory": "tmp/pra_v5_clean_q3arddxj",
+  "wall_seconds": 11.265355799994722,
+  "author_metadata": "not supplied, not invented",
+  "submission": "not performed",
+  "limitations": "output/overleaf_pra_counterrotating_multipoles/LIMITATIONS.md"
+}

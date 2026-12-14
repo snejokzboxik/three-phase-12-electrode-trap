@@ -1,0 +1,40 @@
+{
+  "atol": 2e-12,
+  "complex_payload_sha256": "3b9cdc11342c00fcaefe2f9932a676f6dce37b763b86d31b4f5ed9a29f3be78f",
+  "control_profile": "h35_cap16",
+  "control_source_sha256": "c3b647ae9dd8539934ad9d5408f1b1e11238b978307a77b7b03859aa5e2e7971",
+  "coupling": 0.009546882869371316,
+  "field_id": "P4_h35_R_n4n8",
+  "field_sha256": "d1ee36dd9bb8616d0d3d1034cf35edd4bc26366492058c9c7be1bc01f6df7a34",
+  "frozen_case_id": "c51ab0e7ed1f524a53d7de14e6bc1dbe62a2f846a7cfd2fbaba7777315691dc3",
+  "horizon_RF": 1000.0,
+  "launch_protocol": "fixed_lab",
+  "max_step_RF": 0.0625,
+  "mesh_um": 35,
+  "order": 48,
+  "parent_config_sha256": "8a4446120ab3de6419212d6f2543eecce0b6f359b011739d02b3f1e828ea68cb",
+  "phase_rad": 0.0,
+  "points": 256,
+  "replicate": 7,
+  "rtol": 2e-10,
+  "scheme": "R",
+  "seed": 20575392,
+  "segment_endpoints_RF": [
+    1000.0
+  ],
+  "source_sha256": {
+    "outputs/article_control_study/v6/build/dop853_n48.dll": "68420354279d0e83e4cbda1dd750bae04ef982994038a16c1ef331820a3d7b81",
+    "scripts/pra_counterrotating_multipoles/ablation_replication_common.py": "ec3b8fdfa662e1141f201cce284fdde7e17ad01bbcf34c27558a4365be45a1bb",
+    "scripts/pra_counterrotating_multipoles/run_ablation_replication.py": "695c2427451d4149edd1b5573c347e9f35e883918792be0df4e9ee8bdafbedc9",
+    "scripts/pra_counterrotating_multipoles/run_pilot.py": "90333f9d095f57a780facb6d668a521604c61f82bf41168e38d117871151d6dd",
+    "src/three_phase_trap/compiled_acceptance.py": "aa549659efe31fb2e01fff112533dd9ca85d3a7c7f815eead5a994faf495c158",
+    "src/three_phase_trap/native/dop853_n48.cpp": "4a7a37e4e5136278eba3f508241b51a0af39f9c26f07535ded3d81ca98d23735"
+  },
+  "start_RF": 0.0,
+  "start_template_sha256": "2754f89a3244cf15fec3080494a6bf459abcc63b0bf0747adf4d531b9a4f4d3c",
+  "starts_sha256": "00f7bf60850ce05515c4e30834d16b149f6ab440f40c4d9c17509cabb35de897",
+  "time_unit": "RF_periods",
+  "variant": "n4n8",
+  "velocity_unit": "R*Omega",
+  "voltage_V": 250.0
+}

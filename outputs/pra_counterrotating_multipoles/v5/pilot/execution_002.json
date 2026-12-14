@@ -1,0 +1,19 @@
+{
+  "benchmark_limit": null,
+  "elapsed_wall_seconds": 32.664810000000216,
+  "logical_CPUs": 16,
+  "new_jobs": 5456,
+  "peak_working_set_bytes": 120545280,
+  "platform": "Windows-10-10.0.19045-SP0",
+  "process_CPU_seconds": 124.875,
+  "processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "sources": {
+    "outputs/article_control_study/v6/build/dop853_n48.dll": "68420354279d0e83e4cbda1dd750bae04ef982994038a16c1ef331820a3d7b81",
+    "scripts/pra_counterrotating_multipoles/reference_rf.py": "ccd03299621eccbf31024f3b45ea2fcae8b2e7ffda72ee3e6ec20c528b0b3503",
+    "scripts/pra_counterrotating_multipoles/run_pilot.py": "90333f9d095f57a780facb6d668a521604c61f82bf41168e38d117871151d6dd",
+    "src/three_phase_trap/compiled_acceptance.py": "aa549659efe31fb2e01fff112533dd9ca85d3a7c7f815eead5a994faf495c158",
+    "src/three_phase_trap/counterrotating.py": "b4ba0f44678c1317fa027f1f7a55a595afd276e51d250ce8e708e1fe55e011b9",
+    "src/three_phase_trap/native/dop853_n48.cpp": "4a7a37e4e5136278eba3f508241b51a0af39f9c26f07535ded3d81ca98d23735"
+  },
+  "workers": 4
+}

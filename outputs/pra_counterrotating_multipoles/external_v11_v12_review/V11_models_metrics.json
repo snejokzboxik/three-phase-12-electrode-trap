@@ -1,0 +1,32 @@
+{
+  "V10slow": {
+    "cases": 170,
+    "points": 87040,
+    "MAE_pp": 2.28515625,
+    "max_error_pp": 43.1640625,
+    "mean_retained_agreement_pct": 93.9947150735294,
+    "numeric_errors": 0,
+    "exact_retention_cases": 15,
+    "exact_individual_cases": 6
+  },
+  "O3_hybrid": {
+    "cases": 170,
+    "points": 87040,
+    "MAE_pp": 1.5349264705882353,
+    "max_error_pp": 17.96875,
+    "mean_retained_agreement_pct": 96.10753676470588,
+    "numeric_errors": 0,
+    "exact_retention_cases": 42,
+    "exact_individual_cases": 39
+  },
+  "O4_hybrid": {
+    "cases": 170,
+    "points": 87040,
+    "MAE_pp": 1.5326286764705883,
+    "max_error_pp": 16.9921875,
+    "mean_retained_agreement_pct": 96.30974264705883,
+    "numeric_errors": 0,
+    "exact_retention_cases": 53,
+    "exact_individual_cases": 45
+  }
+}

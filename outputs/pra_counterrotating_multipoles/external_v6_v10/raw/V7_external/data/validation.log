@@ -1,0 +1,69 @@
+{
+  "max_force_finite_difference_abs": 2.0003643958113023e-12,
+  "max_rf_mean_square_abs": 3.2526065174565133e-19,
+  "max_micromotion_Jacobian_abs": 2.3643797857897874e-11,
+  "max_relative_time_grid_gap_to_exact_gradient_max": 7.336392573472642e-05,
+  "adaptive_early_exit_controls": [
+    {
+      "p": 3,
+      "n": 4,
+      "eta": 0.25,
+      "beta": 1.3,
+      "id": 110,
+      "y128_exit": 0.7790307999,
+      "adaptive_dop853_exit": 0.7790311355684825,
+      "difference_rf": 3.3566848245403236e-07
+    },
+    {
+      "p": 3,
+      "n": 4,
+      "eta": 2.0,
+      "beta": 1.3,
+      "id": 198,
+      "y128_exit": 0.0820819438,
+      "adaptive_dop853_exit": 0.0820819305159994,
+      "difference_rf": -1.32840006078494e-08
+    },
+    {
+      "p": 5,
+      "n": 8,
+      "eta": 0.25,
+      "beta": 0.2,
+      "id": 361,
+      "y128_exit": 0.8038336635,
+      "adaptive_dop853_exit": 0.8038338988592545,
+      "difference_rf": 2.3535925453010975e-07
+    },
+    {
+      "p": 5,
+      "n": 8,
+      "eta": 2.0,
+      "beta": 0.2,
+      "id": 17,
+      "y128_exit": 0.2040174603,
+      "adaptive_dop853_exit": 0.20401745330348411,
+      "difference_rf": -6.99651589441963e-09
+    },
+    {
+      "p": 5,
+      "n": 10,
+      "eta": 0.25,
+      "beta": 0.2,
+      "id": 361,
+      "y128_exit": 0.6900912225,
+      "adaptive_dop853_exit": 0.6900912457220502,
+      "difference_rf": 2.3222050171689546e-08
+    },
+    {
+      "p": 5,
+      "n": 10,
+      "eta": 2.0,
+      "beta": 0.2,
+      "id": 17,
+      "y128_exit": 0.2085098326,
+      "adaptive_dop853_exit": 0.20850981328445123,
+      "difference_rf": -1.9315548771547952e-08
+    }
+  ],
+  "scope": "Independent analytic complex RHS, selected early exits only; fixed-step ensemble controls are separate."
+}

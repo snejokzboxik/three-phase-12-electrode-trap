@@ -1,0 +1,22 @@
+{
+  "status": "DECLARED_NOT_RUN",
+  "reason": "Stage C cap16/cap64 sensitivity in p6/n12; preserve primary design and quantify numerical uncertainty before final claims",
+  "source": "pilot/sensitivity/audit.json",
+  "p": 6,
+  "n": 12,
+  "beta": [0.0, 0.65892, 1.0],
+  "g_scale": 1.0,
+  "eta": 1.0,
+  "launch_protocol": "fixed_centre",
+  "replicates": [0, 1, 2, 3],
+  "points_per_replicate": 256,
+  "max_step_RF": 0.015625,
+  "rtol": 2e-10,
+  "atol": 2e-12,
+  "horizon_RF": 1000,
+  "seed_source": "stage A synthetic seed registry, unchanged",
+  "total_control_outcomes_before_reuse": 3072,
+  "reuse": "matching cap64 C outcomes reused by case/config/seed/ID; pure beta=0 has no physical n",
+  "expansion_rule": "if net uncertainty exceeds 1pp or the effect is comparable with numerical sensitivity, tighten only the affected regime and mark unresolved effects",
+  "core_design_changed": false
+}

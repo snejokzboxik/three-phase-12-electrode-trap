@@ -1,0 +1,93 @@
+% Reviewed integration fragment, 6 December 2026. Not part of the frozen V5
+% release. Requires amsmath and booktabs. Local provenance:
+% docs/PRA_NEW_DATA_MERGE2_REPORT_RU.md and external_v13_v19/analysis/.
+\section{Micromotion-aware refinement and retrospective transfer}
+\label{sec:refinement-update}
+Write the dimensionless RF acceleration as
+\begin{align}
+ z''&=-\overline{f(z)e^{-i\tau}+h(z)e^{i\tau}},\\
+ f(z)&=\sum_{k\geq2}a_kz^{k-1},\quad
+ h(z)=\sum_{k\geq2}b_kz^{k-1}.
+\end{align}
+Here $a_k,b_k$ are acceleration coefficients, including the coupling and
+spatial degree; they are not the potential coefficients used elsewhere.
+The leading averaged potential remains
+$U=(|f|^2+|h|^2)/2$.
+Define the leading frozen-centre micromotion envelope and gradient as
+$\mu=|f|+|h|$ and $\chi=|f'|+|h'|$.
+Taylor expansion and the triangle inequality give
+$\chi(Z+\delta)\leq\chi(Z)+D(Z)$ for $|\delta|\leq\mu(Z)$, with
+\begin{align}
+ D(Z)&=\mu(|f''|+|h''|)+\sum_k c_k\mathcal T_k,\\
+ c_k&=(k-1)(|a_k|+|b_k|),\\
+ \mathcal T_k&=\sum_{j=2}^{k-2}\binom{k-2}{j}|Z|^{k-2-j}\mu^j.
+\end{align}
+Empty sums vanish. For one monomial in each family this reduces to
+$D=\chi(r+\mu)-\chi(r)$.
+
+At a fixed centre and velocity, let
+$\xi=\overline{fe^{-i\tau}+he^{i\tau}}$,
+$A=\overline{f'}he^{2i\tau}$ and
+$B=\overline{h'}fe^{-2i\tau}$.
+The periodic primitives of the leading oscillatory slow acceleration are
+\begin{equation}
+ P=-\frac{A-B}{2i}-2D_Z\xi\,V,\qquad
+ S=\frac{A+B}{4}+2D_Z\xi_\tau\,V.
+\end{equation}
+Initialize the slow model at $(Z-S,V-P)$ while retaining the same physical
+laboratory start for the RF comparison. This is a local asymptotic
+initialization correction; the effective force is still the leading one.
+Use the calibrated domain
+\begin{align}
+ \mathcal D_{\rm eff}=\{Z:&\ |Z|+\mu(Z)<1,\nonumber\\
+                        &\ \chi(Z)+\lambda D(Z)\leq\theta\},\\
+ \lambda&=0.5,\qquad\theta=0.27.
+\end{align}
+These constants were selected on 80 historical central fields and are
+held fixed in the following comparisons. Since $\lambda<1$ and $\theta$
+is empirical, this domain is a retention predictor, not an RF stability
+certificate. For central spectra energy and angular momentum determine
+whether the domain boundary is accessible. For noncentral spectra the
+slow trajectory must be integrated; a static minimax test is a separate
+ablation and does not replace this branch.
+
+\begin{table}[tb]
+\caption{Mean absolute error of the retained fraction in percentage
+points. Conditions receive equal weight within each row. Transfer uses
+the previously frozen RF outcomes and no refitting.}
+\begin{tabular}{lrrr}
+\toprule
+Frozen centre-launch sample & Conditions & Baseline & Refined\\
+\midrule
+All &102&0.585&0.310\\
+Main grid &88&0.352&0.201\\
+Strong coupling &8&3.027&1.526\\
+Phase checks &6&0.749&0.293\\
+\bottomrule
+\end{tabular}
+\end{table}
+The transfer comprises 104448 existing case--start outcomes at 1000 RF
+periods; 5120 fixed-laboratory-launch outcomes are excluded because they
+use a different launch protocol. The refined model has maximum
+condition-wise error 4.395 percentage points and mean individual agreement
+99.244\%. This is retrospective evaluation on correlated conditions,
+not a prospective independent-field validation.
+
+Independent reconstruction of the collaborator's data gives a reduction
+from 1.911 to 1.636 percentage points on 130 historical test conditions
+at 1000 RF periods. The central fields here also occur in calibration,
+although test starts differ. On 12 new central fields at 5000 RF periods,
+the error changes from 8.984 to 6.315 points. On 16 new noncentral fields
+it changes from 2.441 to 2.539 points; uniform improvement is therefore
+not established. The latter series was assembled in two stages and has
+64 common starts per field. Neither small aggregate error nor high
+individual agreement proves correctness for every retained particle.
+
+The historical six-field FEM comparison improves from 2.051 to 1.497
+points but uses archived symmetry-projected spectra, not a new FEM solve
+or the full native-field validation. An independent DOP853 diagnostic
+on 16 purposively difficult starts found step-sensitive binary outcomes;
+four were further refined. One remained step sensitive and another
+disagreed with the archived RF reference at both refined settings.
+Consequently, the numerical reference is a comparison calculation,
+not an exact oracle. None of these data establish infinite-time retention.

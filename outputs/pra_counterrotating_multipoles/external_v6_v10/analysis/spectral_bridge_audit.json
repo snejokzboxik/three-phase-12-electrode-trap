@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "models": 130,
+  "points_per_model": 3,
+  "max_abs_force_residual": 4.85722573273506e-17,
+  "max_abs_lab_launch_residual": 1.1102230246251565e-16,
+  "max_abs_phase_average_residual": 4.336808689942018e-19,
+  "max_abs_envelope_residual": 6.938893903907228e-18,
+  "V3_producer_exact_match": true,
+  "external_gref": 0.020672421866402616,
+  "V5_gref": 0.020672421867225108,
+  "external_vs_V5_relative_gref_difference": -3.978684048888681e-11,
+  "interpretation": "Analytic conventions agree after explicit conversion. This does not equate ensembles, events, full FEM fields or empirical chi cutoff with a rigorous RF theorem."
+}

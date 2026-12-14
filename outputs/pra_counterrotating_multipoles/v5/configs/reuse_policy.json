@@ -1,0 +1,24 @@
+{
+  "beta_zero": "n and phi_n absent from physical identity; requested rows alias the same canonical case",
+  "conditions": [
+    "actual full field coefficients, reference radius, representation and voltage agree",
+    "launch protocol, actual states, ID, seed and replicate agree",
+    "phase sign, absolute start RF time, units and aperture agree",
+    "backend binary/source, tolerances, step cap and event definition agree",
+    "horizon is sufficient; earlier exits are absorbing; no reinjection",
+    "status and censoring are resolved; unknown never relabelled retained/escaped"
+  ],
+  "historical_2048": "first 1024 (replicas 0-3) are ablation inputs; other original replicas reserved and distinct from new replication",
+  "non_equivalences": [
+    "symmetry_projected != full_complex",
+    "MFS != FEM",
+    "Yoshida_endpoint != DOP853_dense",
+    "fixed_lab != fixed_centre",
+    "N48 != native_P4",
+    "same_counts != same_cases"
+  ],
+  "old_starts": "actual archived numbers preserved; regenerated mapping checked only as diagnostic",
+  "rule": "all_conditions_required",
+  "schema_version": 1,
+  "status": "candidate_reuse_requires_identity_check; no new run is marked completed by this design"
+}

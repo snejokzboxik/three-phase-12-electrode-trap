@@ -1,0 +1,37 @@
+{
+  "atol": 2e-12,
+  "complex_payload_sha256": "8d6787e0c7b7c38d4f665cfefed30089e934a522eae20e74ffb1706a0a59e80f",
+  "coupling": 0.013501331232252285,
+  "field_id": "P4_h50_S_n4",
+  "field_sha256": "5682aed52272ce0e2860676bb2477ae0d4df5fc7b20f3b79ce9a9927be35aadb",
+  "frozen_case_id": "59b61b3262c4405950216a29245a5a34ecbe9e778c8a56ab0c8631adcfff6a3e",
+  "horizon_RF": 1000.0,
+  "launch_protocol": "fixed_lab",
+  "max_step_RF": 0.0625,
+  "mesh_um": 50,
+  "order": 48,
+  "phase_rad": 0.0,
+  "points": 256,
+  "replicate": 3,
+  "rtol": 2e-10,
+  "scheme": "S",
+  "seed": 435299,
+  "segment_endpoints_RF": [
+    1000.0
+  ],
+  "source_sha256": {
+    "outputs/article_control_study/v6/build/dop853_n48.dll": "68420354279d0e83e4cbda1dd750bae04ef982994038a16c1ef331820a3d7b81",
+    "scripts/pra_counterrotating_multipoles/ablation_replication_common.py": "ec3b8fdfa662e1141f201cce284fdde7e17ad01bbcf34c27558a4365be45a1bb",
+    "scripts/pra_counterrotating_multipoles/run_ablation_replication.py": "695c2427451d4149edd1b5573c347e9f35e883918792be0df4e9ee8bdafbedc9",
+    "scripts/pra_counterrotating_multipoles/run_pilot.py": "90333f9d095f57a780facb6d668a521604c61f82bf41168e38d117871151d6dd",
+    "src/three_phase_trap/compiled_acceptance.py": "aa549659efe31fb2e01fff112533dd9ca85d3a7c7f815eead5a994faf495c158",
+    "src/three_phase_trap/native/dop853_n48.cpp": "4a7a37e4e5136278eba3f508241b51a0af39f9c26f07535ded3d81ca98d23735"
+  },
+  "start_RF": 0.0,
+  "start_template_sha256": "b2feda4cfae568a3e99e734c284bc7553b86ca9703eb96e4e657231eb94f6a04",
+  "starts_sha256": "42cc124e7097862a6e767c1c80f2e2dc14417879a9ef1ec36fc3396c58c93683",
+  "time_unit": "RF_periods",
+  "variant": "n4",
+  "velocity_unit": "R*Omega",
+  "voltage_V": 353.5533905932738
+}

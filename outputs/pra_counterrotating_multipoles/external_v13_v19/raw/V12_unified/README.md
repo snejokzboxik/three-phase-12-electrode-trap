@@ -1,0 +1,3 @@
+# V12 unified rotating-frame pilot
+
+Читать `REPORT_RU.md`, затем `THEORY_RU.md`. Это проверка новой постановки, а не окончательная модель усреднения. `data/main_summary.csv` и `data/focus_comparison.csv` — проверяемые числа; `resolvent_summary.csv` — первый шаг нового усреднения; `adaptive_direct.csv` — короткие прямые проверки. Индивидуальные CSV, исходные V11 протоколы и старты включены. Предвычисленные матрицы исключены из ZIP как полностью регенерируемые. Исходный RF-код V11 сохранён в `code/reference_scan.cpp`. Запуск `bash reproduce.sh` в Linux с Python/numpy/scipy/pandas/matplotlib и g++/OpenMP (AVX512 для сравнимой скорости). Большой расчёт может занять существенное время в зависимости от CPU; код выполняется локально. `SHA256SUMS.txt` проверяет файлы архива.

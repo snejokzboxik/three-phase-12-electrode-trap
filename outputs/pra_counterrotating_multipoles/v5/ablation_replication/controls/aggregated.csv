@@ -1,0 +1,17 @@
+scheme,variant,profile,replicates,points,net_shift_pp,status_disagreements,unresolved
+R,n4,h50_cap64,4,1024,0.0,0,0
+R,n4,h35_cap16,4,1024,0.0,0,0
+R,n4n8,h50_cap64,4,1024,0.0,0,0
+R,n4n8,h35_cap16,4,1024,0.0,0,0
+R,full,h50_cap64,4,1024,0.0,0,0
+R,full,h35_cap16,4,1024,0.0,0,0
+R,no8,h50_cap64,4,1024,0.0,0,0
+R,no8,h35_cap16,4,1024,0.09765625,1,0
+S,n4,h50_cap64,4,1024,0.0,0,0
+S,n4,h35_cap16,4,1024,0.0,0,0
+S,n4n8,h50_cap64,4,1024,0.0,0,0
+S,n4n8,h35_cap16,4,1024,0.390625,8,0
+S,full,h50_cap64,4,1024,0.0,0,0
+S,full,h35_cap16,4,1024,-0.09765625,7,0
+S,no8,h50_cap64,4,1024,-0.1953125,2,0
+S,no8,h35_cap16,4,1024,-0.48828125,7,0

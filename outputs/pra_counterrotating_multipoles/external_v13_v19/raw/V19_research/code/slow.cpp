@@ -1,0 +1,17 @@
+#include <cmath>
+#include <complex>
+#include <vector>
+#include <fstream>
+#include <string>
+#include <iostream>
+#include <omp.h>
+#include <algorithm>
+using V=double __attribute__((vector_size(64)));using Z=std::complex<double>;struct C{V x,y;};inline V s(double x){V a{};for(int i=0;i<8;i++)a[i]=x;return a;}inline C c(Z z){return {s(z.real()),s(z.imag())};}inline C operator+(C a,C b){return {a.x+b.x,a.y+b.y};}inline C operator-(C a,C b){return {a.x-b.x,a.y-b.y};}inline C operator*(C a,C b){return {a.x*b.x-a.y*b.y,a.x*b.y+a.y*b.x};}inline C operator*(C a,double b){return {a.x*b,a.y*b};}inline C cj(C a){return {a.x,-a.y};}inline C power(C z,int k){C a=c(1.);while(k){if(k&1)a=a*z;k>>=1;if(k)z=z*z;}return a;}struct Term{int k;Z f,g;};struct Job{int id;double g,e,phase;std::vector<Term> t;};struct Start{double x,y,u,v;};struct Eval{C f,g,df,dg;};inline Eval eval(C z,const Job&j){Eval a{};for(auto t:j.t){C p=power(z,t.k-2),q=p*z;a.f=a.f+c(t.f)*q;a.g=a.g+c(t.g)*q;a.df=a.df+c(double(t.k-1)*t.f)*p;a.dg=a.dg+c(double(t.k-1)*t.g)*p;}return a;}inline C acc(Eval a){return (cj(a.df)*a.f+cj(a.dg)*a.g)*(-1);}
+struct Grid{int n;std::vector<double> data;double sample(double x,double y)const {double u=(x+1.01)*(n-1)/2.02,v=(y+1.01)*(n-1)/2.02;int i=int(u),j=int(v);if(i<0||j<0||i>=n-1||j>=n-1)return 1e30;u-=i;v-=j;int k=j*n+i;return (1-v)*((1-u)*data[k]+u*data[k+1])+v*((1-u)*data[k+n]+u*data[k+n+1]);}};
+int main(int argc,char**argv){int steps=atoi(argv[1]),periods=atoi(argv[2]),mode=atoi(argv[6]);double h=2*M_PI/steps;std::ifstream st(argv[3]),jf(argv[4]);Start a;std::vector<Start> starts;while(st>>a.x>>a.y>>a.u>>a.v)starts.push_back(a);std::vector<Job> jobs;Job j;int n;while(jf>>j.id>>j.g>>j.e>>j.phase>>n){j.t.clear();for(int i=0;i<n;i++){int k;double a,b,c,d;jf>>k>>a>>b>>c>>d;j.t.push_back({k,Z(a,b),Z(c,d)});}jobs.push_back(j);}
+#pragma omp parallel for schedule(dynamic,1) num_threads(4)
+for(size_t m=0;m<jobs.size();m++){auto j=jobs[m];std::string base=std::string(argv[5]);Grid grid;std::ifstream in(base+"/grid/"+std::to_string(j.id)+".bin",std::ios::binary);in.read((char*)&grid.n,sizeof(int));grid.data.resize(grid.n*grid.n);in.read((char*)grid.data.data(),grid.data.size()*sizeof(double));std::vector<int> out(starts.size());Z ep=std::polar(1.,j.phase);
+for(size_t k=0;k<starts.size();k+=8){C z{},v{};unsigned live=255;for(int a=0;a<8;a++){auto t=starts[k+a];z.x[a]=t.x;z.y[a]=t.y;v.x[a]=j.g*sqrt(j.e)*t.u;v.y[a]=j.g*sqrt(j.e)*t.v;}auto e=eval(z,j);if(mode){C A=cj(e.df)*e.g*c(ep*ep),B=cj(e.dg)*e.f*c(conj(ep*ep));C D=cj((e.df*c(conj(ep))+e.dg*c(ep))*v),Dt=cj((e.df*c(Z(0,-1)*conj(ep))+e.dg*c(Z(0,1)*ep))*v);z=z-(A+B)*.25-Dt*2;v=v+(A-B)*c(Z(0,-.5))+D*2;e=eval(z,j);}
+for(int l=0;l<=periods*steps&&live;l++){for(int a=0;a<8;a++)if(live&(1u<<a)){double rr=std::hypot(z.x[a],z.y[a]),mu=std::hypot(e.f.x[a],e.f.y[a])+std::hypot(e.g.x[a],e.g.y[a]);double chi=std::hypot(e.df.x[a],e.df.y[a])+std::hypot(e.dg.x[a],e.dg.y[a]);if(!(rr+mu<1)||!(chi+(mode?.5*grid.sample(z.x[a],z.y[a]):0)<=(mode?.27:.244))){live&=~(1u<<a);z.x[a]=z.y[a]=v.x[a]=v.y[a]=0;}}if(!live||l==periods*steps)break;v=v+acc(e)*(h*.5);z=z+v*h;e=eval(z,j);v=v+acc(e)*(h*.5);}
+for(int a=0;a<8;a++)out[k+a]=bool(live&(1u<<a));}
+std::ofstream o(base+"/"+std::to_string(j.id)+".csv");o<<"id,retained\n";int total=0;for(size_t i=0;i<out.size();i++){o<<i<<","<<out[i]<<"\n";total+=out[i];}std::cout<<j.id<<" "<<total<<std::endl;}}

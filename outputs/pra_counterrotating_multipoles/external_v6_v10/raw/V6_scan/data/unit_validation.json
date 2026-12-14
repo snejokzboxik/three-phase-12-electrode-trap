@@ -1,0 +1,57 @@
+{
+  "max_force_finite_difference_abs": 2.0187754960082605e-12,
+  "max_rf_mean_square_abs": 2.168404344971009e-19,
+  "max_micromotion_Jacobian_abs": 2.031840159590077e-11,
+  "max_relative_time_grid_gap_to_exact_gradient_max": 0.000290321361553896,
+  "adaptive_early_exit_controls": [
+    {
+      "p": 2,
+      "n": 3,
+      "id": 91,
+      "y128_exit": 0.0648723543,
+      "adaptive_dop853_exit": 0.06487233851125651,
+      "difference_rf": -1.5788743493172497e-08
+    },
+    {
+      "p": 2,
+      "n": 4,
+      "id": 100,
+      "y128_exit": 0.186704725,
+      "adaptive_dop853_exit": 0.1867047033427826,
+      "difference_rf": -2.165721738056625e-08
+    },
+    {
+      "p": 3,
+      "n": 6,
+      "id": 100,
+      "y128_exit": 0.2392741144,
+      "adaptive_dop853_exit": 0.23927412586405183,
+      "difference_rf": 1.1464051846710177e-08
+    },
+    {
+      "p": 4,
+      "n": 8,
+      "id": 100,
+      "y128_exit": 0.3301406801,
+      "adaptive_dop853_exit": 0.33014082682808127,
+      "difference_rf": 1.4672808129612136e-07
+    },
+    {
+      "p": 4,
+      "n": 12,
+      "id": 100,
+      "y128_exit": 0.3297502697,
+      "adaptive_dop853_exit": 0.32975031034282737,
+      "difference_rf": 4.0642827381365265e-08
+    },
+    {
+      "p": 6,
+      "n": 12,
+      "id": 100,
+      "y128_exit": 0.3666497469,
+      "adaptive_dop853_exit": 0.36664977440604996,
+      "difference_rf": 2.7506049937731092e-08
+    }
+  ],
+  "scope": "Force and micromotion tests use independent complex formula; outcome-enriched early exits only, not ensemble accuracy."
+}

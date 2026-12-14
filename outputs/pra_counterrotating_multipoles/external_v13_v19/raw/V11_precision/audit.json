@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "cases": 170,
+  "focus_cases": 8,
+  "rf_records": {
+    "rf_history": 54272,
+    "rf_mixed": 12288,
+    "rf64": 20480,
+    "rf128": 8192,
+    "rf_dop": 8192,
+    "focus_rf64": 16384,
+    "focus_rf128": 16384
+  },
+  "RF_total": 136192,
+  "RF_new": 69632,
+  "RF_numerical_errors": 0,
+  "slow_records": {
+    "slow_history": 54272,
+    "slow_mixed": 12288,
+    "slow_new": 20480,
+    "slow_control": 8192,
+    "focus_slow": 16384,
+    "higher_history": 54272,
+    "higher_mixed": 12288,
+    "higher_new": 20480,
+    "higher_control": 8192,
+    "focus_higher": 16384
+  },
+  "slow_model_attempts": 446464,
+  "linear_states": 8192,
+  "mean_abs_error_pp": {
+    "V10slow": 2.28515625,
+    "O3_hybrid": 1.5349264705882353,
+    "O4_hybrid": 1.5326286764705883
+  },
+  "note": "Completeness and arithmetic only, not a proof of model correctness, asymptotic remainder, or literature priority. Benchmark excluded from campaign totals."
+}

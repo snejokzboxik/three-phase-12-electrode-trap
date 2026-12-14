@@ -1,0 +1,41 @@
+{
+  "purpose": "Deterministic diagnostic sample; includes previously reported difficult cases, not a random population control",
+  "cases": [
+    0,
+    3,
+    13,
+    64,
+    67,
+    80,
+    89,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    129
+  ],
+  "IDs": [
+    0,
+    1,
+    7,
+    63,
+    64,
+    127,
+    255,
+    511
+  ],
+  "profiles": [
+    16,
+    64
+  ],
+  "new_RF": 240,
+  "rtol": 2e-10,
+  "atol": 2e-12,
+  "horizon_RF": 1000,
+  "adapter_sha256": "21590bac5502c2681ed3a5dadfff82e2ad624373c9650fd38341399badd10ca5",
+  "runner_sha256": "50dac90db218c33ef8a994252cfa200db14cdc48c8263d9b14c61b72f8c62136",
+  "backend_sha256": "68420354279d0e83e4cbda1dd750bae04ef982994038a16c1ef331820a3d7b81"
+}

@@ -1,0 +1,48 @@
+{
+  "criterion": "any |phase-vs-zero pilot difference|>=1 pp or unknown; same frozen remaining three scrambles",
+  "pilot_comparisons": [
+    {
+      "delta_vs_phase0_pp": -0.390625,
+      "n": 4,
+      "p": 2,
+      "phase_rad": 1.5707963267948966,
+      "unresolved": 0
+    },
+    {
+      "delta_vs_phase0_pp": -0.390625,
+      "n": 4,
+      "p": 2,
+      "phase_rad": 3.141592653589793,
+      "unresolved": 0
+    },
+    {
+      "delta_vs_phase0_pp": -0.78125,
+      "n": 4,
+      "p": 2,
+      "phase_rad": 4.71238898038469,
+      "unresolved": 0
+    },
+    {
+      "delta_vs_phase0_pp": 0.0,
+      "n": 8,
+      "p": 4,
+      "phase_rad": 1.5707963267948966,
+      "unresolved": 0
+    },
+    {
+      "delta_vs_phase0_pp": 1.171875,
+      "n": 8,
+      "p": 4,
+      "phase_rad": 3.141592653589793,
+      "unresolved": 0
+    },
+    {
+      "delta_vs_phase0_pp": -0.78125,
+      "n": 8,
+      "p": 4,
+      "phase_rad": 4.71238898038469,
+      "unresolved": 0
+    }
+  ],
+  "run": true
+}

@@ -1,0 +1,15 @@
+{
+  "definitions": {
+    "Dxi": "g*||Hess f||_2",
+    "phase_envelopes": "replace gradient/Hessian norms by sum of mode amplitudes at each sampled radius",
+    "relative_force_variation": "2*pi*g*||Hess f||_2*|u| / [rho^(p-1)+beta*rho^(n-1)]; first-order local change along slow motion per RF period",
+    "xi": "g*|grad f(X,tau)|"
+  },
+  "interpretation": "sampled diagnostics and phase envelopes at those samples, not proven stability thresholds or certified whole-path maxima",
+  "maximum_sampled_Dxi": 0.38620043980516283,
+  "maximum_sampled_xi_R": 0.07700954066898709,
+  "sample_max_slow_spacing": 0.025,
+  "source_sha256": "35ba932a36127cf1887b26b48640071f7233883bf3f0560116843f2b488211da",
+  "status": "PASS",
+  "trajectories": 48
+}

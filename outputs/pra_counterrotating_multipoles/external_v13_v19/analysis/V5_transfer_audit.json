@@ -1,0 +1,13 @@
+{
+  "status": "PASS_RETROSPECTIVE_TRANSFER",
+  "source_sha256": "0ae66bed55b84cb8a8e916a4af92bb155d1ddc139af59712474b61e1b63bab8f",
+  "implementation_sha256": "f49646329e1be8c13eff40c51f16db2775242567e270add1730307b20613cf73",
+  "conditions": 102,
+  "case_start_pairs": 104448,
+  "excluded_fixed_lab": 5120,
+  "theta": 0.27,
+  "lam": 0.5,
+  "refit": false,
+  "new_RF": 0,
+  "limitation": "Retrospective transfer on shared starts, no new holdout; a negative model label is not an RF loss"
+}

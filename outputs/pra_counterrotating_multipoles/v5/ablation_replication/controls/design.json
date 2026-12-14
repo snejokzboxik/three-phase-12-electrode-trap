@@ -1,0 +1,22 @@
+{
+  "extension_rule": "expand only affected field/profile to all 16 replicas if net retention shift >1 pp or any numerical_error; preserve primary results",
+  "initial_points": 16384,
+  "initial_replicates": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "profiles": {
+    "h35_cap16": [
+      35,
+      0.0625
+    ],
+    "h50_cap64": [
+      50,
+      0.015625
+    ]
+  },
+  "selection": "four first NEW replicas, all eight fields, fixed before outcomes; primary cohort remains fixed at 16",
+  "source_sha256": "c3b647ae9dd8539934ad9d5408f1b1e11238b978307a77b7b03859aa5e2e7971"
+}

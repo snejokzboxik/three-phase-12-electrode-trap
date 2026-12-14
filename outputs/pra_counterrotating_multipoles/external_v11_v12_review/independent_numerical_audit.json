@@ -1,0 +1,27 @@
+{
+  "status": "COMPLETED_DIAGNOSTIC",
+  "short_integrations": 30,
+  "short_states": 15,
+  "long_integrations": 112,
+  "seconds": 1.01714599999832,
+  "max_position_residual": 8.576588988741429e-13,
+  "max_velocity_residual": 2.8146755707608677e-13,
+  "max_work_residual": 2.088362035385094e-13,
+  "cap_status_changes": 2,
+  "numeric_errors": 0,
+  "comparison_by_cap": [
+    {
+      "cap": 16,
+      "outcomes": 56,
+      "disagreements_reference128": 7,
+      "disagreements_unified16": 33
+    },
+    {
+      "cap": 64,
+      "outcomes": 56,
+      "disagreements_reference128": 7,
+      "disagreements_unified16": 33
+    }
+  ],
+  "qualification": "Selection includes known numerical disagreements; cannot estimate population accuracy or guarantee a true fate for sensitive long trajectories"
+}

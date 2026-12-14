@@ -1,0 +1,139 @@
+{
+  "pairs": [
+    [
+      3,
+      4
+    ],
+    [
+      5,
+      8
+    ],
+    [
+      5,
+      10
+    ]
+  ],
+  "scales": [
+    0.5,
+    1,
+    2
+  ],
+  "eta": [
+    0.25,
+    2
+  ],
+  "beta_grid": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0,
+    1.1,
+    1.2,
+    1.3,
+    1.4,
+    1.5
+  ],
+  "g_ref": 0.020672421866402616,
+  "chi_frozen": 0.244,
+  "phase": 0,
+  "rho_i": 0.9375,
+  "seed": 20271206,
+  "scramble_stride": 104729,
+  "scrambles": 8,
+  "points_per_scramble": 64,
+  "horizon_rf": 1000,
+  "steps": [
+    64,
+    128
+  ],
+  "reference_steps": 64,
+  "predictions": [
+    {
+      "p": 3,
+      "n": 4,
+      "scale": 0.5,
+      "beta_pred": 1.5,
+      "chi": 0.0671853710658085,
+      "base_feasible": true
+    },
+    {
+      "p": 3,
+      "n": 4,
+      "scale": 1,
+      "beta_pred": 1.5,
+      "chi": 0.134370742131617,
+      "base_feasible": true
+    },
+    {
+      "p": 3,
+      "n": 4,
+      "scale": 2,
+      "beta_pred": 1.3,
+      "chi": 0.2439345780235509,
+      "base_feasible": true
+    },
+    {
+      "p": 5,
+      "n": 8,
+      "scale": 0.5,
+      "beta_pred": 1.5,
+      "chi": 0.14987505853141897,
+      "base_feasible": true
+    },
+    {
+      "p": 5,
+      "n": 8,
+      "scale": 1,
+      "beta_pred": 1.1,
+      "chi": 0.24186733583691064,
+      "base_feasible": true
+    },
+    {
+      "p": 5,
+      "n": 8,
+      "scale": 2,
+      "beta_pred": 0.2,
+      "chi": 0.22326215615714826,
+      "base_feasible": true
+    },
+    {
+      "p": 5,
+      "n": 10,
+      "scale": 0.5,
+      "beta_pred": 1.5,
+      "chi": 0.1808836913310229,
+      "base_feasible": true
+    },
+    {
+      "p": 5,
+      "n": 10,
+      "scale": 1,
+      "beta_pred": 0.8,
+      "chi": 0.23153112490370928,
+      "base_feasible": true
+    },
+    {
+      "p": 5,
+      "n": 10,
+      "scale": 2,
+      "beta_pred": 0.2,
+      "chi": 0.23980009365027033,
+      "base_feasible": true
+    }
+  ],
+  "primary_metrics": [
+    "paired gain vs beta0",
+    "regret vs same-grid maximum (descriptive)",
+    "comparison to beta0.7 and beta1.5",
+    "pointwise scramble-t interval",
+    "step sensitivity"
+  ],
+  "notes": "Fixed leading field; eta scales velocities relative to g_p; V7 uses previously unseen pairs and energies proposed in V6. No refit. Grid maximum on same test starts is optimistic. Reference fixed-step DOP853 tableau with same Hermite event detector."
+}

@@ -1,0 +1,239 @@
+{
+  "inputs": {
+    "G_audit": {
+      "path": "outputs/pra_counterrotating_multipoles/v5/remaining_claims/analysis/stage_G_audit.json",
+      "sha256": "31910dabb391ac605c5ea1b6959596153fb5abd4c2e72f6ba2884267494c4591",
+      "verified_parent_manifests": [
+        "G"
+      ]
+    },
+    "M3": {
+      "path": "outputs/pra_counterrotating_multipoles/v5/remaining_claims/analysis/M3_factorial_summary.csv",
+      "sha256": "e00404098971dae15a6cbfd4ed3d97e9ec1686e282a19cfc5154cc96cb6101d4",
+      "verified_parent_manifests": [
+        "G"
+      ]
+    },
+    "M3_control": {
+      "path": "outputs/pra_counterrotating_multipoles/v5/remaining_claims/analysis/M3_numerical_controls.csv",
+      "sha256": "30ed052e6919d45dfe0c4565b880b633ab76c1133c1bf4ad2b66ba2228081f5b",
+      "verified_parent_manifests": [
+        "G"
+      ]
+    },
+    "MFS_17": {
+      "path": "outputs/geometry_mechanism/geometry_mechanism_v2/geometry_summary.csv",
+      "sha256": "ced74ff1d70d022b3fe7ea894efa568f12fc808240326b35625736f93f99a870",
+      "verified_parent_manifests": [
+        "A_input_inventory"
+      ]
+    },
+    "ablation_effects": {
+      "path": "outputs/pra_counterrotating_multipoles/v5/ablation_replication/analysis/paired_effects_qualified.csv",
+      "sha256": "cbf3776109615f77b6c685f904a4d97e1f512e2e1e5b2d09c171763fdb3c9d90",
+      "verified_parent_manifests": [
+        "F"
+      ]
+    },
+    "ablation_fields": {
+      "path": "outputs/pra_counterrotating_multipoles/v5/ablation_replication/analysis/field_summary.csv",
+      "sha256": "b9eae0a989c4cd4790b608457cd148a6c8183eb649a44b5e21c8f8682e2561a6",
+      "verified_parent_manifests": [
+        "F"
+      ]
+    },
+    "ablation_individual": {
+      "path": "outputs/pra_counterrotating_multipoles/v5/ablation_replication/analysis/individual_outcomes.csv",
+      "sha256": "cbed35b073b9a4deb8da90400a0e9377d6954b5e56eaa29e39f0de38a70d20a3",
+      "verified_parent_manifests": [
+        "F"
+      ]
+    },
+    "acceptance": {
+      "path": "outputs/pra_counterrotating_multipoles/v5/analysis/theory/acceptance_grid.csv",
+      "sha256": "89e5af666e6e01b74e913269fe4bcaab6d95deb5d2ae3838136e9a63e72d692a",
+      "verified_parent_manifests": [
+        "B"
+      ]
+    },
+    "barriers": {
+      "path": "outputs/pra_counterrotating_multipoles/v5/analysis/theory/barriers_beta_0_3.csv",
+      "sha256": "90003354fb82158a89c2dda6a531cbd7a456da94d8d7f6e7858797593e499e10",
+      "verified_parent_manifests": [
+        "B"
+      ]
+    },
+    "field": {
+      "path": "outputs/pra_counterrotating_multipoles/v5/fields/legacy_fields.json",
+      "sha256": "4cf16b10205ee1435556c4314f72ea5fe52ad7fb3b56f743d5844ad9f8e3120d",
+      "verified_parent_manifests": [
+        "A",
+        "G"
+      ]
+    },
+    "geometry_MFS": {
+      "path": "outputs/pra_counterrotating_multipoles/v5/geometry_fem/archive_comparison/MFS_FEM.csv",
+      "sha256": "af2ff0faf2cc0cb6881bde35a40564f5455513f8e626e03b4e28cf5c35546ce5",
+      "verified_parent_manifests": [
+        "E"
+      ]
+    },
+    "geometry_audit": {
+      "path": "outputs/pra_counterrotating_multipoles/v5/geometry_fem/analysis/stage_E_audit.json",
+      "sha256": "28683c95758fbe13ec1aec93d213088214b8e1da8a045d3445d64f091fc2b4fe",
+      "verified_parent_manifests": [
+        "E"
+      ]
+    },
+    "geometry_barriers": {
+      "path": "outputs/pra_counterrotating_multipoles/v5/geometry_fem/field_analysis/barrier_controls.csv",
+      "sha256": "1ce6524212d0361dcf7b1a0bde626bf3d49ecd6b541b8f8275e6a8dd6429fd5e",
+      "verified_parent_manifests": [
+        "E"
+      ]
+    },
+    "geometry_coefficients": {
+      "path": "outputs/pra_counterrotating_multipoles/v5/geometry_fem/field_analysis/coefficients.csv",
+      "sha256": "08f4b5885c359728ffc95e856cca8ad1a408dd1a18dadca430e79e17824e844c",
+      "verified_parent_manifests": [
+        "E"
+      ]
+    },
+    "geometry_pairs": {
+      "path": "outputs/pra_counterrotating_multipoles/v5/geometry_fem/analysis/paired_R_minus_S.csv",
+      "sha256": "2c25c404ecc083f0de2f23653aca4d5ce4648081604c360c747946fa51bd8521",
+      "verified_parent_manifests": [
+        "E"
+      ]
+    },
+    "geometry_replicates": {
+      "path": "outputs/pra_counterrotating_multipoles/v5/geometry_fem/analysis/RF_replicates.csv",
+      "sha256": "c95a98d84376b9675bdfb0663c848a2a6d48e6f97478e4c41683db4756c4ec48",
+      "verified_parent_manifests": [
+        "E"
+      ]
+    },
+    "hardware": {
+      "path": "outputs/pra_counterrotating_multipoles/v5/remaining_claims/analysis/hardware_250V.csv",
+      "sha256": "8a63daf9522dce6172ee3d121e7939a3d535deba65d2e417c461a69703f4583e",
+      "verified_parent_manifests": [
+        "G"
+      ]
+    },
+    "hardware_pairs": {
+      "path": "outputs/pra_counterrotating_multipoles/v5/remaining_claims/analysis/hardware_250V_paired.csv",
+      "sha256": "8b6b9b916a934d58b24a449e7cc278271dc6b0f45e4a0cfad2ed7d20807decb7",
+      "verified_parent_manifests": [
+        "G"
+      ]
+    },
+    "late_loss": {
+      "path": "outputs/pra_counterrotating_multipoles/v5/remaining_claims/analysis/survival_late_losses.csv",
+      "sha256": "4a358ec76892a89e4ae01bfd910caf80c8419519ebfffbb7ee7bc057e98b2241",
+      "verified_parent_manifests": [
+        "G"
+      ]
+    },
+    "map": {
+      "path": "outputs/pra_counterrotating_multipoles/v5/remaining_claims/analysis/map_summary.csv",
+      "sha256": "8e4f25734b83eec03902545e55612e2e1eb3184e731ca32920db62118f27bac1",
+      "verified_parent_manifests": [
+        "G"
+      ]
+    },
+    "novelty": {
+      "path": "NOVELTY_MATRIX.md",
+      "sha256": "e20ee6dfae767639d95cd442f6c0799401d890154e3efac876142933670134c4",
+      "verified_parent_manifests": [
+        "B"
+      ]
+    },
+    "protocol": {
+      "path": "outputs/pra_counterrotating_multipoles/v5/configs/protocol.json",
+      "sha256": "92edf67cccfa86ade0f4aeb13e5f96560ff6c88491dc96af325e6e6202e2d0aa",
+      "verified_parent_manifests": [
+        "A",
+        "G"
+      ]
+    },
+    "references": {
+      "path": "article/long_time_confinement/references.bib",
+      "sha256": "6784290d01eca47d11fd811e69be83446f39ce679b6e78a02afe39f21e9cec77",
+      "verified_parent_manifests": [
+        "legacy bibliography, already checked during B"
+      ]
+    },
+    "survival": {
+      "path": "outputs/pra_counterrotating_multipoles/v5/remaining_claims/analysis/survival_horizons.csv",
+      "sha256": "dd272a0f20a20f4fe2bf0eb30efc3e79b22c07808d56a11625c55a15f46e0599",
+      "verified_parent_manifests": [
+        "G"
+      ]
+    },
+    "survival_steps": {
+      "path": "outputs/pra_counterrotating_multipoles/v5/remaining_claims/analysis/survival_steps.csv",
+      "sha256": "f8c90404e3f370769310d466217f812dffc5e9eb7d100f6d156ab2221d443d79",
+      "verified_parent_manifests": [
+        "G"
+      ]
+    },
+    "synthetic_audit": {
+      "path": "outputs/pra_counterrotating_multipoles/v5/synthetic/analysis/stage_D_audit.json",
+      "sha256": "7f186c3fe97b05c9026db8b9d78d9ea3cc82fb2aa6049f7384d95529aec30201",
+      "verified_parent_manifests": [
+        "D"
+      ]
+    },
+    "synthetic_cap": {
+      "path": "outputs/pra_counterrotating_multipoles/v5/synthetic/analysis/cap64_aggregated.csv",
+      "sha256": "dcda7b1c3df8257ec4880afd420a9402358a5728c1f7349e2a08f6e1da78e8b3",
+      "verified_parent_manifests": [
+        "D"
+      ]
+    },
+    "synthetic_cases": {
+      "path": "outputs/pra_counterrotating_multipoles/v5/synthetic/analysis/cases.csv",
+      "sha256": "af8b88acd93f6e7fa915ad38b74b7ec6bd8853e96baf9f204ac12719e8d9a491",
+      "verified_parent_manifests": [
+        "D"
+      ]
+    },
+    "synthetic_effects": {
+      "path": "outputs/pra_counterrotating_multipoles/v5/synthetic/analysis/paired_effects_qualified.csv",
+      "sha256": "8f0bc0db3099a77d938df5fae502ce4d9bfdbc22780eada41f30b7be6f60fc4e",
+      "verified_parent_manifests": [
+        "D"
+      ]
+    },
+    "synthetic_models": {
+      "path": "outputs/pra_counterrotating_multipoles/v5/synthetic/analysis/model_comparison_by_regime.csv",
+      "sha256": "e495f121d64c3216603dc39200d14a6e4eda2b6e013ccf0c7ac96ba30e610fb4",
+      "verified_parent_manifests": [
+        "D"
+      ]
+    },
+    "synthetic_phase": {
+      "path": "outputs/pra_counterrotating_multipoles/v5/synthetic/analysis/phase_results.csv",
+      "sha256": "8cf89a8a980f055a668a8670ad0097efa8ba04198bf58ac7b32269d814d76293",
+      "verified_parent_manifests": [
+        "D"
+      ]
+    },
+    "theory": {
+      "path": "scripts/pra_counterrotating_multipoles/theory/general_derivation.tex",
+      "sha256": "1905684be9d2894520406cd8a7349922e67a9112b9059bf37de5397174eaea99",
+      "verified_parent_manifests": [
+        "B"
+      ]
+    }
+  },
+  "parent_manifest_sha256": {
+    "A": "50909e911d3ee1c77e2120835306b8aa7ff8c3dca1220d342ff862864a0a0183",
+    "B": "e6c559723d004380c3ace92a841810489408813e1fdbd6d6bc14735f52d74a38",
+    "C": "4b62c5c19faac79527d164f5601fd10b927686f30dfe9e0626ce1d8214560fe6",
+    "D": "272fa75b4ca5796a2928e6d1c7b6d2ef00b3f0f9530121bb95c7bdcc9552e523",
+    "E": "536eeebe8f2e35d8889427879a1b971a032024d530b200ed193cee896aead979",
+    "F": "e099864973acf1f2428be09749a5887ac3b83e7f3cc35f308939ddf866592301",
+    "G": "d23a974365342fb071beecc408d7ccdf7625b268071269986e98afacb1569626"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "cohorts": {
+    "local_V5": {
+      "points": 1024,
+      "distinct_states": 1024
+    },
+    "V10_discovery": {
+      "points": 256,
+      "distinct_states": 256
+    },
+    "V10_holdout": {
+      "points": 512,
+      "distinct_states": 512
+    },
+    "V10_mixed": {
+      "points": 512,
+      "distinct_states": 512
+    }
+  },
+  "pairwise_exact_intersections": [
+    {
+      "first": "local_V5",
+      "second": "V10_discovery",
+      "exact_state_intersection": 0
+    },
+    {
+      "first": "local_V5",
+      "second": "V10_holdout",
+      "exact_state_intersection": 0
+    },
+    {
+      "first": "local_V5",
+      "second": "V10_mixed",
+      "exact_state_intersection": 0
+    },
+    {
+      "first": "V10_discovery",
+      "second": "V10_holdout",
+      "exact_state_intersection": 0
+    },
+    {
+      "first": "V10_discovery",
+      "second": "V10_mixed",
+      "exact_state_intersection": 0
+    },
+    {
+      "first": "V10_holdout",
+      "second": "V10_mixed",
+      "exact_state_intersection": 0
+    }
+  ],
+  "interpretation": "Exact numeric-state overlap only; zero intersection is not itself a statistical independence theorem. Shared starts across fields remain paired."
+}

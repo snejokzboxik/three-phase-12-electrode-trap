@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "passed": 68,
+  "command": "C:/Python314/python.exe -B -m pytest -q -p no:cacheprovider --tb=short tests/test_pra_v5_design.py tests/test_counterrotating_theory.py tests/test_counterrotating_launch.py tests/test_counterrotating_events.py tests/test_compiled_acceptance.py tests/test_long_time_confinement.py",
+  "scope": "frozen A/B design and theory; C force, launch, inverse, dense event and checkpoint tests",
+  "full_RF_free_flight_test_states": 32,
+  "hidden_crossing_test": "both accepted-step ends inside; first crossing recovered",
+  "benchmark_points_included_in_pilot": 176,
+  "new_independent_scrambles_in_pilot": 1,
+  "confirmatory_sampling_CI": "not reported for a single scramble"
+}

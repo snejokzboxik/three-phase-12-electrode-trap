@@ -1,0 +1,275 @@
+{
+  "DLate": {
+    "decimal_places": 3,
+    "field": "D:conditional_loss",
+    "formatted": "5.416",
+    "source": "late_loss",
+    "value": 5.416329830234439
+  },
+  "DLateCount": {
+    "decimal_places": -1,
+    "field": "D:late_losses",
+    "formatted": "67",
+    "source": "late_loss",
+    "value": 67.0
+  },
+  "DLateDenom": {
+    "decimal_places": -1,
+    "field": "D:denominator",
+    "formatted": "1237",
+    "source": "late_loss",
+    "value": 1237.0
+  },
+  "DLateHigh": {
+    "decimal_places": 3,
+    "field": "D:CI95_high",
+    "formatted": "6.664",
+    "source": "late_loss",
+    "value": 6.664487617771597
+  },
+  "DLateLow": {
+    "decimal_places": 3,
+    "field": "D:CI95_low",
+    "formatted": "4.168",
+    "source": "late_loss",
+    "value": 4.16817204269728
+  },
+  "DSurvival": {
+    "decimal_places": 2,
+    "field": "D:fraction at 100000",
+    "formatted": "57.13",
+    "source": "survival",
+    "value": 57.12890625
+  },
+  "HardwareRD": {
+    "decimal_places": 2,
+    "field": "R-D:delta_pp",
+    "formatted": "-0.88",
+    "source": "hardware_pairs",
+    "value": -0.87890625
+  },
+  "HardwareRDHigh": {
+    "decimal_places": 2,
+    "field": "R-D:CI95_high_pp",
+    "formatted": "2.76",
+    "source": "hardware_pairs",
+    "value": 2.758747947785568
+  },
+  "HardwareRDLow": {
+    "decimal_places": 2,
+    "field": "R-D:CI95_low_pp",
+    "formatted": "-4.52",
+    "source": "hardware_pairs",
+    "value": -4.516560447785568
+  },
+  "RFullNew": {
+    "decimal_places": 2,
+    "field": "R_full_minus_no8:delta_pp",
+    "formatted": "5.76",
+    "source": "ablation_effects",
+    "value": 5.76171875
+  },
+  "RFullNewHigh": {
+    "decimal_places": 2,
+    "field": "R_full_minus_no8:CI95_high_pp",
+    "formatted": "6.73",
+    "source": "ablation_effects",
+    "value": 6.7323800614987235
+  },
+  "RFullNewLow": {
+    "decimal_places": 2,
+    "field": "R_full_minus_no8:CI95_low_pp",
+    "formatted": "4.79",
+    "source": "ablation_effects",
+    "value": 4.7910574385012765
+  },
+  "RLate": {
+    "decimal_places": 3,
+    "field": "R:conditional_loss",
+    "formatted": "0.507",
+    "source": "late_loss",
+    "value": 0.5070422535211268
+  },
+  "RLateCount": {
+    "decimal_places": -1,
+    "field": "R:late_losses",
+    "formatted": "9",
+    "source": "late_loss",
+    "value": 9.0
+  },
+  "RLateDenom": {
+    "decimal_places": -1,
+    "field": "R:denominator",
+    "formatted": "1775",
+    "source": "late_loss",
+    "value": 1775.0
+  },
+  "RLateHigh": {
+    "decimal_places": 3,
+    "field": "R:CI95_high",
+    "formatted": "0.877",
+    "source": "late_loss",
+    "value": 0.877042929541133
+  },
+  "RLateLow": {
+    "decimal_places": 3,
+    "field": "R:CI95_low",
+    "formatted": "0.137",
+    "source": "late_loss",
+    "value": 0.13704157750112034
+  },
+  "RNew": {
+    "decimal_places": 2,
+    "field": "R_two_minus_n4:delta_pp",
+    "formatted": "5.44",
+    "source": "ablation_effects",
+    "value": 5.436197916666667
+  },
+  "RNewHigh": {
+    "decimal_places": 2,
+    "field": "R_two_minus_n4:CI95_high_pp",
+    "formatted": "6.31",
+    "source": "ablation_effects",
+    "value": 6.311823298793222
+  },
+  "RNewLow": {
+    "decimal_places": 2,
+    "field": "R_two_minus_n4:CI95_low_pp",
+    "formatted": "4.56",
+    "source": "ablation_effects",
+    "value": 4.560572534540112
+  },
+  "RResidual": {
+    "decimal_places": 2,
+    "field": "R_full_minus_two:delta_pp",
+    "formatted": "-0.46",
+    "source": "ablation_effects",
+    "value": -0.4557291666666667
+  },
+  "RResidualHigh": {
+    "decimal_places": 2,
+    "field": "R_full_minus_two:CI95_high_pp",
+    "formatted": "-0.09",
+    "source": "ablation_effects",
+    "value": -0.09168109877799924
+  },
+  "RResidualLow": {
+    "decimal_places": 2,
+    "field": "R_full_minus_two:CI95_low_pp",
+    "formatted": "-0.82",
+    "source": "ablation_effects",
+    "value": -0.8197772345553341
+  },
+  "RSurvival": {
+    "decimal_places": 2,
+    "field": "R:fraction at 100000",
+    "formatted": "86.23",
+    "source": "survival",
+    "value": 86.23046875
+  },
+  "SFullNew": {
+    "decimal_places": 2,
+    "field": "S_full_minus_no8:delta_pp",
+    "formatted": "-45.35",
+    "source": "ablation_effects",
+    "value": -45.345052083333336
+  },
+  "SFullNewHigh": {
+    "decimal_places": 2,
+    "field": "S_full_minus_no8:CI95_high_pp",
+    "formatted": "-44.06",
+    "source": "ablation_effects",
+    "value": -44.059943448284955
+  },
+  "SFullNewLow": {
+    "decimal_places": 2,
+    "field": "S_full_minus_no8:CI95_low_pp",
+    "formatted": "-46.63",
+    "source": "ablation_effects",
+    "value": -46.63016071838172
+  },
+  "SLate": {
+    "decimal_places": 3,
+    "field": "S:conditional_loss",
+    "formatted": "8.994",
+    "source": "late_loss",
+    "value": 8.993576017130621
+  },
+  "SLateCount": {
+    "decimal_places": -1,
+    "field": "S:late_losses",
+    "formatted": "42",
+    "source": "late_loss",
+    "value": 42.0
+  },
+  "SLateDenom": {
+    "decimal_places": -1,
+    "field": "S:denominator",
+    "formatted": "467",
+    "source": "late_loss",
+    "value": 467.0
+  },
+  "SLateHigh": {
+    "decimal_places": 3,
+    "field": "S:CI95_high",
+    "formatted": "11.717",
+    "source": "late_loss",
+    "value": 11.717153456559906
+  },
+  "SLateLow": {
+    "decimal_places": 3,
+    "field": "S:CI95_low",
+    "formatted": "6.270",
+    "source": "late_loss",
+    "value": 6.269998577701336
+  },
+  "SNew": {
+    "decimal_places": 2,
+    "field": "S_two_minus_n4:delta_pp",
+    "formatted": "-49.61",
+    "source": "ablation_effects",
+    "value": -49.609375
+  },
+  "SNewHigh": {
+    "decimal_places": 2,
+    "field": "S_two_minus_n4:CI95_high_pp",
+    "formatted": "-48.26",
+    "source": "ablation_effects",
+    "value": -48.25823925538179
+  },
+  "SNewLow": {
+    "decimal_places": 2,
+    "field": "S_two_minus_n4:CI95_low_pp",
+    "formatted": "-50.96",
+    "source": "ablation_effects",
+    "value": -50.96051074461821
+  },
+  "SResidual": {
+    "decimal_places": 2,
+    "field": "S_full_minus_two:delta_pp",
+    "formatted": "0.03",
+    "source": "ablation_effects",
+    "value": 0.032552083333333336
+  },
+  "SResidualHigh": {
+    "decimal_places": 2,
+    "field": "S_full_minus_two:CI95_high_pp",
+    "formatted": "0.50",
+    "source": "ablation_effects",
+    "value": 0.49938126993496224
+  },
+  "SResidualLow": {
+    "decimal_places": 2,
+    "field": "S_full_minus_two:CI95_low_pp",
+    "formatted": "-0.43",
+    "source": "ablation_effects",
+    "value": -0.4342771032682956
+  },
+  "SSurvival": {
+    "decimal_places": 2,
+    "field": "S:fraction at 100000",
+    "formatted": "20.75",
+    "source": "survival",
+    "value": 20.751953125
+  }
+}

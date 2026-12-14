@@ -1,0 +1,63 @@
+{
+  "status": "PASS_WITH_RETROSPECTIVE_LIMITS",
+  "case_records": 408,
+  "parameter_conditions": 102,
+  "outcomes": 104448,
+  "bare_margin_label_mismatches": 0,
+  "excluded_fixed_lab": 5120,
+  "chi_star": 0.244,
+  "refitting": false,
+  "new_RF": 0,
+  "main_grid_outcomes": 90112,
+  "metrics": [
+    {
+      "regime": "all",
+      "cases": 102,
+      "points": 104448,
+      "interpretation": "Equal case weight; related conditions/shared starts; descriptive, not a population CI",
+      "MAE_bare_pp": 3.9110370710784315,
+      "max_bare_pp": 45.3125,
+      "MAE_micro_pp": 1.3279335171568627,
+      "max_micro_pp": 36.42578125,
+      "MAE_frozen_chi_pp": 0.5849800857843137,
+      "max_frozen_chi_pp": 7.03125
+    },
+    {
+      "regime": "main_g0p5_g1",
+      "cases": 88,
+      "points": 90112,
+      "interpretation": "Equal case weight; related conditions/shared starts; descriptive, not a population CI",
+      "MAE_bare_pp": 2.096280184659091,
+      "max_bare_pp": 8.203125,
+      "MAE_micro_pp": 0.3628817471590909,
+      "max_micro_pp": 5.46875,
+      "MAE_frozen_chi_pp": 0.3517844460227273,
+      "max_frozen_chi_pp": 4.4921875
+    },
+    {
+      "regime": "phase_control",
+      "cases": 6,
+      "points": 6144,
+      "interpretation": "Equal case weight; related conditions/shared starts; descriptive, not a population CI",
+      "MAE_bare_pp": 5.094401041666667,
+      "max_bare_pp": 6.34765625,
+      "MAE_micro_pp": 0.7486979166666666,
+      "max_micro_pp": 1.66015625,
+      "MAE_frozen_chi_pp": 0.7486979166666666,
+      "max_frozen_chi_pp": 1.66015625
+    },
+    {
+      "regime": "strong_g2.0",
+      "cases": 8,
+      "points": 8192,
+      "interpretation": "Equal case weight; related conditions/shared starts; descriptive, not a population CI",
+      "MAE_bare_pp": 22.98583984375,
+      "max_bare_pp": 45.3125,
+      "MAE_micro_pp": 12.3779296875,
+      "max_micro_pp": 36.42578125,
+      "MAE_frozen_chi_pp": 3.02734375,
+      "max_frozen_chi_pp": 7.03125
+    }
+  ],
+  "qualification": "Central spectral surrogate transferred unchanged to previously frozen V5. This is retrospective model evaluation, not reclassification of RF fates, proof of RF stability or independent parameter-cell sampling."
+}

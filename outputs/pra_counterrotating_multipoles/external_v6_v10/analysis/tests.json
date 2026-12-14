@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "tests_passed": 33,
+  "new_analytic_and_import_tests": 13,
+  "pytest_seconds": 0.85,
+  "command": "C:/Python314/python.exe -X utf8 -B -m pytest -q tests/test_external_spectral.py tests/test_counterrotating_launch.py tests/test_counterrotating_events.py",
+  "scope": "Independent pure-multipole adapter equivalence, angular-momentum criterion, exact quadrupole effective aperture, two-family envelopes, refusal of noncentral radial reduction, import path safety, prior launch/event tests"
+}

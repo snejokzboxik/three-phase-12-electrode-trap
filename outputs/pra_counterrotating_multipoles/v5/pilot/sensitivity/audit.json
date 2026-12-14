@@ -1,0 +1,48 @@
+{
+  "additional_independent_tight_SciPy": 2,
+  "additional_tight_profile_outcomes": 10,
+  "all_diagnostic_statuses_match": true,
+  "elapsed_seconds": 35.14209230000051,
+  "expanded_panels": [
+    {
+      "case_id": "28724f6beba7ea00362508b89e748030e9b6679fe234121ede891b4ffb1f417b",
+      "mode": {
+        "beta": 0.65892,
+        "eta": 1.0,
+        "g": 0.020672421867225108,
+        "n": 12,
+        "p": 6,
+        "phase_rad": 0.0
+      },
+      "net_difference_pp": 0.0,
+      "numerical_errors": 0,
+      "points": 256,
+      "retained_cap16": 240,
+      "retained_cap64": 240,
+      "status_disagreements": 0
+    },
+    {
+      "case_id": "f413b33dd40bff34f03765173c96e774e66d4b3c331a603ce0f4fa6b3fd02c28",
+      "mode": {
+        "beta": 1.0,
+        "eta": 1.0,
+        "g": 0.020672421867225108,
+        "n": 12,
+        "p": 6,
+        "phase_rad": 0.0
+      },
+      "net_difference_pp": 0.78125,
+      "numerical_errors": 0,
+      "points": 256,
+      "retained_cap16": 230,
+      "retained_cap64": 232,
+      "status_disagreements": 4
+    }
+  ],
+  "flagged_diagnostic_IDs": 2,
+  "full_panel_cap64_outcomes": 512,
+  "max_full_panel_net_difference_pp": 0.78125,
+  "scope": "outcome-enriched numerical sensitivity on the same starts; no new independent scramble and no chaos claim",
+  "status": "PASS_RETENTION_WITH_TRAJECTORY_LIMITS",
+  "trajectory_claim": "cap16 individual phase-space endpoints are not generally converged; numerical retention checked separately"
+}

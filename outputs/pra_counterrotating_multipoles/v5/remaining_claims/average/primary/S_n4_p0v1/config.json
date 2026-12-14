@@ -1,0 +1,41 @@
+{
+  "atol": 2e-13,
+  "build": {
+    "command": [
+      "C:/msys64/ucrt64/bin/g++.exe",
+      "-std=c++17",
+      "-O3",
+      "-ffp-contract=off",
+      "-shared",
+      "-static",
+      "-static-libgcc",
+      "-static-libstdc++",
+      "-I",
+      "outputs\\article_control_study\\v6\\build",
+      "src\\three_phase_trap\\native\\remaining_average.cpp",
+      "-o",
+      "outputs\\pra_counterrotating_multipoles\\v5\\remaining_claims\\average\\build\\remaining_average.dll"
+    ],
+    "dll_sha256": "877f6e0adceda2a31cfe92d23fc2b696d7e7ffd549ac2ea1ea99e1d7cf866c14",
+    "header_sha256": "99481737a6a201e4cb748f914271874cff9e4608186d741d8e90b28a2f4850d8",
+    "source_sha256": "0d583bbcbc65f6222a9ad820e837b81382d0fd3376e05f3704f80fb345a5288e"
+  },
+  "coupling": 0.013501331232252285,
+  "domain": "strict |X|<=1; earlier centre exit makes reconstructed fate unknown",
+  "field_sha256": "5682aed52272ce0e2860676bb2477ae0d4df5fc7b20f3b79ce9a9927be35aadb",
+  "g_ref": 0.020672421867225108,
+  "horizon_RF": 1000.0,
+  "launches_sha256": "1454246e051f83873da535492ba0064e474c861d23b362f0da483430ed8645cc",
+  "max_slow_step": 0.25,
+  "model": "X_ss=-(kappa/g_ref)^2/2*(Hc grad C + Hs grad S); no symmetry projection",
+  "phase_rad": 0.0,
+  "rtol": 2e-11,
+  "scheme": "S",
+  "sources": {
+    "scripts/pra_counterrotating_multipoles/derive_remaining_average.py": "0c8062be318dba7db348658cf2a7d64a3374e6200945c6fe52c81e17cfc723b8",
+    "scripts/pra_counterrotating_multipoles/run_remaining_average.py": "77c04fe815ad5b9c28380242bb89a6478871f9111991ec5c568412d04f69bcc5",
+    "src/three_phase_trap/counterrotating.py": "b4ba0f44678c1317fa027f1f7a55a595afd276e51d250ce8e708e1fe55e011b9",
+    "src/three_phase_trap/native/remaining_average.cpp": "0d583bbcbc65f6222a9ad820e837b81382d0fd3376e05f3704f80fb345a5288e"
+  },
+  "variant": "n4"
+}

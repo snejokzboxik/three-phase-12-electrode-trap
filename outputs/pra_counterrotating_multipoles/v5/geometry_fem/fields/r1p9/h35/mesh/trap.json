@@ -1,0 +1,65 @@
+{
+  "geometry": {
+    "electrode_count": 12,
+    "electrode_orbit_radius": 0.01,
+    "electrode_radius": 0.0019,
+    "outer_domain_radius": 0.025
+  },
+  "mesh_settings": {
+    "resolution": 3.5e-05,
+    "boundary_points_per_electrode": 18,
+    "outer_boundary_points": 180,
+    "interior_seed": 12345,
+    "backend": "gmsh",
+    "mesh_file": "outputs/pra_counterrotating_multipoles/v5/geometry_fem/fields/r1p9/h35/mesh/trap.msh",
+    "fine_radius": 0.008,
+    "transition_radius": 0.014,
+    "outer_resolution": 0.000175
+  },
+  "gmsh_version": "4.15.2",
+  "meshio_version": "5.3.5",
+  "msh_sha256": "917bbda2ad1040b417a4d13f8d0549aa21a5841ba3705977d2eef8800db54197",
+  "sector_geo_sha256": "d05278c8d6138887e34a228312c46244a99eb3d20863d58b6afa517961e60bfb",
+  "generator_sha256": "4e2f106bfba2558fba01a0b564c7f6f55409d661180cd1a06d32db71ae3e675d",
+  "diagnostics": {
+    "vertices": 318505,
+    "triangles": 632004,
+    "p2_dofs": 1269025,
+    "euler_characteristic": -11,
+    "area_m2": 0.001827393232029771,
+    "relative_area_error": 4.5872293603643755e-06,
+    "min_triangle_quality": 0.7475549038187016,
+    "edge_length_all_m": {
+      "min": 1.81046838507161e-05,
+      "median": 3.50000000000972e-05,
+      "max": 0.00023621176894075873
+    },
+    "edge_length_working_region_m": {
+      "min": 1.81046838507161e-05,
+      "median": 3.4999999999997876e-05,
+      "p95": 3.529503323498173e-05,
+      "max": 4.746851311036554e-05
+    },
+    "rotation_30deg_max_vertex_error_m": 8.832201137984282e-15,
+    "rotation_30deg_triangle_match": true,
+    "electrode_boundary_nodes": {
+      "0": 344,
+      "1": 344,
+      "2": 344,
+      "3": 344,
+      "4": 344,
+      "5": 344,
+      "6": 344,
+      "7": 344,
+      "8": 344,
+      "9": 344,
+      "10": 344,
+      "11": 344
+    },
+    "outer_boundary_nodes": 900
+  },
+  "geometry_order": 1,
+  "solution_order": 2,
+  "laplace_solved": false,
+  "units": "metres"
+}

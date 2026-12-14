@@ -1,0 +1,41 @@
+{
+  "status": "PASS_WITH_NUMERICAL_LIMITS",
+  "RF_rows": {
+    "rf64": 27136,
+    "rf128": 27136,
+    "holdout128": 54272,
+    "holdout_dop32": 7680,
+    "mixed_external/rf64": 12288,
+    "mixed_external/rf128": 12288
+  },
+  "RF_total": 140800,
+  "slow_rows": {
+    "slow16": 6656,
+    "slow32": 6656,
+    "holdout_slow32": 13312,
+    "mixed_external/slow16": 12288,
+    "mixed_external/slow32": 12288
+  },
+  "slow_total": 51200,
+  "comparisons": [
+    {
+      "comparison": "discovery RF64 vs RF128",
+      "cases": 106,
+      "max_abs_retention_shift_pp": 3.515625,
+      "max_status_disagreement_pct": 6.640625
+    },
+    {
+      "comparison": "mixed RF64 vs RF128",
+      "cases": 24,
+      "max_abs_retention_shift_pp": 1.7578125,
+      "max_status_disagreement_pct": 7.03125
+    },
+    {
+      "comparison": "selected DOP32 vs RF128",
+      "cases": 15,
+      "max_abs_retention_shift_pp": 1.5625,
+      "max_status_disagreement_pct": 3.90625
+    }
+  ],
+  "qualification": "Temporal controls share external field/launch and Hermite event implementation. They are not independent population replications."
+}

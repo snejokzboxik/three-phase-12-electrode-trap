@@ -1,0 +1,39 @@
+{
+  "diagnostics": {
+    "RF_encoding": "Phi/U0=Im(H*exp(i*chi)), H(R30 x)=rho H(x), rho=exp(-2pi i/3)",
+    "all_FE_content_retained": true,
+    "central_DOF": 0,
+    "degree": 4,
+    "free_dofs": 420497,
+    "harmonic_fit_used": false,
+    "matched_seam_dofs": 1445,
+    "max_seam_DOF_mismatch_m": 8.832201137984282e-15,
+    "nodal_polynomial_error_V": 6.66169953867201e-16,
+    "reduced_dofs": 422174,
+    "scaled_discrete_residual_max": 7.432094594507167e-16,
+    "sector_dofs": 423618,
+    "sector_triangles": 52667
+  },
+  "full_mesh_sha256": "917bbda2ad1040b417a4d13f8d0549aa21a5841ba3705977d2eef8800db54197",
+  "sector_mesh_sha256": "90345cc01b5be35e59ff8cf61d9d03a58795f9b06299c4e97576193e0b1849f8",
+  "sector_sha256": "5ae259c24f777c115eef56ba911ad2a73f3106b2db053a1a330a0d9d3e54ba4e",
+  "signature": {
+    "character": [
+      -0.5,
+      -0.8660254037844386
+    ],
+    "degree": 4,
+    "geometry_order": 1,
+    "mesh_um": 35,
+    "normalization": "unit electrode H; Phi/U=Im(H exp(i*tau))",
+    "reference_radius_m": 0.008,
+    "rod_radius_mm": 1.9,
+    "sources": {
+      "scripts/pra_counterrotating_multipoles/build_geometry_fem.py": "ce78fc934783bd8277618a256b7b252eacaadfa494bcfa7760d77548182b1fff",
+      "src/three_phase_trap/direct_fem.py": "b496b836050f617753c6f26df069828d9d081d276d7e96da7c7c33eeaf5577de",
+      "src/three_phase_trap/gmsh_mesh.py": "4e2f106bfba2558fba01a0b564c7f6f55409d661180cd1a06d32db71ae3e675d",
+      "src/three_phase_trap/rf_reconstruction.py": "b4e2b60803e78af6734f6c6d19b0d04c99e6f793897d2ddb5d99be8524ca39b8"
+    }
+  },
+  "wall_seconds": 47.69234569999935
+}

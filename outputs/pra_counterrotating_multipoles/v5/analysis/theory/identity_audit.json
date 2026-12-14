@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "symbolic": {
+    "gradient_norm": "0",
+    "cartesian_margin": "0",
+    "effective_potential_second_derivative": "0",
+    "convexity_assumptions": "r>0,m,E,R>0;b>a>=1;beta>=0"
+  },
+  "polynomial_RF_average_checks": {
+    "random_complex_polynomial_0": {
+      "relative_Linf_energy_error": 4.2042927839337644e-16,
+      "relative_Linf_potential_error": 2.340644539792077e-16
+    },
+    "random_complex_polynomial_1": {
+      "relative_Linf_energy_error": 5.760184853367356e-16,
+      "relative_Linf_potential_error": 3.660391539713814e-16
+    },
+    "random_complex_polynomial_2": {
+      "relative_Linf_energy_error": 5.8626275454151e-16,
+      "relative_Linf_potential_error": 3.1410853189774563e-16
+    },
+    "random_complex_polynomial_3": {
+      "relative_Linf_energy_error": 3.559033561915626e-16,
+      "relative_Linf_potential_error": 2.8579715546158534e-16
+    },
+    "random_complex_polynomial_4": {
+      "relative_Linf_energy_error": 4.736944016273875e-16,
+      "relative_Linf_potential_error": 2.263218189440648e-16
+    },
+    "random_complex_polynomial_5": {
+      "relative_Linf_energy_error": 3.781290513360032e-16,
+      "relative_Linf_potential_error": 4.469161228771584e-16
+    },
+    "random_complex_polynomial_6": {
+      "relative_Linf_energy_error": 5.622684441279692e-16,
+      "relative_Linf_potential_error": 3.8417898090068144e-16
+    },
+    "random_complex_polynomial_7": {
+      "relative_Linf_energy_error": 4.727048230853287e-16,
+      "relative_Linf_potential_error": 2.263229442358382e-16
+    },
+    "random_complex_polynomial_8": {
+      "relative_Linf_energy_error": 3.07565828858998e-16,
+      "relative_Linf_potential_error": 3.668433651969527e-16
+    },
+    "random_complex_polynomial_9": {
+      "relative_Linf_energy_error": 7.295835873186127e-16,
+      "relative_Linf_potential_error": 3.1977828416660973e-16
+    },
+    "random_complex_polynomial_10": {
+      "relative_Linf_energy_error": 4.716319666492644e-16,
+      "relative_Linf_potential_error": 3.6690736772545527e-16
+    },
+    "random_complex_polynomial_11": {
+      "relative_Linf_energy_error": 7.058769891154508e-16,
+      "relative_Linf_potential_error": 3.1312800884117347e-16
+    },
+    "FEM_h50_R_N48": {
+      "relative_Linf_energy_error": 5.26461944841559e-16,
+      "relative_Linf_potential_error": 3.163591211680715e-16
+    },
+    "FEM_h50_S_N48": {
+      "relative_Linf_energy_error": 4.773326956428938e-16,
+      "relative_Linf_potential_error": 3.1649398503142473e-16
+    },
+    "FEM_h35_R_N48": {
+      "relative_Linf_energy_error": 7.896283339753901e-16,
+      "relative_Linf_potential_error": 6.326906033313988e-16
+    },
+    "FEM_h35_S_N48": {
+      "relative_Linf_energy_error": 4.091060242358733e-16,
+      "relative_Linf_potential_error": 3.164801421378836e-16
+    }
+  },
+  "random_positions_per_check": 384,
+  "RF_phase_samples": 128,
+  "pure_pair_phase_max_error": 3.3234180441844687e-15,
+  "standing_barrier_checks": 3606,
+  "standing_barrier_dense_radius_points": 8193,
+  "standing_barrier_max_absolute_dense_gap": 6.311265776659525e-08,
+  "occupied_family_counterexample": {
+    "z": 0.5,
+    "G": "z^3/3",
+    "delta_G": "-z^4/8",
+    "delta_derivative_norm_squared": -0.02734375
+  },
+  "exact_harmonic_orbit_checks": 1024,
+  "exact_harmonic_classification_disagreements": 0,
+  "scope": "leading-averaged identities and exact harmonic check; no full RF integrations"
+}

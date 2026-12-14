@@ -1,0 +1,18 @@
+{
+  "status": "PASS_V19_DATA_AND_RADIAL_MODEL",
+  "case_start_pairs": 96768,
+  "cases": 260,
+  "reference_RF_rows_checked": 96768,
+  "noncentral_predictions_checked_against_raw": true,
+  "independently_recomputed_radial_labels": 62720,
+  "radial_model_disagreements": 0,
+  "frozen_theta": 0.27,
+  "frozen_lambda": 0.5,
+  "calibration": "80 historical central fields; holdout has new starts, not new fields",
+  "limitations": [
+    "Noncentral model outputs audited from raw slow trajectories, not all reintegrated",
+    "V19 static metrics are ablations, dynamic metrics are the final comparison",
+    "Source RF128/256 are numerical comparisons, not exact oracles",
+    "V16 results absent; no new FEM solve; no claim of uniform individual accuracy"
+  ]
+}

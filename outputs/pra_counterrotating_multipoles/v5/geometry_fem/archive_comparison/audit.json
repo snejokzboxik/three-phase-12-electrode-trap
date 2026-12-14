@@ -1,0 +1,35 @@
+{
+  "all_archival_MFS_radii_mm": [
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0,
+    1.1,
+    1.2,
+    1.3,
+    1.4,
+    1.5,
+    1.6,
+    1.7,
+    1.8,
+    1.9,
+    0.3,
+    0.4,
+    0.5
+  ],
+  "input_sha256": {
+    "fields.npy": "c94b62f2efb187c146ae48a1f79f7f0383cf602d939244e8ff9d91d9e33b426e",
+    "geometry_summary.csv": "ced74ff1d70d022b3fe7ea894efa568f12fc808240326b35625736f93f99a870",
+    "radii.npy": "a0795c2e1d74b8619df669972a71ee527dff32dc33539125cf11980cfec5f701"
+  },
+  "sampled_radii_mm": [
+    0.3,
+    0.6,
+    1.5,
+    1.9
+  ],
+  "scope": "independent MFS field comparison at four FEM-validated radii; other thirteen remain MFS only",
+  "source_sha256": "7062eb42ac45ad1bfaa9e91727b74784aefbf834ffc23d4bf520f598a11a74b0",
+  "status": "PASS"
+}

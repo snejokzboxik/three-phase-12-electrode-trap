@@ -1,0 +1,218 @@
+{
+  "schema": 1,
+  "files": {
+    "outputs/pra_counterrotating_multipoles/external_v13_v19/IMPORT_MANIFEST.json": {
+      "sha256": "b6f1698676aedfac1f849aee882749e2184dfc4ad27a421b1df6a94cf2abbd0c",
+      "bytes": 2547147
+    },
+    "outputs/pra_counterrotating_multipoles/external_v13_v19/README_RU.md": {
+      "sha256": "f54d34addad35227eeffd16937542a807c6903be13f283ed655d5f5d176561e9",
+      "bytes": 2266
+    },
+    "README.md": {
+      "sha256": "644c812a86c3ef5eb1b2e227b49270d204459361905618ad1bd706f2af92010c",
+      "bytes": 23771
+    },
+    "SUMMARY_ARTICLE_RU.md": {
+      "sha256": "6583c0af485bc8dbf7314a7215942ae806ae378334116b8f83c80ecdfb0dd0ef",
+      "bytes": 34237
+    },
+    "REPORT_V5_PRA_RU.md": {
+      "sha256": "4f9035d38f60481b04f852ff3ca2b29de3316ea3c895e9c21e3f9a1b3e62e38a",
+      "bytes": 95523
+    },
+    "outputs/pra_counterrotating_multipoles/README_RU.md": {
+      "sha256": "d9cfeaa6ce054244c4d571096d88298dfbe50e70bb4769a895b650eeba75eb53",
+      "bytes": 1675
+    },
+    "docs/PRA_NEW_DATA_MERGE2_REPORT_RU.md": {
+      "sha256": "dabeb19163536d475f83bd0431cae46b53a7b2a1c368c9062fcf9b026a434516",
+      "bytes": 24290
+    },
+    "src/three_phase_trap/refined_averaging.py": {
+      "sha256": "f49646329e1be8c13eff40c51f16db2775242567e270add1730307b20613cf73",
+      "bytes": 6366
+    },
+    "src/three_phase_trap/external_spectral.py": {
+      "sha256": "21590bac5502c2681ed3a5dadfff82e2ad624373c9650fd38341399badd10ca5",
+      "bytes": 3552
+    },
+    "src/three_phase_trap/counterrotating.py": {
+      "sha256": "b4ba0f44678c1317fa027f1f7a55a595afd276e51d250ce8e708e1fe55e011b9",
+      "bytes": 6772
+    },
+    "src/three_phase_trap/compiled_acceptance.py": {
+      "sha256": "aa549659efe31fb2e01fff112533dd9ca85d3a7c7f815eead5a994faf495c158",
+      "bytes": 2551
+    },
+    "src/three_phase_trap/dimensionless_dynamics_v12.py": {
+      "sha256": "4522f7226b5331fb5dca6b2ba07a20d5b877fa9a7ec4dc7fba876147a780dbb3",
+      "bytes": 13802
+    },
+    "scripts/merge_external_research2.py": {
+      "sha256": "61c904a1260a052b774783232a9fe92ad32005f5bf000893728b435af1fe28e1",
+      "bytes": 30904
+    },
+    "scripts/plot_external_research2.py": {
+      "sha256": "1b8c04e1220813ce63c7fcf1e735624fffdf40bc674310e9a611b44efeef56fd",
+      "bytes": 3219
+    },
+    "scripts/finalize_research2_merge.py": {
+      "sha256": "124fa2c5155cde1ea093cc24846556f183811fbe5b3eefcee370a2ba1684776a",
+      "bytes": 2922
+    },
+    "tests/test_refined_averaging.py": {
+      "sha256": "0a924508c28ac0447bb039d95b40bca998e21ba0d5c19e5ae0a5c5b9e9eef8b4",
+      "bytes": 3893
+    },
+    "tests/test_research2_import.py": {
+      "sha256": "fc6933cb981c9411e6be1e2de6b1a3b4d0cbf1ec80260282c73fda171c69d5be",
+      "bytes": 1274
+    },
+    "tests/test_external_spectral.py": {
+      "sha256": "dd652b1f69effff361992dce710d20dfed1180cafc999f65daf7a897f951b759",
+      "bytes": 2752
+    },
+    "tests/test_counterrotating_launch.py": {
+      "sha256": "aaee50196f7d06be39e985bcf73eea315e52a84c99ad1b30eb85020136de38d3",
+      "bytes": 3866
+    },
+    "tests/test_counterrotating_events.py": {
+      "sha256": "e72fa4d49187c8074ba3f1247cba58f90d0849032fe9db90c2c6510117aa3fd4",
+      "bytes": 4480
+    },
+    "tests/test_counterrotating_theory.py": {
+      "sha256": "0f999c32f68cb8c7400aa72c08b76e211410a643359d92e14eafc358da4615f1",
+      "bytes": 4424
+    },
+    "tests/test_counterrotating_synthetic.py": {
+      "sha256": "8566fd0fb9de122fa22e90c534ea33f37a36c34fb0c046672e89adfd46534d13",
+      "bytes": 3705
+    },
+    "article/pra_counterrotating_multipoles/refinement_results.tex": {
+      "sha256": "2da869e930fc6868fe8f28efa188b3f0b195a9a7b0339bd7516b240621064090",
+      "bytes": 4451
+    },
+    "article/pra_counterrotating_multipoles/README.md": {
+      "sha256": "7704f26c8d8b21e85ae396a04940e91a57450dc9ae326d33dbea56804cea6111",
+      "bytes": 3859
+    },
+    "outputs/pra_counterrotating_multipoles/v5/synthetic/MANIFEST_SHA256_stage_D.json": {
+      "sha256": "272fa75b4ca5796a2928e6d1c7b6d2ef00b3f0f9530121bb95c7bdcc9552e523",
+      "bytes": 90673871
+    },
+    "outputs/pra_counterrotating_multipoles/v5/synthetic/analysis/individual_outcomes.csv": {
+      "sha256": "0ae66bed55b84cb8a8e916a4af92bb155d1ddc139af59712474b61e1b63bab8f",
+      "bytes": 69460630
+    },
+    "outputs/pra_counterrotating_multipoles/external_v6_v10/analysis/V5_transfer_replicates.csv": {
+      "sha256": "587f23d7beea8d0f87a6b59ff6b733aa1fa9a2b2039d583769dee591ea98869d",
+      "bytes": 82214
+    },
+    "outputs/pra_counterrotating_multipoles/external_v13_v19/analysis/case_registry.csv": {
+      "sha256": "30666062ccc453153935319199e97f98475619a8b677926cd45944931f2adfd6",
+      "bytes": 74272
+    },
+    "outputs/pra_counterrotating_multipoles/external_v13_v19/analysis/data_audit.json": {
+      "sha256": "ad69843734d56f3d4b0c637be0867c34a1a4ced989fa2c3c50684a00d047e83a",
+      "bytes": 775
+    },
+    "outputs/pra_counterrotating_multipoles/external_v13_v19/analysis/independent_radial_checks.csv": {
+      "sha256": "cbb2f37e194a76bba6c003f362b41c13061ee347552b76a69b384cda9d651ccf",
+      "bytes": 3177
+    },
+    "outputs/pra_counterrotating_multipoles/external_v13_v19/analysis/independent_RF_audit.json": {
+      "sha256": "cf99acb92be7c102e10608c41629f1a4cfdbc804c7e8392f929fa3f5da03b65b",
+      "bytes": 370
+    },
+    "outputs/pra_counterrotating_multipoles/external_v13_v19/analysis/independent_RF_design.json": {
+      "sha256": "d132aff84c01aef3b55adddf2642dd6682d041f938fb7b18e7af7b5a858a49e9",
+      "bytes": 4086
+    },
+    "outputs/pra_counterrotating_multipoles/external_v13_v19/analysis/independent_RF_outcomes.csv": {
+      "sha256": "6e0fd120bf6bd8e0a2bbebf3067e36d4e4213e196aaed9acdecbe5151c256ddc",
+      "bytes": 3999
+    },
+    "outputs/pra_counterrotating_multipoles/external_v13_v19/analysis/independent_RF_refinement_audit.json": {
+      "sha256": "1e37d45226ab3cd054693a4956755d037942f8e41fa92721d359d22b9ae22782",
+      "bytes": 370
+    },
+    "outputs/pra_counterrotating_multipoles/external_v13_v19/analysis/independent_RF_refinement_design.json": {
+      "sha256": "1eeb4a213b0f37255eba5feb7ccd22f56e4e0796c1736c86d401ac4f1abd1bd6",
+      "bytes": 1320
+    },
+    "outputs/pra_counterrotating_multipoles/external_v13_v19/analysis/independent_RF_refinement_outcomes.csv": {
+      "sha256": "dfcb09b8302e711e0d73799ad6fe5b37140f6c05855eeb84c886e157bb364a20",
+      "bytes": 1047
+    },
+    "outputs/pra_counterrotating_multipoles/external_v13_v19/analysis/integrity.json": {
+      "sha256": "43e63cf7b4ea0b9900749f381ddcaa6fba17f6a063ed0c0749e80d9448449792",
+      "bytes": 244
+    },
+    "outputs/pra_counterrotating_multipoles/external_v13_v19/analysis/model_comparison.pdf": {
+      "sha256": "f2bd8201988d64757dbfd20d1ef0fc29231e9cad5fdc278426f2799f5be48c80",
+      "bytes": 20780
+    },
+    "outputs/pra_counterrotating_multipoles/external_v13_v19/analysis/model_comparison.png": {
+      "sha256": "0689720abdc6191106d8fbc21504059a332c4dd3319f4cb59a937642f970939b",
+      "bytes": 114653
+    },
+    "outputs/pra_counterrotating_multipoles/external_v13_v19/analysis/model_comparison.svg": {
+      "sha256": "cb41617b285b7cd50fcda58e0fef1690b63fb161d30102e69cd8c744be8119ef",
+      "bytes": 98059
+    },
+    "outputs/pra_counterrotating_multipoles/external_v13_v19/analysis/numerical_controls.csv": {
+      "sha256": "2dbe1997a968d8aae78b915ef4adc4f77456deafabd6e31bd3e573b9e0b98096",
+      "bytes": 8887
+    },
+    "outputs/pra_counterrotating_multipoles/external_v13_v19/analysis/V17_late_losses_same_64.csv": {
+      "sha256": "89785f58e2a46f7bb3facf99fb5b6eee945ccfcbe1a13228cc90d7d4ebc60ee6",
+      "bytes": 217
+    },
+    "outputs/pra_counterrotating_multipoles/external_v13_v19/analysis/V17_survival_recomputed.csv": {
+      "sha256": "8767cf7cbba3faa95974a8c19ef9dfc917d9ff7f685975b74adc5d6d45c174be",
+      "bytes": 7232
+    },
+    "outputs/pra_counterrotating_multipoles/external_v13_v19/analysis/V18_audit.json": {
+      "sha256": "b9f06b7394a53cdf8ed53bba98e4fd473ad84ae3be4a21bae7adf607c96acdb1",
+      "bytes": 255
+    },
+    "outputs/pra_counterrotating_multipoles/external_v13_v19/analysis/V18_metrics_recomputed.csv": {
+      "sha256": "49a89e653cf5cf02a19932495104f61b3ec228bc3f1f8b8721ee15531685cd49",
+      "bytes": 701
+    },
+    "outputs/pra_counterrotating_multipoles/external_v13_v19/analysis/V18_per_field_recomputed.csv": {
+      "sha256": "cc8506b4d6d339c80ee3e1177d54517b78f506ed47b1b61db1a61925a8b6dda5",
+      "bytes": 31184
+    },
+    "outputs/pra_counterrotating_multipoles/external_v13_v19/analysis/V19_metrics_recomputed.csv": {
+      "sha256": "c434892c514d4c0dfc376098d6b9e6a42b6e75c7db7192857c697beee3c653ba",
+      "bytes": 5084
+    },
+    "outputs/pra_counterrotating_multipoles/external_v13_v19/analysis/V19_per_field_recomputed.csv": {
+      "sha256": "0f4b2853ea8a756f4a1397e3b5750781647c6ede310c8a250b2d5ea74b1f37a1",
+      "bytes": 50379
+    },
+    "outputs/pra_counterrotating_multipoles/external_v13_v19/analysis/V5_transfer_audit.json": {
+      "sha256": "1db540f748c7aa80654a091c70984fc1e99541b97c873dbfbd853c8016651748",
+      "bytes": 503
+    },
+    "outputs/pra_counterrotating_multipoles/external_v13_v19/analysis/V5_transfer_cases.csv": {
+      "sha256": "b241790efe675d2c6beba05d826a0078bb30a3c5d949f843bb21385da989eac0",
+      "bytes": 13495
+    },
+    "outputs/pra_counterrotating_multipoles/external_v13_v19/analysis/V5_transfer_individual.csv": {
+      "sha256": "83c12fe2aba2d278fb21648ac6199348ff5e9025fdb39d0823ac07749e8b5390",
+      "bytes": 7615950
+    },
+    "outputs/pra_counterrotating_multipoles/external_v13_v19/analysis/V5_transfer_metrics.csv": {
+      "sha256": "ef259f3d3434347f72b4dcde7810314015af737280cfd27ce84540d88cc032db",
+      "bytes": 405
+    },
+    "outputs/pra_counterrotating_multipoles/external_v13_v19/analysis/V5_transfer_replicates.csv": {
+      "sha256": "51ec3de1b5ef49f35c16ff6aa751f7b8901e0ec3a5c439cecb9acd62e342de00",
+      "bytes": 70854
+    }
+  },
+  "scope": "Exact local merge; original imported bytes verified through IMPORT_MANIFEST; no publication or refit"
+}

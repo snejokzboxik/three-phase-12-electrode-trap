@@ -1,0 +1,153 @@
+%apsrev4-2.bst 2019-01-14 (MD) hand-edited version of apsrev4-1.bst
+%Control: key (0)
+%Control: author (72) initials jnrlst
+%Control: editor formatted (1) identically to author
+%Control: production of article title (-1) disabled
+%Control: page (0) single
+%Control: year (1) truncated
+%Control: production of eprint (0) enabled
+\begin{thebibliography}{10}%
+\makeatletter
+\providecommand \@ifxundefined [1]{%
+ \@ifx{#1\undefined}
+}%
+\providecommand \@ifnum [1]{%
+ \ifnum #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \@ifx [1]{%
+ \ifx #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \natexlab [1]{#1}%
+\providecommand \enquote  [1]{``#1''}%
+\providecommand \bibnamefont  [1]{#1}%
+\providecommand \bibfnamefont [1]{#1}%
+\providecommand \citenamefont [1]{#1}%
+\providecommand \href@noop [0]{\@secondoftwo}%
+\providecommand \href [0]{\begingroup \@sanitize@url \@href}%
+\providecommand \@href[1]{\@@startlink{#1}\@@href}%
+\providecommand \@@href[1]{\endgroup#1\@@endlink}%
+\providecommand \@sanitize@url [0]{\catcode `\\12\catcode `\$12\catcode
+  `\&12\catcode `\#12\catcode `\^12\catcode `\_12\catcode `\%12\relax}%
+\providecommand \@@startlink[1]{}%
+\providecommand \@@endlink[0]{}%
+\providecommand \url  [0]{\begingroup\@sanitize@url \@url }%
+\providecommand \@url [1]{\endgroup\@href {#1}{\urlprefix }}%
+\providecommand \urlprefix  [0]{URL }%
+\providecommand \Eprint [0]{\href }%
+\providecommand \doibase [0]{https://doi.org/}%
+\providecommand \selectlanguage [0]{\@gobble}%
+\providecommand \bibinfo  [0]{\@secondoftwo}%
+\providecommand \bibfield  [0]{\@secondoftwo}%
+\providecommand \translation [1]{[#1]}%
+\providecommand \BibitemOpen [0]{}%
+\providecommand \bibitemStop [0]{}%
+\providecommand \bibitemNoStop [0]{.\EOS\space}%
+\providecommand \EOS [0]{\spacefactor3000\relax}%
+\providecommand \BibitemShut  [1]{\csname bibitem#1\endcsname}%
+\let\auto@bib@innerbib\@empty
+%</preamble>
+\bibitem [{\citenamefont {Paul}(1990)}]{Paul1990}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {W.}~\bibnamefont
+  {Paul}},\ }\href {https://doi.org/10.1103/RevModPhys.62.531} {\bibfield
+  {journal} {\bibinfo  {journal} {Reviews of Modern Physics}\ }\textbf
+  {\bibinfo {volume} {62}},\ \bibinfo {pages} {531} (\bibinfo {year}
+  {1990})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Wester}(2009)}]{Wester2009}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Wester}},\ }\href {https://doi.org/10.1088/0953-4075/42/15/154001}
+  {\bibfield  {journal} {\bibinfo  {journal} {Journal of Physics B: Atomic,
+  Molecular and Optical Physics}\ }\textbf {\bibinfo {volume} {42}},\ \bibinfo
+  {pages} {154001} (\bibinfo {year} {2009})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Boerboom}(1995)}]{Boerboom1995}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Boerboom}},\ }\href {https://doi.org/10.1016/0168-1176(95)04218-a}
+  {\bibfield  {journal} {\bibinfo  {journal} {International Journal of Mass
+  Spectrometry and Ion Processes}\ }\textbf {\bibinfo {volume} {146-147}},\
+  \bibinfo {pages} {131} (\bibinfo {year} {1995})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Konenkov}\ \emph {et~al.}(2010)\citenamefont
+  {Konenkov}, \citenamefont {Douglas},\ and\ \citenamefont
+  {Konenkov}}]{Konenkov2010}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Konenkov}}, \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont {Douglas}},\
+  and\ \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont {Konenkov}},\ }\href
+  {https://doi.org/10.1016/j.ijms.2009.10.007} {\bibfield  {journal} {\bibinfo
+  {journal} {International Journal of Mass Spectrometry}\ }\textbf {\bibinfo
+  {volume} {289}},\ \bibinfo {pages} {144} (\bibinfo {year}
+  {2010})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Bugrov}\ \emph {et~al.}(2023)\citenamefont {Bugrov},
+  \citenamefont {Sysoev}, \citenamefont {Konenkov},\ and\ \citenamefont
+  {Konenkov}}]{Bugrov2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.~V.}\ \bibnamefont
+  {Bugrov}}, \bibinfo {author} {\bibfnamefont {A.~A.}\ \bibnamefont {Sysoev}},
+  \bibinfo {author} {\bibfnamefont {A.~N.}\ \bibnamefont {Konenkov}},\ and\
+  \bibinfo {author} {\bibfnamefont {N.~V.}\ \bibnamefont {Konenkov}},\ }\href
+  {https://doi.org/10.1016/j.ijms.2023.117081} {\bibfield  {journal} {\bibinfo
+  {journal} {International Journal of Mass Spectrometry}\ }\textbf {\bibinfo
+  {volume} {490}},\ \bibinfo {pages} {117081} (\bibinfo {year}
+  {2023})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Hasegawa}\ and\ \citenamefont
+  {Bollinger}(2005)}]{Hasegawa2005}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {T.}~\bibnamefont
+  {Hasegawa}}\ and\ \bibinfo {author} {\bibfnamefont {J.~J.}\ \bibnamefont
+  {Bollinger}},\ }\href {https://doi.org/10.1103/physreva.72.043403} {\bibfield
+   {journal} {\bibinfo  {journal} {Physical Review A}\ }\textbf {\bibinfo
+  {volume} {72}},\ \bibinfo {pages} {043403} (\bibinfo {year}
+  {2005})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Park}\ \emph {et~al.}(2026)\citenamefont {Park},
+  \citenamefont {Wang}, \citenamefont {Ng}, \citenamefont {Hernandez},
+  \citenamefont {Hartman}, \citenamefont {Nguyen}, \citenamefont {Kompella},
+  \citenamefont {Athanasakis-Kaklamanakis}, \citenamefont {Ye},\ and\
+  \citenamefont {Cornell}}]{Park2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.~Y.}\ \bibnamefont
+  {Park}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Wang}}, \bibinfo
+  {author} {\bibfnamefont {K.~B.}\ \bibnamefont {Ng}}, \bibinfo {author}
+  {\bibfnamefont {P.~H.}\ \bibnamefont {Hernandez}}, \bibinfo {author}
+  {\bibfnamefont {A.}~\bibnamefont {Hartman}}, \bibinfo {author} {\bibfnamefont
+  {T.~A.}\ \bibnamefont {Nguyen}}, \bibinfo {author} {\bibfnamefont
+  {R.}~\bibnamefont {Kompella}}, \bibinfo {author} {\bibfnamefont
+  {M.}~\bibnamefont {Athanasakis-Kaklamanakis}}, \bibinfo {author}
+  {\bibfnamefont {J.}~\bibnamefont {Ye}},\ and\ \bibinfo {author}
+  {\bibfnamefont {E.~A.}\ \bibnamefont {Cornell}},\ }\href
+  {https://doi.org/10.1103/sxc6-199m} {\bibfield  {journal} {\bibinfo
+  {journal} {Physical Review A}\ }\textbf {\bibinfo {volume} {114}},\ \bibinfo
+  {pages} {L050801} (\bibinfo {year} {2026})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Roberdel}\ \emph {et~al.}(2018)\citenamefont
+  {Roberdel}, \citenamefont {Leibfried}, \citenamefont {Ullmo},\ and\
+  \citenamefont {Landa}}]{Roberdel2018}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {V.}~\bibnamefont
+  {Roberdel}}, \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont {Leibfried}},
+  \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont {Ullmo}},\ and\ \bibinfo
+  {author} {\bibfnamefont {H.}~\bibnamefont {Landa}},\ }\href
+  {https://doi.org/10.1103/PhysRevA.97.053419} {\bibfield  {journal} {\bibinfo
+  {journal} {Physical Review A}\ }\textbf {\bibinfo {volume} {97}},\ \bibinfo
+  {pages} {053419} (\bibinfo {year} {2018})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Owen}(1997)}]{Owen1997}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~B.}\ \bibnamefont
+  {Owen}},\ }\href {https://doi.org/10.1137/S0036142994277468} {\bibfield
+  {journal} {\bibinfo  {journal} {SIAM Journal on Numerical Analysis}\ }\textbf
+  {\bibinfo {volume} {34}},\ \bibinfo {pages} {1884} (\bibinfo {year}
+  {1997})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Hairer}\ \emph {et~al.}(1993)\citenamefont {Hairer},
+  \citenamefont {N{\o}rsett},\ and\ \citenamefont {Wanner}}]{Hairer1993}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
+  {Hairer}}, \bibinfo {author} {\bibfnamefont {S.~P.}\ \bibnamefont
+  {N{\o}rsett}},\ and\ \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Wanner}},\ }\href {https://doi.org/10.1007/978-3-540-78862-1} {\emph
+  {\bibinfo {title} {Solving Ordinary Differential Equations I: Nonstiff
+  Problems}}},\ \bibinfo {edition} {2nd}\ ed.\ (\bibinfo  {publisher}
+  {Springer},\ \bibinfo {year} {1993})\BibitemShut {NoStop}%
+\end{thebibliography}%

@@ -1,0 +1,31 @@
+{
+  "cap64_comparisons": 88,
+  "comparisons": 98,
+  "discrepancies": [
+    {
+      "case_id": "28724f6beba7ea00362508b89e748030e9b6679fe234121ede891b4ffb1f417b",
+      "control": "cap64",
+      "control_status": "retained",
+      "exit_abs_difference_RF": null,
+      "final_state_max_abs_difference": 0.012114778599052745,
+      "id": 1,
+      "primary_status": "retained",
+      "status_match": true
+    },
+    {
+      "case_id": "f413b33dd40bff34f03765173c96e774e66d4b3c331a603ce0f4fa6b3fd02c28",
+      "control": "cap64",
+      "control_status": "escaped",
+      "exit_abs_difference_RF": 0.00025524070838400803,
+      "final_state_max_abs_difference": 0.00014250459875668822,
+      "id": 1,
+      "primary_status": "escaped",
+      "status_match": true
+    }
+  ],
+  "independent_comparisons": 10,
+  "limits": "diagnostic IDs; not full ensemble convergence; floating-point event validation",
+  "max_exit_difference_RF": 0.00025524070838400803,
+  "max_retained_state_difference": 0.012114778599052745,
+  "status": "REVIEW_REQUIRED"
+}

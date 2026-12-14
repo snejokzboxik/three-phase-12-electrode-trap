@@ -1,0 +1,35 @@
+                        mae_pp  max_error_pp  unknown_pp  interval_distance_pp
+method                                                                        
+initial_bins_2d_8     0.627772      1.730347    0.000000              0.627772
+initial_bins_2d_6     0.630945      1.796557    0.000000              0.630945
+importance            0.795149      2.660643    0.000000              0.795149
+initial_bins_4d_4     1.167282      4.103915    0.000000              1.167282
+initial_bins_2d_4     1.240857      3.548050    0.000000              1.240857
+initial_bins_4d_6     2.038731      4.778297    3.385417              0.263856
+initial_bins_4d_8    10.971205     32.080078   33.496094              0.000000
+unweighted_baseline  24.399821     40.258789    0.000000             24.399821
+     field distribution  prediction    truth  abs_error_pp
+     (2,7)         cold    0.734772 0.746094      1.132199
+     (2,7)    outer_hot    0.212550 0.220703      0.815362
+     (2,7)    hard_ring    0.098394 0.125000      2.660643
+     (2,9)         cold    0.655301 0.644531      1.077004
+     (2,9)    outer_hot    0.144209 0.154297      1.008802
+     (2,9)    hard_ring    0.076305 0.078125      0.181978
+Rotating 6         cold    0.812548 0.805664      0.688427
+Rotating 6    outer_hot    0.305713 0.306641      0.092812
+Rotating 6    hard_ring    0.234940 0.222656      1.228351
+     FEM R         cold    0.969768 0.971680      0.191201
+     FEM R    outer_hot    0.694496 0.702148      0.765289
+     FEM R    hard_ring    0.554217 0.560547      0.633001
+     FEM S         cold    0.364205 0.372070      0.786516
+     FEM S    outer_hot    0.063425 0.050781      1.264409
+     FEM S    hard_ring    0.030120 0.021484      0.863611
+     (2,8)         cold    0.558273 0.552734      0.553835
+     (2,8)    outer_hot    0.087991 0.091797      0.380547
+     (2,8)    hard_ring    0.044177 0.040039      0.413764
+     Mixed         cold    0.422588 0.412109      1.047815
+     Mixed    outer_hot    0.029287 0.026367      0.292024
+     Mixed    hard_ring    0.000000 0.000000      0.000000
+Standing 2         cold    0.575941 0.580078      0.413692
+Standing 2    outer_hot    0.152886 0.168945      1.605917
+Standing 2    hard_ring    0.032129 0.041992      0.986367

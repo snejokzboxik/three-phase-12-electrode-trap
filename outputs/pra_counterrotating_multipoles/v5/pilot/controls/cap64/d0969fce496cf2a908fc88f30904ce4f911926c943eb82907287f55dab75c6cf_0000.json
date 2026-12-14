@@ -1,0 +1,48 @@
+{
+  "attempted_steps": 64004,
+  "case_id": "d0969fce496cf2a908fc88f30904ce4f911926c943eb82907287f55dab75c6cf",
+  "complete": true,
+  "config_sha256": "3a955765dfabaf25a34af30e5ba6dc44f8ec2285df348d2fe4ed110b381830ff",
+  "field_sha256": "76acc8cb462e291d0b5fb174aef7190b7b052c16c18c76aff208fe4b4862909b",
+  "final_state": [
+    0.3001263486431081,
+    0.5356783641346947,
+    -0.0014222008680532373,
+    -0.012252397673933976
+  ],
+  "first_exit_RF": null,
+  "hidden_exit": false,
+  "history": [
+    {
+      "first_exit_RF": null,
+      "reached_RF": 249.99999999999997,
+      "status": "retained",
+      "target_RF": 250.0
+    },
+    {
+      "first_exit_RF": null,
+      "reached_RF": 500.0,
+      "status": "retained",
+      "target_RF": 500.0
+    },
+    {
+      "first_exit_RF": null,
+      "reached_RF": 750.0,
+      "status": "retained",
+      "target_RF": 750.0
+    },
+    {
+      "first_exit_RF": null,
+      "reached_RF": 1000.0,
+      "status": "retained",
+      "target_RF": 1000.0
+    }
+  ],
+  "id": 0,
+  "nfev": 960068,
+  "reached_RF": 1000.0,
+  "replicate": 0,
+  "seed": 20261201,
+  "status": "retained",
+  "wall_seconds": 0.08836119999978109
+}

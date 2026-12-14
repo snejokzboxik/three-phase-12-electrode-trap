@@ -1,0 +1,423 @@
+\documentclass[aps,pra,onecolumn,amsmath,amssymb,longbibliography]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx,booktabs,longtable,microtype,placeins}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\newcommand{\Rea}{\operatorname{Re}}
+\newcommand{\E}{\mathcal E}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newenvironment{vproof}{\par\noindent\textit{Proof.}}{\hfill$\square$\par}
+\input{numbers.tex}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\theequation}{S\arabic{equation}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thetable}{S\arabic{table}}
+\begin{document}
+\title{Supplemental Material: Counter-rotating multipoles: averaged aperture acceptance and its radio-frequency limits}
+\author{}
+\date{5 December 2026}
+\maketitle
+\section{Quadratures, pure orders and the global standing barrier}
+The following derivation is carried over from the independently checked
+analytical stage. Lengths in holomorphic polynomials are normalized to the
+aperture radius, and all energies called $\Psi$ are energies, not volts.
+It concerns the leading average, not an exact invariant of RF motion.
+\input{theory_identity.tex}
+
+\section{Aperture theorem: complete radial argument}
+\input{theory_aperture.tex}
+The strict blocked set uses $\mu>0$. At equality the centre can contact the
+boundary without crossing outward. This distinction matters for a single
+special orbit, although its equality surface has zero measure under the
+continuous distributions used here. The RF observable is the first outward
+aperture exit; an initially on/outside laboratory point is separately an
+initial exit. The numerical margin band is an analytical classification,
+not an unresolved RF integration status.
+
+\section{Specified measure, angular primitive and quadrature}
+\input{theory_measure.tex}
+The supplied \texttt{acceptance.csv} contains continuous quadrature values,
+the 1024-ID sampled blocked fractions, boundary counts and quadrature
+doubling errors. Those two fractions are not interchanged in the RF
+comparison. Radial transition roots are located before Gauss--Legendre
+integration. Independent numerical integration of the angular variable
+checks the closed expression. The repository tests also include the
+pure-quadrupole limit, saturation, strict set inclusion and a counterexample
+for adding a higher term to an already occupied family. Increasing a
+sampling population cannot remove a systematic RF/average discrepancy.
+
+\section{Synthetic RF design, launches and statistical estimands}
+\subsection{Physical and numerical cases}
+The six ordered pairs are $(2,3),(2,4),(3,6),(4,8),(4,12),(6,12)$.
+The primary full factorial uses $\beta=0,0.25,0.65892,1$,
+$g/g_{\rm ref}=0.5,1$, $\eta=0.25,1$, four independent scrambled Sobol
+replicates of 256 states and a 1000-RF horizon. Physical identity, not a
+display label, controls reuse. A pure leading field has no unused higher
+order; equal $p$, coupling, centre states and all other parameters permit
+its reuse across more than one pair. This reduces 98\,304 requested labels
+to 90\,112 distinct primary RF launches. Pilot trajectories are included
+only under the same frozen configuration.
+
+Additional fixed-centre $g/g_{\rm ref}=2$ cases, restricted fixed-lab
+controls, absolute-phase pilots/extensions and the conditional
+$g/g_{\rm ref}=4$ diagnostic are stored separately. Complete case rows
+including replicate, phase, coupling, launch, counts and hashes are in
+\texttt{data/synthetic\_cases.csv}; model-by-regime counts are in
+\texttt{data/synthetic\_models.csv}. These files include all analyzed
+conditions, not only the plotted $\eta=1$ panel. They are the full numerical
+case matrix accompanying the compact paired table below.
+
+The fixed-centre positions and scaled velocities are transformed into lab
+states before RF integration. In dimensionless variables,
+\begin{align}
+ \boldsymbol\xi&=\kappa\nabla f(\mathbf X,\tau),\quad
+ \boldsymbol\rho_{\rm lab}=\mathbf X+\boldsymbol\xi,\\
+ \boldsymbol v_{\rm lab,\tau}&=(I+\kappa\nabla\nabla f)
+                       \boldsymbol v_{\rm centre,\tau}
+                         +\kappa\partial_\tau\nabla f.
+\end{align}
+The inverse position map is solved iteratively. It is rejected if its
+Jacobian is nonpositive or ill-conditioned, and the recovered velocity is
+checked by forward substitution. The code does not omit the spatial
+Jacobian contribution to velocity or use laboratory states as centre
+states after inverse failure. The reported synthetic series have no
+unresolved launch/RF integrations. Initial lab exits remain in the full
+cohort. For ideal polynomial synthetic fields the forward reconstruction
+is globally defined; for the device it is domain limited as in Sec.~S8.
+
+The independent unit is a scrambled Sobol net \cite{Owen1997}. For a paired
+comparison on $K$ scrambles, define $d_k=100(S_{1,k}-S_{0,k})$ in percentage
+points, with $S$ the retained fraction in that scramble. We report
+\begin{equation}
+ \bar d\ \pm\ t_{K-1,0.975}\frac{s_d}{\sqrt K}.
+\end{equation}
+Common starts induce pairing within a scramble. The 1024 particle labels
+are not independent Bernoulli observations for constructing an interval,
+nor are related contrasts independent replications. Intervals are
+pointwise: no familywise or false-discovery correction is asserted.
+
+For unresolved outcomes, retention is bounded by
+$[N_{\rm retained}/M,(N_{\rm retained}+N_{\rm unknown})/M]$.
+Paired effect bounds preserve every ID; no unknown is silently changed
+into a loss. If a pair is unresolved the nominal point difference and
+sampling interval are withheld. A numerical control scale is kept separate
+from sampling standard errors rather than added in quadrature as another
+independent uncertainty source.
+
+\subsection{Complete paired contrasts}
+Table entries compare each mixture with its appropriate pure-leading
+baseline at the same parameters and launch. C denotes fixed centre,
+L fixed laboratory; $\Delta_{\rm RF}$ is in percentage points.
+Class $+$ or -- means the sign is supported under the declared sampling
+and numerical qualification; CI indicates an interval including zero,
+and num denotes an effect not resolved above its declared numerical
+scale. Full per-row control qualifiers and rescued/lost counts remain in
+\texttt{data/synthetic\_effects.csv}. The latter are necessary when
+distinguishing a small net difference from trajectory-level agreement.
+\begingroup\small
+\input{tables/synthetic_contrasts.tex}
+\endgroup
+
+\section{RF events, controls and observed breakdown}
+The production integrator is DOP853 \cite{Hairer1993}. Its dimensionless
+state uses position in $R$ and velocity in $R\Omega$; absolute time is
+$\tau$, while output times are in RF periods $\tau/(2\pi)$. Primary
+tolerances are rtol $2\times10^{-10}$, atol $2\times10^{-12}$, and
+maximum step $1/16$ RF period. Dense output supports first outward roots
+inside an accepted step, including trajectories whose step endpoints are
+both inside. The event uses actual, unprojected particle coordinates.
+RHS trial stages use the existing bounded radial extension outside the
+aperture. Tests cover zero field/free flight, initial exits, hidden
+crossings, restart with the absolute phase and failure/status handling.
+
+Restart checkpoints never reset phase or reinsert escaped particles.
+Saved outcome configuration hashes include physical field, state source,
+phase, horizon, tolerances, backend and event convention. The primary
+series contains no RF numerical failures. These facts establish the
+specified numerical observable; they do not prove that every chaotic or
+sensitive native-field trajectory has an exact converged exit time.
+
+Temporal controls use smaller maximum steps with common IDs. The
+mandatory base panel has 11\,264 outcomes after exact reuse and logged
+extensions. A further 15\,360 checked supplemental outcomes address
+negative/strong-coupling regimes, with a maximum aggregated net shift
+of 0.293 points and 33 individual status differences. The controls are
+not new independent population scrambles. Full cap summaries appear in
+\texttt{data/synthetic\_cap.csv}.
+
+The phase pilot compares $\phi=\pi/2,\pi,3\pi/2$ with zero for selected
+pairs. Its declared one-percentage-point/unknown trigger caused an
+extension to the remaining original scrambles. The phase data are supplied
+in \path{data/synthetic_phase.csv}. Likewise, the conditional stronger
+coupling was triggered by increased exits among analytically blocked
+states, not by a desire to obtain a positive gain. All such decisions
+are recorded in the frozen D audit included in the repository.
+
+At $g/g_{\rm ref}=2$, the three negative contrasts are $(4,8)$ with
+$\beta=1$ and $(4,12)$ with $\beta=0.65892,1$, all at $\eta=1$.
+Their RF differences are respectively $-14.26$, $-13.96$ and $-24.90$
+points. In the last case, 2 IDs are rescued and 257 are lost, while the
+sampled averaged blocked fraction increases. The positive measure theorem
+and the negative RF effect coexist because they refer to different
+dynamical systems and observables. The strong case is retained as a
+limit of applicability, not averaged away with positive conditions.
+
+\section{FEM fields, minimax connectivity and native diagnostics}
+P4 FEM fields are solved independently at rod radii 0.3, 0.6, 1.5 and
+1.9 mm, for h50 and h35 meshes. The baseline available fields are reused
+after matching producer and coefficient hashes. The other geometries
+have independent meshes and solutions. A full-domain P4 solution checks
+the cyclic-sector construction; relative potential/gradient RMS
+differences in this control are of order $10^{-13}$. No MFS field is
+renamed a FEM solution.
+
+Full complex polynomials through degree 48 are retained. For the baseline
+R convention, the leading cosine coefficient is approximately $ic_4$
+and the eighth cosine coefficient approximately $-ic_8$, with real sine
+coefficients. The exact small complex residuals remain in the full and
+no8 fields. A harmonic mask does not rotate coefficients to make them
+real or impose symmetry on residual orders.
+
+The full minimax is evaluated by sublevel-set connectivity on a polar
+grid, with radial/angular refinement and an order-96 cutoff check.
+Matching the grid and energy reference is important when comparing a
+full connectivity barrier with a radial-ray maximum or an older
+Cartesian-grid estimate. The two-mode standing inner peak is not assumed
+to be the full-spectrum barrier.
+
+Maximum mesh-relative changes over the solved geometries are 0.0361\%
+in $|c_4|$, 0.0406\% in $|c_8|$ and 0.0737\% in minimax. The maximum
+cutoff-relative barrier change is 0.0101\%, with connectivity-refinement
+changes below 0.01\%. These are empirical checks of the stated fields,
+not rigorous upper bounds for every native trajectory.
+The package contains coefficients, barrier controls, per-scramble RF
+counts and paired R--S intervals in its geometry data tables.
+
+For population checks there are 1024 common lab starts per drive at
+each geometry/mesh, with voltages determined on h50 and held fixed on
+h35. The maximum RF net mesh shift is 0.293 points; the maximum selected
+cutoff/step shift is 0.098 points. At h35, the four R/S retained counts
+are 824/373, 829/350, 887/236 and 897/164. In all four cases the paired
+R--S interval is positive. Agreement of the geometric trend is claimed
+at these four radii; the other thirteen archival MFS radii remain
+exploratory MFS context. No continuous optimum is inferred.
+
+Native P4 integration uses a prespecified diagnostic selection, including
+disputed archived R2027/S318 IDs. It covers 26 scheme--ID selections
+(22 distinct archived indices), not a random population sample. Across
+tightened profiles the R2027 h50 fate changes: a coarse native profile
+retains it, a tighter profile escapes near 605.548 RF, and a still tighter
+profile retains it. That fate is unresolved as a convergence claim.
+At h35, N48 integration of the exact archived dimensionless R2027 start
+is retained, whereas a physical-unit roundtrip differing by
+$8.67\times10^{-19}$ in one velocity component escapes near 911.53 RF.
+All variants are preserved; their shared integer ID is not a license to
+substitute one numerical initial state for another.
+
+This example belongs to the old 2048-start diagnostic archive. It must not
+be confused with the new-replication ID 2027, whose independent seed and
+actual state differ. We do not infer chaos, a native-population error
+rate, or a uniquely converged first-exit time from the diagnostic.
+
+\section{Independent ablation replication and residual spectra}
+The replication uses the same eight fields R/S $\times$ n4, n4+n8, full,
+no8, each with a fixed 16-scramble design of 4096 starts. The original
+four are an exploratory reference; the twelve new scrambles are the
+independent primary replication. The new seeds and actual numeric states
+are disjoint from the historical archive's replicas with coincident
+integer labels. We never reuse an old trajectory just because its ID
+number matches.
+
+The old four provide 8192 verified reused outcomes. The twelve new
+scrambles require 24\,576 primary integrations across eight fields.
+An additional 16\,384 numerical controls compare declared four new
+scrambles on h50 with smaller steps and h35 with fixed voltages. All
+statuses are resolved. Maximum per-field net control shift is 0.489
+points. Controls identify sensitivity of the same population rather
+than add independent sampling evidence.
+
+The following complete new-cohort contrasts use 3072 paired starts each.
+The control column is an empirical sum of absolute net shifts of the
+two fields on the declared control panel, not a rigorous global error
+bound. It is not added to the sampling interval as an independent
+standard error. The R two/n4 control statuses coincide on this panel.
+\begingroup\small
+\input{tables/ablation_new.tex}
+\endgroup
+
+The primary R n8 gain is \RNew\ points
+[\RNewLow,\RNewHigh]; the full/no8 gain is \RFullNew\ points
+[\RFullNewLow,\RFullNewHigh]. Both are positive relative to the
+declared control scale. The opposite S signs persist independently.
+The complete 16-scramble retained counts are R: 3323, 3566, 3547, 3294
+and S: 2951, 933, 936, 2788 in n4, two, full, no8 order.
+
+The new R full-minus-two difference is small and negative in production
+N48: \RResidual\ points [\RResidualLow,\RResidualHigh]. The S
+interval includes zero: \SResidual\ points
+[\SResidualLow,\SResidualHigh], with 34 rescued and 33 lost IDs.
+Neither establishes equivalence of the fields. No equivalence margin or
+TOST was prespecified, and native-field convergence of these small
+differences on the entire ensemble is not certified.
+
+\section{M3 factorial diagnostics and field-domain unknowns}
+M2 denotes uncorrected lab-as-centre initialization with a centre event.
+M3 denotes the complete leading inverse launch and forward lab-event
+reconstruction. To separate effects, all $2^3$ combinations of initial
+position correction, initial velocity correction and lab event are
+calculated for R/S n4/full. Partial combinations are diagnostics, not
+independent physical launch prescriptions. At phase zero S has no cosine
+quadrature, making its position flag an exact duplicate. Centre/lab events
+can be followed together. Thus 32\,768 requested label outcomes reduce
+to 12\,288 unique averaged trajectories, plus 3072 half-step/tighter-
+tolerance controls on the first scramble. All 24 group/event control
+statuses coincide.
+
+The arbitrary-polynomial averaged force is evaluated directly from both
+full complex quadratures, without assuming centrality of the full field.
+With slow time $s=g_{\rm ref}\tau$,
+\begin{equation}
+ \frac{d^2\mathbf X}{ds^2}=-\frac12
+   \left(\frac\kappa{g_{\rm ref}}\right)^2
+   (H_C\nabla\Rea C+H_P\nabla\Rea P).
+\end{equation}
+Here $H_C,H_P$ are the Hessians of the real harmonic quadratures.
+The conserved averaged energy is checked; angular momentum for a full
+noncentral field is recorded as a change, not treated as an invariant.
+The maximum absolute normalized energy drift in these diagnostics is
+$1.15\times10^{-8}$, not an RF prediction-error bound.
+
+Dense reconstruction preserves the actual fast phase
+$\tau=s/g_{\rm ref}+\phi$. Bernstein bounds, derivatives and adaptive
+subdivision prevent endpoint-only event sampling. The audited field
+domain is $|\mathbf X|\leq1$. If centre-domain loss precedes the first
+lab crossing, the reconstructed fate is \texttt{domain\_unresolved}.
+No later forward extrapolation is used to assign a physical outcome.
+The complete inverse/forward map is not assumed globally invertible
+throughout a subsequent trajectory.
+
+\begin{figure}[t]
+\includegraphics[width=.94\textwidth]{figures/figS2_M3.pdf}
+\caption{Factorial diagnostic retention bounds, flags ordered position,
+velocity, lab event. Segments include all domain unknowns in the upper
+bound; they are not sampling confidence intervals. The complete 111
+S-full result retains 239 known starts but has 284 unknowns, so equality
+of its known count with RF is not full-ensemble agreement.}
+\end{figure}
+\begingroup\footnotesize
+\renewcommand{\arraystretch}{0.94}
+\input{tables/M3_factorial.tex}
+\endgroup
+
+For the complete 111 reconstruction, R n4 has 823 retained and 62 unknown,
+R full 886 and 21, S n4 733 and 101, and S full 239 and 284, all out of
+1024. In particular S-full bounds span 23.34--51.07\%. This supports
+keeping M3 as a launch/event diagnostic, without claiming an accurate
+RF survival predictor for the entire device ensemble. The synthetic
+globally prescribed polynomial problem has a different domain convention
+and must not inherit these device unknowns or hide them by comparison.
+
+\FloatBarrier
+\section{Long survival from actual first-exit times}
+The frozen full-complex N48 long series uses 2048 common historical lab
+states per R/S/D drive and matched R/S leading intensity. Its D voltage,
+755.6575 V, was chosen by local angular-mean intensity matching at 4 mm;
+this is not an optimized or equal-voltage operating point. The series
+uses continuous events and absolute-phase checkpoints at
+1000, 3000, 10000, 30000 and 100000 RF. No new mass long integration is
+performed for this manuscript.
+
+We reconstruct steps from 6144 actual outcome files and compare all
+19\,845 history/checkpoint records against first-exit times. Escaped
+trajectories are never restarted. At the final horizon 3361 observations
+are right censored and none unresolved. A right-censored particle is
+known retained until 100000 RF; it is not known permanently trapped.
+\begin{figure}[t]
+\includegraphics[width=.92\textwidth]{figures/figS1_survival.pdf}
+\caption{Finite-time survival steps from actual first-exit times, not
+linear interpolation between five checkpoint means. R/S leading intensity
+is matched; D has the distinct local-intensity matching described in the
+text. All three are frozen N48 models.}
+\end{figure}
+\input{tables/survival.tex}
+
+Conditional loss after 1000 RF uses the survivors at 1000 as its
+denominator, not 2048. R loses \RLateCount/\RLateDenom\,
+($\RLate\%$, interval [$\RLateLow,\RLateHigh$]\%), and S loses
+\SLateCount/\SLateDenom\, ($\SLate\%$,
+[$\SLateLow,\SLateHigh$]\%). D loses
+\DLateCount/\DLateDenom\, ($\DLate\%$,
+[$\DLateLow,\DLateHigh$]\%). These intervals use a delete-one-scramble
+jackknife over eight independent historical scrambles. If $e_k$ is the
+1000-RF survivor count and $\ell_k$ the subsequent loss in scramble $k$,
+\begin{align}
+ \hat q&=\frac{\sum_k\ell_k}{\sum_k e_k},\quad
+ q_{(-k)}=\frac{\sum_j\ell_j-\ell_k}{\sum_j e_j-e_k},\\
+ \mathrm{SE}_{\rm JK}&=\left[\frac78\sum_k
+       (q_{(-k)}-\overline q_{(-)})^2\right]^{1/2}.
+\end{align}
+The displayed interval is $\hat q\pm t_{7,0.975}\mathrm{SE}_{\rm JK}$,
+clipped to the probability range. Nested time points on a survival curve
+are not independent samples. We do not fit a universal asymptotic tail
+or extrapolate these data to infinite time.
+
+\section{Selected map nodes and an equal-voltage control}
+Fifteen nodes were fixed before new integration, spanning four launch
+energy ceilings and selected voltage scales. Each R/S node has 1024
+common lab IDs, full-complex N48 fields and continuous DOP853 events.
+Two physical baseline populations are reused after exact identity checks;
+28\,672 map RF integrations are new. The largest net shift from legacy
+projected/Yoshida64 endpoint data is 0.390625 points. Neither the declared
+greater-than-one-point trigger nor a sign reversal required adjacent-node
+expansion. This is validation of selected nodes, not a full production map.
+The complete selection and per-node counts are in \texttt{data/map.csv}.
+
+The historical binary and text starts differ in 1162 floating-point
+components, by at most $2.22\times10^{-16}$. The comparison is paired by
+Sobol ID but includes this launch-representation change with the field,
+backend and event change. It is not an isolated integrator error estimate.
+Other legacy nodes retain their projected-field/endpoint-method label
+and are not plotted as new production evidence.
+
+At equal maximum electrode voltage 250 V, the continuous-event R/S/D
+control retains 888/132/897 out of 1024 at 1000 RF. R is verified reuse;
+S/D require 2048 new integrations. The exact couplings are retained in
+the frozen configurations. R--D is \HardwareRD\ points with interval
+[\HardwareRDLow,\HardwareRDHigh], spanning zero. Hence the data do not
+support a R-superior-to-D claim at this hardware ceiling. Different
+field orders, pseudopotential depths and D normalization preclude an
+unqualified ranking across protocols. No new broad D/standing scan is
+undertaken.
+
+\section{Positioning, access limits and reproducible release}
+Standard effective-potential theory, rotating RF confinement, finite-rod
+higher harmonics and phase-space approaches are established
+\cite{Paul1990,Wester2009,Hasegawa2005,Park2026,Roberdel2018}.
+The present contribution is the explicit two-pure-order aperture/measure
+specialization and its RF/device tests, with no first-ever priority claim.
+The source-by-source review had full-text access to Hasegawa, Park,
+Wester and Roberdel, but only primary abstracts for Boerboom, Konenkov
+and Bugrov \cite{Boerboom1995,Konenkov2010,Bugrov2023}. The contents of
+unread full texts are not inferred. These access limits qualify a
+literature-positioning statement; they do not affect the independently
+checked algebra or the saved numerical results.
+
+The source package contains a figure manifest, caption inventory,
+generated \texttt{numbers.tex} and its source/rounding provenance,
+all displayed tabulations and full analyzed case matrices. The H
+preparation script checks each scientific source against its frozen
+parent manifest and recomputes all ten new-cohort F paired contrasts
+from individual IDs. A clean package build compiles both main and
+supplemental documents without reference to external repository paths.
+The PDF review checks every page, embedded fonts, unresolved references
+and overfull boxes. Scientific figure PDF/SVG/PNG versions share the
+same underlying Matplotlib data; grayscale review uses marker and line
+styles as well as color.
+
+The repository retains raw
+outcomes, executable/build provenance and the A--G manifests; analyzed
+tables in the ZIP do not replace the full trajectory archive.
+
+\bibliographystyle{apsrev4-2}
+\bibliography{references}
+\end{document}

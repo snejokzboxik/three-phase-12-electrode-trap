@@ -1,0 +1,31 @@
+{
+  "Emax_eV": 5.0,
+  "atol": 2e-12,
+  "coupling": 0.011882934359987508,
+  "field_sha256": "209fb88cd67f041e11fe1f7281297f771298e8c856540c8066eac3f8b99667d4",
+  "horizon_RF": 1000.0,
+  "kind": "map",
+  "lambda_": 1.2446925894640233,
+  "launch_protocol": "fixed_lab",
+  "max_step_RF": 0.0625,
+  "node": "V3_213",
+  "old_case": "213",
+  "phase_rad": 0.0,
+  "rtol": 2e-10,
+  "scheme": "R",
+  "segment_endpoints_RF": [
+    1000.0
+  ],
+  "sources": {
+    "outputs/article_control_study/v6/build/dop853_n48.dll": "68420354279d0e83e4cbda1dd750bae04ef982994038a16c1ef331820a3d7b81",
+    "outputs/geometry_mechanism/geometry_v3/starts.csv": "7e1594324e7500367accffe77cfcae97f6d120d2c3b83c3fe3df7e359fda084e",
+    "scripts/pra_counterrotating_multipoles/ablation_replication_common.py": "ec3b8fdfa662e1141f201cce284fdde7e17ad01bbcf34c27558a4365be45a1bb",
+    "scripts/pra_counterrotating_multipoles/run_pilot.py": "90333f9d095f57a780facb6d668a521604c61f82bf41168e38d117871151d6dd",
+    "scripts/pra_counterrotating_multipoles/run_remaining_claims.py": "d93f4c24495857a98080d124562562d7bccea1223a158a8d63d66705b943ef12",
+    "src/three_phase_trap/compiled_acceptance.py": "aa549659efe31fb2e01fff112533dd9ca85d3a7c7f815eead5a994faf495c158",
+    "src/three_phase_trap/native/dop853_n48.cpp": "4a7a37e4e5136278eba3f508241b51a0af39f9c26f07535ded3d81ca98d23735"
+  },
+  "start_RF": 0.0,
+  "starts_sha256": "1dc4ed8b12ae19deb958a6aab7342ac93bb4262247e33f6624465d32ca08b80d",
+  "voltage_V": 311.1731473660058
+}

@@ -1,0 +1,142 @@
+{
+  "selection": [
+    {
+      "dataset": "new_leading",
+      "field": 310,
+      "start": 2,
+      "archive_RF": 0,
+      "archive_V19": 1,
+      "reason": "first false positive, else false negative, else retained, else first start"
+    },
+    {
+      "dataset": "new_leading",
+      "field": 311,
+      "start": 2,
+      "archive_RF": 0,
+      "archive_V19": 1,
+      "reason": "first false positive, else false negative, else retained, else first start"
+    },
+    {
+      "dataset": "new_leading",
+      "field": 312,
+      "start": 32,
+      "archive_RF": 1,
+      "archive_V19": 0,
+      "reason": "first false positive, else false negative, else retained, else first start"
+    },
+    {
+      "dataset": "new_leading",
+      "field": 313,
+      "start": 32,
+      "archive_RF": 1,
+      "archive_V19": 0,
+      "reason": "first false positive, else false negative, else retained, else first start"
+    },
+    {
+      "dataset": "new_leading",
+      "field": 314,
+      "start": 25,
+      "archive_RF": 0,
+      "archive_V19": 1,
+      "reason": "first false positive, else false negative, else retained, else first start"
+    },
+    {
+      "dataset": "new_leading",
+      "field": 315,
+      "start": 0,
+      "archive_RF": 1,
+      "archive_V19": 1,
+      "reason": "first false positive, else false negative, else retained, else first start"
+    },
+    {
+      "dataset": "new_leading",
+      "field": 316,
+      "start": 21,
+      "archive_RF": 0,
+      "archive_V19": 1,
+      "reason": "first false positive, else false negative, else retained, else first start"
+    },
+    {
+      "dataset": "new_leading",
+      "field": 317,
+      "start": 7,
+      "archive_RF": 0,
+      "archive_V19": 1,
+      "reason": "first false positive, else false negative, else retained, else first start"
+    },
+    {
+      "dataset": "new_mixed",
+      "field": 300,
+      "start": 42,
+      "archive_RF": 0,
+      "archive_V19": 1,
+      "reason": "first false positive, else false negative, else retained, else first start"
+    },
+    {
+      "dataset": "new_mixed",
+      "field": 301,
+      "start": 5,
+      "archive_RF": 1,
+      "archive_V19": 1,
+      "reason": "first false positive, else false negative, else retained, else first start"
+    },
+    {
+      "dataset": "new_mixed",
+      "field": 302,
+      "start": 0,
+      "archive_RF": 1,
+      "archive_V19": 0,
+      "reason": "first false positive, else false negative, else retained, else first start"
+    },
+    {
+      "dataset": "new_mixed",
+      "field": 303,
+      "start": 33,
+      "archive_RF": 1,
+      "archive_V19": 0,
+      "reason": "first false positive, else false negative, else retained, else first start"
+    },
+    {
+      "dataset": "new_mixed",
+      "field": 304,
+      "start": 33,
+      "archive_RF": 0,
+      "archive_V19": 1,
+      "reason": "first false positive, else false negative, else retained, else first start"
+    },
+    {
+      "dataset": "new_mixed",
+      "field": 305,
+      "start": 0,
+      "archive_RF": 1,
+      "archive_V19": 0,
+      "reason": "first false positive, else false negative, else retained, else first start"
+    },
+    {
+      "dataset": "new_mixed",
+      "field": 306,
+      "start": 49,
+      "archive_RF": 1,
+      "archive_V19": 1,
+      "reason": "first false positive, else false negative, else retained, else first start"
+    },
+    {
+      "dataset": "new_mixed",
+      "field": 307,
+      "start": 0,
+      "archive_RF": 0,
+      "archive_V19": 0,
+      "reason": "first false positive, else false negative, else retained, else first start"
+    }
+  ],
+  "horizon_RF": 5000,
+  "caps": [
+    16,
+    64
+  ],
+  "rtol": 2e-10,
+  "atol": 2e-12,
+  "source_sha256": "97cf7b5f17e7f392a91b8ef4ac2013e10fa181f9ee29184c7d726f12cdd52cc2",
+  "scope": "Purposefully difficult diagnostic, not new independent starts or accuracy estimate",
+  "backend_sha256": "68420354279d0e83e4cbda1dd750bae04ef982994038a16c1ef331820a3d7b81"
+}

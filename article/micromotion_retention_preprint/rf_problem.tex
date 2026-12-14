@@ -1,0 +1,118 @@
+\section{RF problem and retention observable}
+\label{sec:rf-problem}
+
+\subsection{Field and equation of motion}
+
+Consider a particle of charge $q$ and mass $m$ moving in the transverse
+plane of an RF trap with a circular aperture of radius $R$. The electric
+potential $\Phi(x,y,t)$ has a single angular frequency $\Omega$ and is
+harmonic in the transverse coordinates within the aperture. We consider
+deterministic single-particle motion under the transverse RF field.
+
+We measure lengths in units of $R$ and time in units of $\Omega^{-1}$.
+The dimensionless position, time, and potential energy are
+\begin{align}
+ z &= (x+iy)/R, & \tau &= \Omega t, \\
+ \psi &= q\Phi/(m\Omega^2R^2).
+ \label{eq:rf-normalization}
+\end{align}
+Time $t=0$ denotes launch, and $\phi_0$ is the RF phase at launch.
+A dot denotes differentiation with respect to $\tau$. Thus $\dot z$ is
+the complex transverse velocity in units of $\Omega R$.
+
+Let $a_k$ and $b_k$ be complex coefficients for the spatial harmonic
+of order $k$ in two families with opposite signs of the temporal phase.
+For a finite multipole spectrum, define
+\begin{equation}
+ F(z)=\sum_{k=2}^{k_{\max}}\frac{a_k}{k}z^k,
+ \qquad G(z)=\sum_{k=2}^{k_{\max}}\frac{b_k}{k}z^k.
+ \label{eq:rf-spectrum}
+\end{equation}
+The dimensionless potential is
+\begin{equation}
+ \psi(z,\tau)=\operatorname{Re}\!\left[
+       F(z)e^{-i(\tau+\phi_0)}+G(z)e^{i(\tau+\phi_0)}\right].
+ \label{eq:rf-potential}
+\end{equation}
+An isolated order-$k$ term in $F$ rotates in the direction of increasing
+polar angle at angular speed $\Omega/k$. The corresponding term in $G$
+rotates in the opposite direction. Both families can contain the same
+spatial order and together represent standing as well as rotating patterns.
+The sums start at $k=2$, so the RF force vanishes on the axis.
+
+The complex transverse gradient of the real part of an analytic function
+is the conjugate of its complex derivative. With primes denoting spatial
+derivatives and $f=F'$, $h=G'$, Newton's equation becomes
+\begin{equation}
+ \ddot z=-\overline{f(z)e^{-i(\tau+\phi_0)}
+                    +h(z)e^{i(\tau+\phi_0)}}.
+ \label{eq:full-rf-motion}
+\end{equation}
+In this convention $a_k$ and $b_k$ already include the charge-to-mass
+scaling and the factor $k$ from differentiating the potential. For a given
+spectrum and launch phase, the laboratory initial conditions are the
+complex pair $(z_0,\dot z_0)$.
+
+\subsection{First exit and launch ensemble}
+
+The aperture is absorbing at $|z|=1$. For each RF trajectory, define the
+first exit time by
+\begin{equation}
+ \tau_{\rm exit}=\inf\{\tau\geq0:\ |z(\tau)|\geq1\}.
+ \label{eq:rf-first-exit}
+\end{equation}
+The infimum is $+\infty$ when the set is empty. A start on or outside the
+aperture has $\tau_{\rm exit}=0$. A trajectory that returns inside after
+touching the boundary has already exited by this definition.
+
+Each test condition specifies the field, the launch phase, a launch
+ensemble, and an observation horizon. The main spectral ensembles are
+sampled in the initial coordinates $(Z_0,V_0)$ of the oscillation centre,
+where $Z_0$ is the centre position and $V_0$ is its dimensionless velocity.
+They use independent uniform area distributions on the disks
+\begin{equation}
+ |Z_0|\leq 15/16,\qquad |V_0|\leq g\sqrt{\eta}.
+ \label{eq:rf-launch-law}
+\end{equation}
+Here $g>0$ is the reference field strength specified for the condition and
+$\eta>0$ sets the upper limit on the squared launch speed in units of
+$g^2$. The RF calculation and the reduced model are paired by physical
+launch state, including phase. The exit rule is evaluated at the
+laboratory position in Eq.~\eqref{eq:rf-first-exit}.
+
+\subsection{Retention and prediction error}
+
+At a horizon of $N_{\rm RF}$ drive periods, the dimensionless elapsed time
+is $2\pi N_{\rm RF}$. For an ensemble of $M$ starts, define the RF retention
+label $y_i$ and retained fraction $s_{\rm RF}$ by
+\begin{align}
+ y_i &= \mathbf{1}\!\left\{\tau_{{\rm exit},i}>2\pi N_{\rm RF}\right\},
+ \label{eq:rf-retention-label}\\
+ s_{\rm RF} &= \frac{1}{M}\sum_{i=1}^{M}y_i .
+ \label{eq:rf-retained-fraction}
+\end{align}
+The indicator $\mathbf{1}\{\cdot\}$ is one when its condition holds and
+zero otherwise. A first exit at the horizon counts as a loss.
+
+Let $\widehat y_i$ be the binary prediction for the same start and
+$\widehat s=M^{-1}\sum_i\widehat y_i$ its ensemble mean. For condition
+$j$, the signed error is $e_j=100(\widehat s_j-s_{{\rm RF},j})$ in
+percentage points. The mean absolute error over $J$ conditions is
+\begin{equation}
+ \mathrm{MAE}=\frac{1}{J}\sum_{j=1}^{J}|e_j|.
+ \label{eq:rf-retention-mae}
+\end{equation}
+Each condition has the same weight in this mean.
+
+For a single condition, let $n_{\rm FP}$ count false predictions of
+retention ($\widehat y_i=1$, $y_i=0$) and $n_{\rm FN}$ false predictions
+of loss ($\widehat y_i=0$, $y_i=1$). The error in the ensemble fraction
+and the fraction $A$ of individual labels that agree satisfy
+\begin{align}
+ \widehat s-s_{\rm RF}&=(n_{\rm FP}-n_{\rm FN})/M, \\
+ A&=1-(n_{\rm FP}+n_{\rm FN})/M.
+ \label{eq:rf-retention-agreement}
+\end{align}
+The signed error measures the net imbalance of the two kinds of
+misclassification, while $A$ measures their combined effect. Both
+quantities refer to the same ensemble and observation horizon.

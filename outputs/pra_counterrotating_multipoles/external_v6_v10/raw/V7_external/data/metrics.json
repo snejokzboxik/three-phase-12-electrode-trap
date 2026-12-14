@@ -1,0 +1,23 @@
+{
+  "cells": 288,
+  "rules": 18,
+  "ref_nominal": 46,
+  "ref_unique": 40,
+  "unique_per_step": 282,
+  "mean_regret_pp": 1.1501736111111112,
+  "max_regret_pp": 5.2734375,
+  "mean_gain_pred_pp": 14.073350694444445,
+  "mean_gain_grid_pp": 15.223524305555555,
+  "mean_gain_beta07_pp": 4.39453125,
+  "mean_gain_beta15_pp": 9.092881944444445,
+  "n_pred_within_1pp": 12,
+  "n_pred_within_2pp": 14,
+  "n_pred_positive_ci": 7,
+  "n_pred_negative_ci": 3,
+  "n_pred_negative": 5,
+  "n_pred_zero": 4,
+  "max_step_abs_pp": 1.953125,
+  "max_step_gain_abs_pp": 1.953125,
+  "max_dop_abs_pp": 1.5625,
+  "upper_boundary_grid_max": 9
+}

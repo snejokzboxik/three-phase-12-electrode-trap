@@ -1,0 +1,4 @@
+contrast,points,replicates,df,delta_pp,CI95_low_pp,CI95_high_pp,scramble_SD_pp,t_critical,unresolved_pairs,delta_lower_pp,delta_upper_pp,rescued,lost,unknown_policy
+R-S,1024,4,3,73.828125,70.50015255165731,77.15609744834269,2.0914555213813815,3.1824463052837078,0,73.828125,73.828125,756,0,point estimate and CI withheld if any pair unresolved; worst-case retained bounds use every ID
+R-D,1024,4,3,-0.87890625,-4.516560447785568,2.758747947785568,2.286074201312427,3.1824463052837078,0,-0.87890625,-0.87890625,64,73,point estimate and CI withheld if any pair unresolved; worst-case retained bounds use every ID
+S-D,1024,4,3,-74.70703125,-75.01781702200036,-74.39624547799964,0.1953125,3.1824463052837078,0,-74.70703125,-74.70703125,2,767,point estimate and CI withheld if any pair unresolved; worst-case retained bounds use every ID

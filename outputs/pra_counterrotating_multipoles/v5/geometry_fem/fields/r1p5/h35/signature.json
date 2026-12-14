@@ -1,0 +1,18 @@
+{
+  "character": [
+    -0.5,
+    -0.8660254037844386
+  ],
+  "degree": 4,
+  "geometry_order": 1,
+  "mesh_um": 35,
+  "normalization": "unit electrode H; Phi/U=Im(H exp(i*tau))",
+  "reference_radius_m": 0.008,
+  "rod_radius_mm": 1.5,
+  "sources": {
+    "scripts/pra_counterrotating_multipoles/build_geometry_fem.py": "ce78fc934783bd8277618a256b7b252eacaadfa494bcfa7760d77548182b1fff",
+    "src/three_phase_trap/direct_fem.py": "b496b836050f617753c6f26df069828d9d081d276d7e96da7c7c33eeaf5577de",
+    "src/three_phase_trap/gmsh_mesh.py": "4e2f106bfba2558fba01a0b564c7f6f55409d661180cd1a06d32db71ae3e675d",
+    "src/three_phase_trap/rf_reconstruction.py": "b4e2b60803e78af6734f6c6d19b0d04c99e6f793897d2ddb5d99be8524ca39b8"
+  }
+}

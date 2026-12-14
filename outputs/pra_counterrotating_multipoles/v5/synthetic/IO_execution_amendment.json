@@ -1,0 +1,15 @@
+{
+  "reason": "Overlap independent audit file reads with eight readers; original read-only audits stopped and restarted after all 104960 initial half-step outcomes were saved",
+  "stopped_processes": [
+    17472,
+    18504
+  ],
+  "scientific_sources_unchanged": [
+    "run_synthetic.py",
+    "averaged_synthetic.py",
+    "synthetic_average.cpp",
+    "frozen production RF DLL"
+  ],
+  "parameters_and_outcomes_unchanged": true,
+  "existing_checkpoints_reused": true
+}

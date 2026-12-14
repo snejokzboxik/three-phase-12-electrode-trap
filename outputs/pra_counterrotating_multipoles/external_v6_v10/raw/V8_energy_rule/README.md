@@ -1,0 +1,3 @@
+# V8 energy-limited RF rule
+
+Start with REPORT_RU.md and THEORY_RU.md. Reproduction: Python with numpy/scipy/pandas/matplotlib, C++17 g++ with OpenMP. `bash run_all.sh` (AVX-512 if available; PORTABLE=1 fallback). `data/protocol.json` freezes the rule; `data/discovery.csv`, `data/confirmation.csv`, `data/convergence.csv`, `data/v7_retrospective.csv` contain results; raw outcomes and initial states included. Figures PDF/SVG/PNG. V7 source theory and used raw records in provenance. No new fitting. SHA256SUMS checks all files except itself. Solver inherited from V7 with dispatch extended. Note fixed-step DOP853 and common Hermite event detector. All results are finite-time, no FEM.

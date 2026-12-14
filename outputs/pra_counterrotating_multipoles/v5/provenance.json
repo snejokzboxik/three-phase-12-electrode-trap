@@ -1,0 +1,152 @@
+{
+  "baseline_branch": "codex/long-time-confinement-manuscript",
+  "baseline_commit": "b4e6a340da74309a671ec547eb431ef423170187",
+  "client_date_Moscow": "2026-12-05",
+  "counts": {
+    "D_equal_voltage_conditional": {
+      "RF_or_averaged_outcomes": 3072,
+      "requests": 12,
+      "unique_case_replicates": 12
+    },
+    "FEM_geometry": {
+      "RF_or_averaged_outcomes": 16384,
+      "requests": 64,
+      "unique_case_replicates": 64
+    },
+    "M3_ablations": {
+      "RF_or_averaged_outcomes": 32768,
+      "requests": 128,
+      "unique_case_replicates": 128
+    },
+    "ablation_16_replicates": {
+      "RF_or_averaged_outcomes": 32768,
+      "requests": 128,
+      "unique_case_replicates": 128
+    },
+    "cap64_control": {
+      "RF_or_averaged_outcomes": 5120,
+      "requests": 24,
+      "unique_case_replicates": 20
+    },
+    "fixed_lab_control": {
+      "RF_or_averaged_outcomes": 5120,
+      "requests": 24,
+      "unique_case_replicates": 20
+    },
+    "map_production_control": {
+      "RF_or_averaged_outcomes": 30720,
+      "requests": 120,
+      "unique_case_replicates": 120
+    },
+    "phase_extension": {
+      "RF_or_averaged_outcomes": 6144,
+      "requests": 24,
+      "unique_case_replicates": 24
+    },
+    "phase_pilot": {
+      "RF_or_averaged_outcomes": 2048,
+      "requests": 8,
+      "unique_case_replicates": 8
+    },
+    "strong_cap64": {
+      "RF_or_averaged_outcomes": 3072,
+      "requests": 12,
+      "unique_case_replicates": 12
+    },
+    "strong_g2": {
+      "RF_or_averaged_outcomes": 8192,
+      "requests": 36,
+      "unique_case_replicates": 32
+    },
+    "strong_g4_conditional": {
+      "RF_or_averaged_outcomes": 8192,
+      "requests": 36,
+      "unique_case_replicates": 32
+    },
+    "synthetic_main": {
+      "RF_or_averaged_outcomes": 90112,
+      "requests": 384,
+      "unique_case_replicates": 352
+    }
+  },
+  "frozen_at_UTC": "2026-12-04T21:20:37.999208+00:00",
+  "generator_sha256": "b2c830692343112db0c4f982771c74ecfa05e7c2fddd82bb52ed86c65f79e046",
+  "geometry_audit": {
+    "imported_bytes": 44459396,
+    "imported_files": 158,
+    "note": "Integrity and CSV completeness checks; no scientific recomputation.",
+    "original_checksum_entries": 155,
+    "scope": "geometry_mechanism_v2_v3_import",
+    "series": {
+      "cutoff": {
+        "cases": 16,
+        "numerical_errors": 0,
+        "outcomes": 16384
+      },
+      "dop_ablation_extra": {
+        "cases": 6,
+        "numerical_errors": 0,
+        "outcomes": 6144
+      },
+      "dop_cap16": {
+        "cases": 12,
+        "numerical_errors": 0,
+        "outcomes": 12288
+      },
+      "dop_cap64": {
+        "cases": 6,
+        "numerical_errors": 0,
+        "outcomes": 6144
+      },
+      "fixed_step_128": {
+        "cases": 24,
+        "numerical_errors": 0,
+        "outcomes": 24576
+      },
+      "fixed_step_64": {
+        "cases": 24,
+        "numerical_errors": 0,
+        "outcomes": 24576
+      },
+      "new_scrambles": {
+        "cases": 6,
+        "numerical_errors": 0,
+        "outcomes": 6144
+      },
+      "scan": {
+        "cases": 303,
+        "numerical_errors": 0,
+        "outcomes": 310272
+      }
+    },
+    "status": "passed",
+    "v3_outcomes": 406528
+  },
+  "historical_start_max_abs_error": 1.1102230246251565e-16,
+  "input_files": 289,
+  "limitations": [
+    "Theory and RF/FEM adapter not executed in stage A",
+    "new FEM coefficients and matched voltages require stage E",
+    "conditional selection rules are frozen; outcome-dependent extensions require logged amendment",
+    "supplementary missing-case selection uses frozen rules; actual reuse requires later identity check"
+  ],
+  "long_manifest_verified": 101,
+  "packages": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.4.3",
+    "pytest": "8.4.2",
+    "scikit-fem": "12.0.2",
+    "scipy": "1.18.1"
+  },
+  "platform": "Windows-10-10.0.19045-SP0",
+  "python": "3.14.3",
+  "remote_heads": {
+    "refs/heads/codex/long-time-confinement-manuscript": "b4e6a340da74309a671ec547eb431ef423170187",
+    "refs/heads/master": "bbacf08da40b31d590ef64480108cf881310e035"
+  },
+  "schema_version": 1,
+  "source_document_sha256": "f4a5209d4eaf271124d02f82c004e0ec8493ef1d214fa0ce8c2dc560b722e404",
+  "source_state": "baseline tracked files plus pre-existing untracked implementation plan",
+  "work_performed": "hash/completeness checks; design and starts only; zero new RF/FEM integrations",
+  "working_branch": "research/pra-counterrotating-multipoles"
+}

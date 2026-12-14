@@ -1,0 +1,72 @@
+{
+  "atol": 2e-12,
+  "event": "production whole-step Bernstein dense first outward crossing, floating point",
+  "field": {
+    "aperture_rho": 1.0,
+    "cosine_imag": [
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      -0.25
+    ],
+    "cosine_real": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.0
+    ],
+    "coupling": 0.020672421867225108,
+    "phase_rad": 0.0,
+    "sine_imag": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "sine_real": [
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.25
+    ]
+  },
+  "field_extension": "existing production radial projection for trial stages outside aperture",
+  "field_sha256": "a0004165ef46e38adc75d9445acffc6a268a4c9f596b47cdb9d46aa6da8cc609",
+  "frozen_case_id": "e0fc55e657e5a04fac64330c5945cf901e17bf7877a1ed91e206586f10a46e5e",
+  "horizon_RF": 1000,
+  "launch_protocol": "fixed_centre",
+  "max_step_RF": 0.0625,
+  "mode": {
+    "beta": 1.0,
+    "eta": 1.0,
+    "g": 0.020672421867225108,
+    "n": 4,
+    "p": 2,
+    "phase_rad": 0.0
+  },
+  "points": 256,
+  "rtol": 2e-10,
+  "schema_version": 1,
+  "segment_endpoints_RF": [
+    250.0,
+    500.0,
+    750.0,
+    1000.0
+  ],
+  "source_sha256": {
+    "outputs/article_control_study/v6/build/dop853_n48.dll": "68420354279d0e83e4cbda1dd750bae04ef982994038a16c1ef331820a3d7b81",
+    "scripts/pra_counterrotating_multipoles/reference_rf.py": "ccd03299621eccbf31024f3b45ea2fcae8b2e7ffda72ee3e6ec20c528b0b3503",
+    "scripts/pra_counterrotating_multipoles/run_pilot.py": "90333f9d095f57a780facb6d668a521604c61f82bf41168e38d117871151d6dd",
+    "src/three_phase_trap/compiled_acceptance.py": "aa549659efe31fb2e01fff112533dd9ca85d3a7c7f815eead5a994faf495c158",
+    "src/three_phase_trap/counterrotating.py": "b4ba0f44678c1317fa027f1f7a55a595afd276e51d250ce8e708e1fe55e011b9",
+    "src/three_phase_trap/native/dop853_n48.cpp": "4a7a37e4e5136278eba3f508241b51a0af39f9c26f07535ded3d81ca98d23735"
+  },
+  "start_RF": 0.0,
+  "starts_sha256": "3cee459a0fc560086ab580b53989ba96c81a032cc53e3610d73f4a57bb3ce0fe",
+  "time_unit": "RF_periods",
+  "velocity_unit": "R*Omega"
+}

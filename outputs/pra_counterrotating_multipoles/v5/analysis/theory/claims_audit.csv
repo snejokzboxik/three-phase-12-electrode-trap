@@ -1,0 +1,11 @@
+claim_id,claim,derivation,evidence,status,scope
+B01,FG decomposition and energy normalization,general_derivation.tex Eqs.1-7,identity_audit.json,PASS,standard leading high-frequency approximation
+B02,Pointwise addition to EMPTY opposite family and minimax monotonicity,general_derivation.tex section1,identity_audit.json,PASS,"same Psi(0), fixed F; not occupied-family monotonicity"
+B03,Adding a higher mode to an occupied family need not improve Psi,general_derivation.tex section1,identity_audit.json occupied_family_counterexample,PASS_NEGATIVE_EXAMPLE,local pointwise statement; no universal improvement
+B04,Standing GLOBAL two-mode minimax,general_derivation.tex Eqs.13-14,barriers_beta_0_3.csv;identity_audit.json,PASS,not a full-spectrum/native-FEM criterion
+B05,"Strict aperture criterion, equality touch, finite accessible exit",general_derivation.tex Theorem1 and Eqs.15-19,identity_audit.json exact_harmonic_orbit_checks,PASS,averaged central dynamics; equality separately classified
+B06,Nested strict blocked sets at fixed centre state,general_derivation.tex Eq.20,acceptance_grid.csv;discrete_margins.csv,PASS,fixed leading amplitude; no assertion for fixed lab starts
+B07,Uniform-disk centre measure and angular primitive,general_derivation.tex Eqs.21-26,acceptance_grid.csv;theory_audit.json,PASS,continuous probability differs from discrete 1024-ID estimate
+B08,Baseline two-mode standing barrier 0.95839 eV,general_derivation.tex section2,baseline_two_mode.json,PASS_MODEL_PROXY,actual h50 amplitude proxy; not exact full-N48 barrier
+B09,Universal monotonic full RF survival,not derived,no new RF simulations,NOT_ESTABLISHED,must be tested in C/D; not licensed by B05-B07
+B10,Publication priority of specialized theorem/integral,NOVELTY_MATRIX.md,literature_sources.json,UNESTABLISHED,bounded review; three required full texts unavailable

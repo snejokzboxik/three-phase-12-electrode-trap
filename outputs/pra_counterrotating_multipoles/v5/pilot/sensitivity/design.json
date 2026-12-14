@@ -1,0 +1,32 @@
+{
+  "diagnostic_profiles": [
+    "cap128_base",
+    "cap16_tight",
+    "cap64_tight",
+    "cap128_tight",
+    "cap64_tighter"
+  ],
+  "flagged_IDs": [
+    {
+      "case_id": "28724f6beba7ea00362508b89e748030e9b6679fe234121ede891b4ffb1f417b",
+      "id": 1
+    },
+    {
+      "case_id": "f413b33dd40bff34f03765173c96e774e66d4b3c331a603ce0f4fa6b3fd02c28",
+      "id": 1
+    }
+  ],
+  "flagged_cases": [
+    "28724f6beba7ea00362508b89e748030e9b6679fe234121ede891b4ffb1f417b",
+    "f413b33dd40bff34f03765173c96e774e66d4b3c331a603ce0f4fa6b3fd02c28"
+  ],
+  "full_panel_profiles": [
+    {
+      "atol": 2e-12,
+      "max_step_RF": 0.015625,
+      "rtol": 2e-10
+    }
+  ],
+  "selection": "triggered by saved initial cap64 diagnostics; no primary results replaced",
+  "source_sha256": "49a5265ff24f441e6c5ecbd22341e3fdaaf62dd6ca6b925e9df22d606f0ea332"
+}

@@ -1,0 +1,7 @@
+{
+  "current_source_sha256": "ae7672008037bf3b39e1865282475cd0a2310f6665bc837233cf25e473c42f57",
+  "original_source_snapshot": "source_before_dll_prewarm.py",
+  "pilot_primary_data_unchanged": true,
+  "previous_source_sha256": "49a5265ff24f441e6c5ecbd22341e3fdaaf62dd6ca6b925e9df22d606f0ea332",
+  "reason": "Initialize ctypes DLL signatures on the calling thread before submitting workers; no field/start/solver setting changed"
+}

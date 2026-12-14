@@ -1,0 +1,77 @@
+            group            model  MAE_mid_pp  MAE_max_pp  mean_unknown_pp  worst_mid_pp
+              all          V10slow       2.285       2.285            0.000        43.164
+              all      ellipse_chi       2.268       2.269            0.001        43.164
+              all     ellipse_floq       8.261       8.262            0.001        52.344
+              all           O3_chi       2.262       2.762            1.001        43.164
+              all           O4_chi       2.984       4.242            2.516        43.164
+              all  O3_chi_fallback       1.986       1.986            0.000        43.164
+              all  O4_chi_fallback       1.955       1.955            0.000        43.164
+              all O4_floq_fallback       7.060       7.060            0.000        45.508
+   V10 historical          V10slow       1.925       1.925            0.000        21.484
+   V10 historical      ellipse_chi       1.822       1.822            0.000        21.484
+   V10 historical     ellipse_floq       8.553       8.553            0.000        52.344
+   V10 historical           O3_chi       1.809       2.144            0.670        18.164
+   V10 historical           O4_chi       2.392       3.356            1.929        17.578
+   V10 historical  O3_chi_fallback       1.704       1.704            0.000        17.969
+   V10 historical  O4_chi_fallback       1.677       1.677            0.000        16.992
+   V10 historical O4_floq_fallback       7.703       7.703            0.000        45.508
+          history          V10slow       1.922       1.922            0.000        21.484
+          history      ellipse_chi       1.892       1.892            0.000        21.484
+          history     ellipse_floq      10.173      10.173            0.000        52.344
+          history           O3_chi       1.806       2.158            0.704        18.164
+          history           O4_chi       2.562       3.575            2.025        17.578
+          history  O3_chi_fallback       1.688       1.688            0.000        17.969
+          history  O4_chi_fallback       1.739       1.739            0.000        16.992
+          history O4_floq_fallback       9.158       9.158            0.000        45.508
+            mixed          V10slow       1.937       1.937            0.000         5.078
+            mixed      ellipse_chi       1.514       1.514            0.000         5.078
+            mixed     ellipse_floq       1.400       1.400            0.000         6.250
+            mixed           O3_chi       1.823       2.083            0.521         6.055
+            mixed           O4_chi       1.640       2.393            1.506         5.176
+            mixed  O3_chi_fallback       1.774       1.774            0.000         6.445
+            mixed  O4_chi_fallback       1.400       1.400            0.000         6.250
+            mixed O4_floq_fallback       1.278       1.278            0.000         6.250
+              new          V10slow       3.457       3.457            0.000        43.164
+              new      ellipse_chi       3.718       3.721            0.005        43.164
+              new     ellipse_floq       7.312       7.314            0.005        35.938
+              new           O3_chi       3.733       4.771            2.075        43.164
+              new           O4_chi       4.907       7.119            4.424        43.164
+              new  O3_chi_fallback       2.905       2.905            0.000        43.164
+              new  O4_chi_fallback       2.861       2.861            0.000        43.164
+              new O4_floq_fallback       4.971       4.971            0.000        25.195
+new nonquadrupole          V10slow       1.520       1.520            0.000         9.570
+new nonquadrupole      ellipse_chi       1.535       1.538            0.006         9.570
+new nonquadrupole     ellipse_floq       6.119       6.122            0.006        23.438
+new nonquadrupole           O3_chi       2.298       3.595            2.594         8.789
+new nonquadrupole           O4_chi       3.888       6.653            5.530        12.695
+new nonquadrupole  O3_chi_fallback       1.263       1.263            0.000         7.422
+new nonquadrupole  O4_chi_fallback       1.331       1.331            0.000         9.375
+new nonquadrupole O4_floq_fallback       5.603       5.603            0.000        25.195
+   new quadrupole          V10slow      11.206      11.206            0.000        43.164
+   new quadrupole      ellipse_chi      12.451      12.451            0.000        43.164
+   new quadrupole     ellipse_floq      12.085      12.085            0.000        35.938
+   new quadrupole           O3_chi       9.473       9.473            0.000        43.164
+   new quadrupole           O4_chi       8.984       8.984            0.000        43.164
+   new quadrupole  O3_chi_fallback       9.473       9.473            0.000        43.164
+   new quadrupole  O4_chi_fallback       8.984       8.984            0.000        43.164
+   new quadrupole O4_floq_fallback       2.441       2.441            0.000         7.031
+focus independent          V10slow      13.458      13.458            0.000        43.604
+focus independent      ellipse_chi      13.446      13.446            0.000        43.604
+focus independent     ellipse_floq      13.995      13.995            0.000        27.979
+focus independent           O3_chi      12.292      12.573            0.562        43.604
+focus independent           O4_chi      12.790      13.690            1.801        43.604
+focus independent  O3_chi_fallback      12.030      12.030            0.000        43.604
+focus independent  O4_chi_fallback      12.152      12.152            0.000        43.604
+focus independent O4_floq_fallback       8.771       8.771            0.000        22.510
+
+FOCUS
+                        label     rf  V10slow  ellipse_chi  O3_chi_fallback  O4_chi_fallback  O4_floq_fallback
+                    2,7; s=2 52.490   74.854       74.854           69.482           68.799            69.092
+                    2,9; s=2 41.943   57.178       57.178           55.518           57.373            64.453
+             rotating 6; s=2 55.566   69.141       69.141           66.406           65.527            65.527
+                  FEM R; s=1 90.771   89.160       91.943           90.771           90.625            90.625
+                  FEM S; s=1 21.680   22.070       22.461           22.314           21.680            21.680
+             pair 2,8; s=2.6 32.178   40.723       40.723           40.234           41.406            51.904
+    mixed 1: [5, 10, 12, 14] 18.262   15.918       15.967           15.723           15.723            18.506
+quadrupole chi=0.26; h/f=1.0 43.604    0.000        0.000            0.000            0.000            44.580
+max RF step delta 1.7578125 max DOP delta 2.34375

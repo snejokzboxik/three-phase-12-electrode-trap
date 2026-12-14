@@ -1,0 +1,61 @@
+{
+  "passed": true,
+  "parts": {
+    "discovery": {
+      "files": 115,
+      "records": 29440,
+      "initial_outside": 0,
+      "numerical_errors": 0
+    },
+    "confirm128": {
+      "files": 49,
+      "records": 50176,
+      "initial_outside": 0,
+      "numerical_errors": 0
+    },
+    "confirm64": {
+      "files": 49,
+      "records": 50176,
+      "initial_outside": 0,
+      "numerical_errors": 0
+    },
+    "confirm_dop": {
+      "files": 49,
+      "records": 50176,
+      "initial_outside": 0,
+      "numerical_errors": 0
+    },
+    "local128": {
+      "files": 62,
+      "records": 31744,
+      "initial_outside": 0,
+      "numerical_errors": 0
+    },
+    "local64": {
+      "files": 62,
+      "records": 31744,
+      "initial_outside": 0,
+      "numerical_errors": 0
+    },
+    "local_dop": {
+      "files": 62,
+      "records": 31744,
+      "initial_outside": 0,
+      "numerical_errors": 0
+    },
+    "boundary": {
+      "files": 24,
+      "records": 12288,
+      "initial_outside": 0,
+      "numerical_errors": 0
+    },
+    "adaptive": {
+      "records": 12,
+      "max_time_difference_rf": 1.6006786935918171e-06
+    }
+  },
+  "total_new_integrations": 287500,
+  "retrospective_cells": 919,
+  "retrospective_nominal_records": 559616,
+  "figures": 7
+}

@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "profile_tests": 42,
+  "new_stage_G_tests": 12,
+  "pytest_seconds": 2.34,
+  "command": "C:/Python314/python.exe -X utf8 -B -m pytest -q tests/test_remaining_claims_v5.py tests/test_counterrotating_events.py tests/test_counterrotating_launch.py tests/test_pra_v5_design.py",
+  "stage_A": {"frozen_files": 18, "input_files": 289, "status": "PASS"},
+  "stage_E": {"manifest_files": 23996, "status": "PASS"},
+  "stage_F": {"manifest_files": 41317, "status": "PASS"},
+  "stage_D": "used synthetic_average.cpp matches frozen D manifest; unrelated D outcomes not reverified",
+  "visual_review": ["survival_actual_events.png", "M3_factorial_bounds.png", "map_selected_nodes.png"],
+  "scope": "G only; H manuscript and final layout remain pending"
+}

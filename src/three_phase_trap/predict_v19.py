@@ -18,20 +18,26 @@ def inverse(x,p):
     # Real-linear inverse of V + conj(D V) = W at phase zero.
     z,v=x.T
     Z=z.copy()
-    for _ in range(80):
-        Z=z-np.conj(sum(evaluate(Z,p)))
+    valid=np.ones(len(z),bool)
+    for _ in range(160):
+        new=z-np.conj(sum(evaluate(Z,p)))
+        valid &= abs(new)<1
+        new=np.where(valid,new,0j)
+        if np.max(abs(new-Z))<1e-14:
+            Z=new
+            break
+        Z=new
     f,h=evaluate(Z,p)
     df,dh=evaluate(Z,p,1)
     d=df+dh
     w=v-np.conj(1j*(h-f))
     V=(w-np.conj(d*w))/(1-abs(d)**2)
     err=np.maximum(abs(Z+np.conj(f+h)-z),abs(V+np.conj(d*V)-w))
-    if not np.all(err<1e-11) or np.any(abs(d)>=1):
-        raise ArithmeticError('unresolved laboratory inversion')
+    valid &= (err<1e-11)&(abs(d)<1)
     A,B=np.conj(df)*h,np.conj(dh)*f
     P=-(A-B)/(2j)-2*np.conj(d*V)
     S=(A+B)/4+2*np.conj(1j*(dh-df)*V)
-    return np.column_stack((Z-S,V-P))
+    return np.column_stack((Z-S,V-P)),valid
 
 def protection(z,p):
     r=np.abs(z)
@@ -91,12 +97,15 @@ def slow(x,p,grid,periods):
 def predict(name,m,n,b=False):
     mod=model(name,m,b)
     p=families(mod)
-    x=inverse(starts(n),p)
-    def run():
+    x,valid=inverse(starts(n),p)
+    def resolved():
         if max(np.count_nonzero(p,axis=0))<=1:
             return np.where(central(x,p),-1.,0.)
         g=np.linspace(-1.01,1.01,401)
         grid=protection(g[:,None]+1j*g[None,:],p)[2]
         return slow(x,p,grid,max(C['periods']))
+    def run():
+        return np.where(valid,resolved(),-2.)
     path=OUT/'pred'/f'{name}_{m:.6f}_{b}_{n}.npz'
     return checkpoint(path,Path(__file__).read_bytes()+CFG.read_bytes()+p.tobytes()+x.tobytes(),run)
+

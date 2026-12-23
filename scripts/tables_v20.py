@@ -77,7 +77,7 @@ def tables():
                 boot=mat@rng.multinomial(N,np.full(N,1/N),size=1000).T/N
                 draws=np.array([crossing(row,.5) for row in boot.T])
                 valid=draws[np.isfinite(draws)]
-                limits=np.quantile(valid,[.025,.975]) if len(valid) else [np.nan,np.nan]
+                limits=np.quantile(valid,[.025,.975]) if len(valid)>=950 and np.isfinite(crossing(s,.5)) else [np.nan,np.nan]
                 bands.append([mode,name,t,ms[s.argmax()],s.max(),*[intervals(s,h) for h in C['thresholds']],crossing(s,.5),*limits,len(valid),'undefined' if s.max()<.9 or np.any(np.diff(s)>0) or s.min()>.1 else crossing(s,.1)-crossing(s,.9)])
     save('parameters',params,'mode name M kg_C U_peak_V kappa source_M source_B')
     save('survival',summary,'mode name M T N retained S lo hi')
@@ -113,3 +113,4 @@ def validation():
 if __name__=='__main__':
     tables()
     validation()
+

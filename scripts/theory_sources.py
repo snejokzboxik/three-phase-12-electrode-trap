@@ -6,6 +6,7 @@ def git(*args):
 def selected(p):
     if p.endswith(('/V10_general/provenance/V3_rf_scan.cpp','/dynamic_individual.csv','/dynamic_per_field.csv','/starts_holdout.txt','/V19_research/reproduce.sh','/V19_research/SHA256SUMS.txt','/V19_research/data/slow/v10_holdout/starts.txt','/V19_research/data/slow/v10_holdout/m1_32/102.csv','/V19_research/data/slow/v10_holdout/m1_32/103.csv','/V10_general/protocol.json','/model_comparison.csv','/geometry_mechanism_v2/radial_envelope_check.csv')):
         return True
+    if p.startswith('outputs/long_time_confinement/v1/') and p.endswith('.csv') and ('analysis/' in p or 'review_controls/' in p or 'individual_outcomes/ablation_' in p): return True
     if p.startswith('output/retention_v19_ru/'):
         return p.endswith(('.md','.tex','.py','.csv'))
     if p.startswith('outputs/pra_counterrotating_multipoles/'):
@@ -39,5 +40,6 @@ def prepare():
         w.writerows(files.items())
 if __name__=='__main__':
     prepare()
+
 
 

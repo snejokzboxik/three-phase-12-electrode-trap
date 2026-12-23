@@ -1,0 +1,15 @@
+lambda_values = [0.0,0.25,0.50,0.75,1.0]
+keys = [50000.0,100000.0,141421.356237,200000.0]
+phase_count = 8
+phase_n = 256
+random_n = 256
+seed = 2100321
+n = 512
+additional_n = 512
+steps = 128
+fine_steps = 256
+fine_n = 256
+horizons = [1000,5000]
+energy_reference = 100000
+block = 64
+bootstrap = 2000

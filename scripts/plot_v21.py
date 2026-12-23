@@ -76,7 +76,10 @@ def draw():
             col=colors[name]
             for k,style in [('base','--'),(case,'-')]:
                 t=s[(s['case']==k)&(s.name==name)&s.M.isin(KEYS)].sort_values('M')
-                a.plot(t.M/1000,100*t.S,ls=style,marker='o',ms=3,color=col,label=name if k==case else None)
+                y = t.S
+                if case=='random' and k=='base':
+                    y = np.array([(get('base',name,m,256)[:,0]<0).mean() for m in t.M])
+                a.plot(t.M/1000,100*y,ls=style,marker='o',ms=3,color=col,label=name if k==case else None)
             if case=='random':
                 t=c[(c.name==name)&c['case'].isin([f'p{i}' for i in range(8)])].sort_values('case')
                 b.plot(np.arange(8),t.C*100,'o-',color=col,label=name)
@@ -102,6 +105,7 @@ def draw():
     z=v[None,:]+1j*v[:,None]
     e=abs(z**3-BETA*z**7)
     e[abs(z)>1]=np.nan
+    b.grid(False)
     im=b.imshow(e,extent=[-1,1,-1,1],origin='lower',cmap='viridis')
     b.set(xlabel='x/R',ylabel='y/R',title='|E| / |E₄(R)| при τ = 0')
     f.colorbar(im,ax=b,shrink=.9)
@@ -121,3 +125,4 @@ def draw():
 if __name__=='__main__':
     with PdfPages(D/'figures.pdf') as book:
         draw()
+

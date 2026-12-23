@@ -45,11 +45,11 @@ def quadratures(mod):
     k=np.arange(4,len(mod.sine),4)
     return mod.coupling*k[:,None]*np.column_stack((mod.cosine[k],mod.sine[k]))
 
-@njit(cache=True,inline='always')
+@njit(cache=False,inline='always')
 def norm(z):
     return z.real*z.real+z.imag*z.imag
 
-@njit(cache=True,inline='always')
+@njit(cache=False,inline='always')
 def force(z,p):
     z3=z*z*z
     z4=z3*z
@@ -58,7 +58,7 @@ def force(z,p):
         d=d*z4+p[i]
     return -(d*z3).conjugate()
 
-@njit(cache=True)
+@njit(cache=False)
 def touches(a,b,c,d,depth):
     # Cubic Hermite in Bezier form. Convex hull inside disk certifies no hit.
     if norm(a)>=1 or norm(d)>=1:
@@ -72,10 +72,10 @@ def touches(a,b,c,d,depth):
     mid=(j+k)/2
     return touches(a,e,j,mid,depth-1) or touches(mid,k,g,d,depth-1)
 
-@njit(cache=True,parallel=True)
+@njit(cache=False,parallel=True)
 def batch(x,p,periods):
     # Velocity Verlet, synchronized velocities. Exit time is upper step endpoint.
-    n=len(p)
+    n=len(p)-1
     h=2*np.pi/n
     out=np.zeros((len(x),3))
     for i in prange(len(x)):
@@ -150,4 +150,5 @@ def scan(name,m,n,b=False,steps=C['steps'],repeat=False):
 
 def survived(arr,t):
     return (arr[:,0]<0)|(arr[:,0]>t)
+
 

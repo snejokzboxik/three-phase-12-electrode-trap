@@ -1,0 +1,17 @@
+[study]
+reference_u_e=100000
+frequency_Hz=100000
+peak_V=250
+radius_m=0.008
+phase=0
+seed=20261223
+rmax=0.9375
+eta_reference=1.2
+min_mass=25000
+max_mass=400000
+points=13
+spectra=["R4","R8","R16","R44","S44"]
+periods=[1000,5000]
+steps=64
+pilot=[64,128,256]
+thresholds=[0.85,0.9,0.95]

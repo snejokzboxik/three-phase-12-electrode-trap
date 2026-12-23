@@ -26,3 +26,30 @@ def test_crossing():
         sol=integrate_segment(mod,x[i].view(float),0,4)
         assert (sol.escape_period is None)==(a[i,0]<0)
 
+
+def test_prediction_and_launch():
+    from three_phase_trap.predict_v19 import families,evaluate,field,inverse,protection
+    for name in C['spectra']:
+        mod=model(name,REF)
+        p=families(mod)
+        z=.61+.23j
+        f,h,df,dh=field(z,p)
+        np.testing.assert_allclose([f,h,df,dh],evaluate(z,p)+evaluate(z,p,1))
+        t=.34
+        a=-np.conj(f*np.exp(-1j*t)+h*np.exp(1j*t))
+        np.testing.assert_allclose([a.real,a.imag],mod.acceleration([z.real,z.imag],t))
+        v=.002+.001j
+        x=np.array([[z+np.conj(f+h),v+np.conj((df+dh)*v+1j*(h-f))]])
+        pair,valid=inverse(x,p)
+        assert valid[0]
+        A,B=np.conj(df)*h,np.conj(dh)*f
+        np.testing.assert_allclose(pair[0],[z-(A+B)/4-2*np.conj(1j*(dh-df)*v),
+            v+(A-B)/(2j)+2*np.conj((df+dh)*v)])
+        assert protection(z,p)[2]>=0
+
+def test_checkpoint(tmp_path):
+    path=tmp_path/'check.npz'
+    a=checkpoint(path,b'a',lambda: np.ones(2))
+    np.testing.assert_array_equal(a,checkpoint(path,b'a',lambda: None))
+    with np.testing.assert_raises(ValueError):
+        checkpoint(path,b'b',lambda: None)
